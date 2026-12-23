@@ -49,6 +49,26 @@
     {"group":"공개 제작자","channel":"x","query":"(from:midjourney OR from:muse) since:{since} until:{until}"},
     {"group":"다국어 디자인","channel":"web","query":"AI 品牌设计 工作流"},
     {"group":"다국어 디자인","channel":"web","query":"AI デザイン 制作過程"},
-    {"group":"다국어 디자인","channel":"web","query":"AI 모션 디자인 제작 과정"}
-  ]
+    {"group":"다국어 디자인","channel":"web","query":"AI 모션 디자인 제작 과정"},
+    {"group":"Threads 한국어 최신","channel":"threads","query":"(site:threads.com OR site:threads.net) (\"1d\" OR \"1일\" OR \"{mmdd_today}\" OR \"{mmdd_yesterday}\") (\"프롬프트\" OR \"미드저니\" OR \"나노바나나\" OR \"시댄스\" OR \"클링\" OR \"피그마\" OR \"AI\")"},
+    {"group":"Threads AI 디자인·화보","channel":"threads","query":"(site:threads.com OR site:threads.net) (\"상세페이지\" OR \"제품 사진\" OR \"브랜딩\" OR \"타이포\" OR \"피그마\" OR \"바이브코딩\") (\"프롬프트\" OR \"워크플로우\" OR \"제작\")"},
+    {"group":"Threads 영상·콘티·모션","channel":"threads","query":"(site:threads.com OR site:threads.net) (\"Seedance\" OR \"시댄스\" OR \"Kling\" OR \"클링\" OR \"콘티\" OR \"모션\") (\"프롬프트\" OR \"45초\" OR \"워크플로\")"},
+    {"group":"Threads 영문 디자인·MCP","channel":"threads","query":"(site:threads.com OR site:threads.net) (\"Figma\" OR \"Framer\" OR \"AI design\" OR \"design system\" OR \"SVG\") (agent OR MCP OR workflow OR prompt) (\"{mmdd_today}\" OR \"{mmdd_yesterday}\" OR \"1d\")"},
+    {"group":"Threads 영문 프롬프트·스타일","channel":"threads","query":"(site:threads.com OR site:threads.net) (\"Midjourney\" OR \"sref\" OR \"Seedance\" OR \"Kling\" OR \"Nano Banana\" OR \"FLUX\") (\"Full prompt\" OR workflow OR breakdown OR recipe)"}
+  ],
+  "watched_accounts": {
+    "threads": [
+      "figmaweave",
+      "higgsfield.ai",
+      "kalsentic",
+      "case.zero.note",
+      "joshuacho_",
+      "hodin_ax",
+      "ssuperwasabi"
+    ],
+    "x": [
+      "midjourney",
+      "muse"
+    ]
+  }
 }

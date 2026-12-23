@@ -63,9 +63,16 @@ Reddit/커뮤니티 ─┤                          중요도 분류 → 후보 
 
 **추가 관찰 대상 예시:** Midjourney, Ideogram, Recraft, FLUX, Nano Banana, Seedream, Muse, Kling, Seedance, Wan, MiniMax/Hailuo, MAGI, HappyWan, Higgsfield, Runway, Luma, Vidu, Pika, PixVerse, LTX, Fish Audio, Seed Audio, ElevenLabs, Suno, World Labs, Qwen, DeepSeek, Mistral 등. 명칭이나 버전은 고정하지 말고 최신 공식 사이트의 뉴스·문서·SNS 링크를 확인한다. 모델별 키워드는 별도 목록으로 교체할 수 있게 관리한다.
 
-### 3.2 X(트위터): 기존 팔로우 계정에서 시작하는 방법
+### 3.2 X(트위터) 및 Threads(스레드): 팔로우 계정과 공개 검색에서 시작하는 방법
 
-오랫동안 특정 분야를 관찰해 팔로우한 계정은 일반 키워드 검색보다 중요한 소식을 먼저 발견하는 통로가 될 수 있다. 단, 모든 사람의 팔로우 목록이 다르므로 공유 가이드에는 개인 계정 목록을 강제로 고정하지 않는다.
+오랫동안 특정 분야를 관찰해 팔로우한 계정은 일반 키워드 검색보다 중요한 소식을 먼저 발견하는 통로가 될 수 있다. 단, 모든 사람의 팔로우 목록이 다르므로 공유 가이드에는 개인 계정 목록을 강제로 고정하지 않는다. 특히 한국·아시아권 AI 디자이너, 제품 화보 디렉터, 영상 크리에이터들은 **Threads(`threads.com` / `threads.net`)**에서 실전 프롬프트와 작업 과정을 활발히 공유하므로 X와 함께 독립 탐색한다.
+
+```text
+# Threads 공개 웹 검색 예시
+(site:threads.com OR site:threads.net) ("프롬프트" OR "나노바나나" OR "미드저니" OR "시댄스" OR "클링" OR "피그마")
+(site:threads.com OR site:threads.net) ("Figma" OR "Midjourney" OR "Seedance" OR "Kling" OR "sref") (prompt OR workflow)
+```
+스레드에서 소개된 외부 서비스·모델 발표는 공식 원문 페이지로 역추적해 대표 링크로 삼고, 스레드 제작자가 직접 만든 고유 프롬프트·콘티·작례는 해당 스레드 게시물(또는 프로필 원문)을 출처로 표기한다.
 
 1. 본인의 Following 또는 직접 만든 X 리스트에서 공개 게시물을 확인한다.
 2. 팔로우 중인 계정을 **공식 회사 / 개발자·연구자 / AI 디자인·아트디렉터 / 영상 크리에이터 / 오픈소스 개발자 / 정보 큐레이터**로 나눈다.

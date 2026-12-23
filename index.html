@@ -317,6 +317,7 @@
         const host = new URL(item.source_url).hostname.replace(/^www\./, '');
         if (host.includes('github.com')) return 'GitHub';
         if (host.includes('huggingface.co')) return 'Hugging Face';
+        if (host.includes('threads.com') || host.includes('threads.net')) return 'Threads';
         return host.split('.')[0];
       } catch { return item.category; }
     }

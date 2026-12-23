@@ -18,7 +18,8 @@
       "웹 제작·인터랙션",
       "디자인 레퍼런스",
       "디자인 매체",
-      "크리에이터·프롬프트·스타일 레시피·비주얼 트렌드 다국어 검색"
+      "크리에이터·프롬프트·스타일 레시피·비주얼 트렌드 다국어 검색",
+      "Threads (국내외 크리에이터·디자이너)"
     ],
     "failed_sources": [
       {
@@ -58,19 +59,19 @@
       }
     ],
     "coverage_notes": "고정 관찰망 27개 출처(원시 567 URL) 및 분야별 심층 웹·원문 열람 검증을 병행했다. 최근 24~48시간(12월 21~23일) 후보를 최우선 배치하고 최근 7일(12월 16~20일) 내 미수집 주요 발표·사례는 \"최근 보완\"으로 구분했으며, 원문 직접 열람이 제한된 항목은 보류(holds)로 분리했다.",
-    "verified_count": 68,
+    "verified_count": 71,
     "reference_count": 1,
     "hold_count": 8,
-    "freshness_24h_count": 18,
+    "freshness_24h_count": 20,
     "freshness_48h_count": 19,
-    "freshness_recent_count": 31,
-    "official_or_creator_ratio": 0.8971,
-    "visual_evidence_ratio": 0.7647,
+    "freshness_recent_count": 32,
+    "official_or_creator_ratio": 0.9014,
+    "visual_evidence_ratio": 0.7746,
     "category_counts": {
-      "AI 디자인": 23,
+      "AI 디자인": 24,
       "모델·툴": 7,
       "오픈소스": 15,
-      "프롬프트": 9,
+      "프롬프트": 11,
       "스타일": 4,
       "밈": 2,
       "LLM": 3,
@@ -2592,6 +2593,129 @@
       "is_design_reference_only": false,
       "is_official_or_creator": true,
       "id": "2026-12-23-069"
+    },
+    {
+      "dedup_key": "OpenAI|ChatGPT for Marketing 캠페인 디자인·영상 통합 플러그인|2026-12-18",
+      "title": "OpenAI ChatGPT for Marketing 출시: Figma·Canva·Adobe·Runway·Higgsfield를 브랜드 가이드라인 Space에 연결",
+      "category": "AI 디자인",
+      "sub_area": "광고·제품",
+      "tags": [
+        "ChatGPTMarketing",
+        "브랜드가이드",
+        "캠페인디자인",
+        "Figma",
+        "Canva"
+      ],
+      "original_published_at": "2026-12-18",
+      "collected_at": "2026-12-23T11:35:00+09:00",
+      "freshness": "최근 보완",
+      "author": "OpenAI",
+      "summary": "브랜드 가이드라인·디자인 시스템·리서치 자료를 Marketing Space에 모아 두고 Figma, Canva, Adobe, Runway, Higgsfield, Remotion, Suno를 한 흐름으로 연결해 광고 시안·랜딩페이지·영상까지 브랜드 톤을 유지하며 제작한다.",
+      "visual_url": "https://openai.com/index/market-beyond-your-means/",
+      "source_url": "https://openai.com/index/market-beyond-your-means/",
+      "additional_urls": [
+        {
+          "label": "스레드 요약 포착 (@hodin_ax)",
+          "url": "https://www.threads.com/@hodin_ax"
+        },
+        {
+          "label": "설치 및 설정 가이드",
+          "url": "https://help.openai.com/en/articles/20001758-getting-started-with-chatgpt-for-marketing"
+        }
+      ],
+      "status": "확인",
+      "priority": "주목",
+      "score": {
+        "freshness": 14,
+        "utility": 28,
+        "differentiation": 18,
+        "visual": 12,
+        "reliability": 10,
+        "community": 4,
+        "total": 86
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "id": "2026-12-23-070"
+    },
+    {
+      "dedup_key": "vflow|15590 AI Video Prompts Library 12 Models|2026-12-22",
+      "title": "vflow: Seedance 2.5·Kling 4.5·MAGI-2 등 12개 영상 모델의 실제 생성 클립 15,590건과 원문 프롬프트 색인 공개",
+      "category": "프롬프트",
+      "sub_area": "영상 프롬프트",
+      "tags": [
+        "vflow",
+        "영상프롬프트",
+        "Seedance2.5",
+        "Kling4.5",
+        "카메라무빙"
+      ],
+      "original_published_at": "2026-12-22",
+      "collected_at": "2026-12-23T11:35:00+09:00",
+      "freshness": "24h",
+      "author": "vflow (Threads 확산 역추적)",
+      "summary": "12개 영상 모델·31개 카테고리의 실제 생성 영상을 먼저 재생해 보고 원문 프롬프트를 복사할 수 있는 무료 라이브러리로, 카메라 무브·조명·길이·일관성 고정 문구 비율을 모델별로 비교 분석해 제공한다.",
+      "visual_url": "https://vflow.live/browse/",
+      "source_url": "https://vflow.live/",
+      "additional_urls": [
+        {
+          "label": "스레드 공유 포스트 (@sapjil.mole)",
+          "url": "https://www.threads.com/@sapjil.mole"
+        },
+        {
+          "label": "14,046건 영상 프롬프트 통계 리포트",
+          "url": "https://vflow.live/report/state-of-ai-video-prompts/"
+        }
+      ],
+      "status": "확인",
+      "priority": "주목",
+      "score": {
+        "freshness": 18,
+        "utility": 28,
+        "differentiation": 16,
+        "visual": 13,
+        "reliability": 8,
+        "community": 4,
+        "total": 87
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "id": "2026-12-23-071"
+    },
+    {
+      "dedup_key": "Kalsentic|콘티 엔진 v1.3 Kling 4.5 2D 애니메이션 스피드램프|2026-12-22",
+      "title": "스레드 크리에이터 칼센(@kalsentic), Kling 4.5·Seedance 2.6용 45초 블록 콘티·스피드 램프 설계 노하우 공개",
+      "category": "프롬프트",
+      "sub_area": "영상 프롬프트",
+      "tags": [
+        "Threads",
+        "블록콘티",
+        "Kling4.5",
+        "스피드램프",
+        "2D애니메이션"
+      ],
+      "original_published_at": "2026-12-22",
+      "collected_at": "2026-12-23T11:35:00+09:00",
+      "freshness": "24h",
+      "author": "칼센 (@kalsentic · Threads)",
+      "summary": "단편 애니메이션·액션 PV·뮤직비디오 티저 제작을 위해 최대 45초 분량을 생성 툴 입력 블록으로 쪼개고 한 샷 내부의 속도 변화(스피드 램프)와 카메라·조명·연기 지시 및 18개 사전 점검 항목을 결합한 콘티 v1.3 업데이트와 작례를 스레드에 공개했다.",
+      "visual_url": "https://www.threads.com/@kalsentic",
+      "source_url": "https://www.threads.com/@kalsentic",
+      "additional_urls": [],
+      "status": "확인",
+      "priority": "일반",
+      "score": {
+        "freshness": 20,
+        "utility": 24,
+        "differentiation": 14,
+        "visual": 10,
+        "reliability": 7,
+        "community": 3,
+        "total": 78
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "id": "2026-12-23-072"
     }
   ],
   "holds": [

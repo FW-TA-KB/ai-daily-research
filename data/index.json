@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-23T11:14:47.922+09:00",
+  "updated_at": "2026-12-23T11:41:57.094+09:00",
   "latest_date": "2026-12-23",
   "days": [
     {
       "date": "2026-12-23",
       "generated_at": "2026-12-23T11:15:00+09:00",
-      "verified_count": 68,
+      "verified_count": 71,
       "reference_count": 1,
       "hold_count": 8,
-      "design_count": 23,
-      "featured_count": 39,
-      "freshness_24h_ratio": 0.2647,
+      "design_count": 24,
+      "featured_count": 41,
+      "freshness_24h_ratio": 0.2817,
       "top_titles": [
         "Higgsfield 단편 'Arena Zero 2' 제작 파이프라인 및 프롬프트 플러그인 공개: 3블록 러프 애니매틱과 5초 캐릭터 테이프",
         "Anthropic 'Claude 3D Builds' 베타 출시: 대화형 3D 기구·제품 설계, 물리·응력 시뮬레이션 및 STL·3MF·STEP 내보내기",

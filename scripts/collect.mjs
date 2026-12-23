@@ -153,13 +153,20 @@ async function main(args) {
   });
   const items = [...records.values()];
   const seen = items.filter(item => item.already_seen).length;
+  const mmdd = iso => `${iso.slice(5, 7)}/${iso.slice(8, 10)}/${iso.slice(2, 4)}`;
   const output = {
     date, timezone: 'Asia/Seoul', collected_at: seoulTimestamp(), guide_version: '2.0',
     raw_urls_discovered: items.length, already_seen_count: seen, candidate_count: items.length - seen,
     source_groups_checked: [...new Set(sources.map(source => source.group))], successful_sources: successful,
     failed_sources: failed, archive_warnings: archive.warnings, items,
+    watched_accounts: config.watched_accounts ?? {},
     search_queries: config.search_queries.map(query => ({
-      ...query, query: query.query.replaceAll('{since}', shiftDate(date, -2)).replaceAll('{until}', shiftDate(date, 1))
+      ...query,
+      query: query.query
+        .replaceAll('{since}', shiftDate(date, -2))
+        .replaceAll('{until}', shiftDate(date, 1))
+        .replaceAll('{mmdd_today}', mmdd(date))
+        .replaceAll('{mmdd_yesterday}', mmdd(shiftDate(date, -1)))
     }))
   };
   const dir = path.join(root, '_cache');
