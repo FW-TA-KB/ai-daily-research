@@ -131,18 +131,21 @@
     .live-dot{width:.38rem;height:.38rem;border-radius:50%;background:var(--s-tag);display:inline-block}
 
     .head-main{padding:.48rem .65rem .46rem;display:flex;flex-direction:column;justify-content:center;gap:.24rem;min-width:0}
-    .title-row{display:flex;align-items:flex-start;justify-content:space-between;gap:.35rem}
-    .card h3{flex:1;min-width:0;font-size:13.3px;font-weight:780;line-height:1.34;letter-spacing:-.02em;color:var(--title);margin:0}
-    .quick-icons{display:flex;align-items:center;gap:.12rem;flex-shrink:0;margin-top:-1px}
+    .title-row{display:flex;align-items:center;justify-content:space-between;gap:.35rem}
+    .card h3{flex:1;min-width:0;font-size:13.2px;font-weight:780;line-height:1.34;letter-spacing:-.02em;color:var(--title);margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .card.is-expanded h3{white-space:normal}
+    .quick-icons{display:flex;align-items:center;gap:.12rem;flex-shrink:0}
     .entity-row{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;font-size:11.2px;line-height:1.25}
-    .cat-tag{display:inline-flex;align-items:center;padding:.05rem .38rem;border-radius:4px;font-size:10.5px;font-weight:700;background:var(--pill-bg);border:1px solid var(--pill-line);color:var(--body)}
+    .cat-tag{display:inline-flex;align-items:center;padding:.05rem .38rem;border-radius:4px;font-size:10.5px;font-weight:700;background:var(--pill-bg);border:1px solid var(--pill-line);color:var(--body);white-space:nowrap}
     .entity-name{font-weight:650;color:var(--label);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:14rem}
 
-    /* 3줄 개조식 라벨 그리드 */
-    .spec-list{padding:.52rem .72rem .48rem;display:flex;flex-direction:column;gap:.28rem;margin:0}
-    .spec-row{display:grid;grid-template-columns:2.15rem minmax(0,1fr);align-items:baseline;gap:.42rem;font-size:11.9px;line-height:1.43}
-    .spec-key{font-size:10.8px;font-weight:750;color:var(--label);letter-spacing:-.01em;user-select:none}
-    .spec-val{color:var(--body);margin:0}
+    /* 3줄 개조식 라벨 그리드 (기본 1줄 고정 · 클릭 시 상세 펼침) */
+    .spec-list{padding:.5rem .7rem .46rem;display:flex;flex-direction:column;gap:.26rem;margin:0;cursor:pointer}
+    .spec-row{display:grid;grid-template-columns:2.1rem minmax(0,1fr);align-items:baseline;gap:.4rem;font-size:11.8px;line-height:1.42}
+    .spec-key{font-size:10.7px;font-weight:750;color:var(--label);letter-spacing:-.01em;user-select:none;white-space:nowrap}
+    .spec-val{color:var(--body);margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .card.is-expanded .spec-val{white-space:normal}
+    .full-summary{margin:.2rem 0 0;padding-top:.32rem;border-top:1px dashed var(--line-soft);font-size:11.6px;line-height:1.5;color:var(--title);opacity:.88}
 
     /* 하단 푸터 + ① 신호등 이용조건 배지 */
     .card-foot{margin-top:auto;padding:.38rem .68rem .46rem;border-top:1px solid var(--line-soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.32rem}
@@ -589,6 +592,7 @@
     }
 
     let openNotes = new Set();
+    let expandedCards = new Set();
 
     /* ③ 바쁜 날 30초 컷: 오늘의 분야별 1위 요약 스트립 */
     function jumpToCard(item) {
@@ -735,7 +739,8 @@
       const key = itemKey(item);
       const state = stateOf(item);
       const tier = tierOf(item);
-      const entry = el('article', null, `card ${tier.cls}${state.read ? ' is-read' : ''}`);
+      const expanded = expandedCards.has(key);
+      const entry = el('article', null, `card ${tier.cls}${state.read ? ' is-read' : ''}${expanded ? ' is-expanded' : ''}`);
       entry.dataset.item = key;
 
       /* Alt+클릭 또는 빈 영역 더블클릭으로 빠른 읽음 토글 */
@@ -774,6 +779,7 @@
       const headMain = el('div', null, 'head-main');
       const titleRow = el('div', null, 'title-row');
       const title = el('h3', item.title);
+      title.title = item.title;
 
       const iconToggle = (label, field, extraCls = '', ariaLabel = label) => {
         const b = button(label, () => {
@@ -810,12 +816,24 @@
       headMain.append(titleRow, entityRow);
       top.append(stamp, headMain);
 
-      /* 본문 구획: 3줄 개조식 고정 라벨 그리드 */
+      /* 본문 구획: 3줄 개조식 고정 라벨 그리드 (1줄 고정 · 클릭 시 상세 원문 요약 펼침) */
       const specBox = el('div', null, 'spec-list');
+      specBox.title = expanded ? '클릭하여 접기' : '클릭하여 전체 상세 설명 펼치기';
+      specBox.addEventListener('click', e => {
+        if (e.altKey) return;
+        if (expandedCards.has(key)) expandedCards.delete(key);
+        else expandedCards.add(key);
+        renderCards();
+      });
       for (const row of specsOf(item)) {
         const line = el('div', null, 'spec-row');
-        line.append(el('span', row.label, 'spec-key'), el('p', row.text, 'spec-val'));
+        const val = el('p', row.text, 'spec-val');
+        val.title = row.text;
+        line.append(el('span', row.label, 'spec-key'), val);
         specBox.append(line);
+      }
+      if (expanded && item.summary) {
+        specBox.append(el('p', item.summary, 'full-summary'));
       }
 
       /* 하단 푸터: ① 신호등 이용조건 배지 + ⑤ 라이트박스 미리보기 + 출처·보조 + ✎ 메모 | 구글챗 복사 */
@@ -828,7 +846,7 @@
 
       const pKind = previewKind(item.visual_url);
       if (pKind) {
-        const pBtn = button(pKind === 'video' ? '▶ 미리보기' : '🖼 미리보기', () => openLightbox(item));
+        const pBtn = button(pKind === 'video' ? '▶ 영상 보기' : '이미지 보기', () => openLightbox(item));
         pBtn.className = 'preview-btn';
         pBtn.title = '새 탭 이동 없이 화면에서 바로 보기';
         left.append(pBtn);
