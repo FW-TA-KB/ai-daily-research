@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>AI 일일 리서치</title>
+  <style>
+    :root{color-scheme:light;--bg:#f5f4ee;--paper:#fffefa;--ink:#17201c;--muted:#526058;--line:#d6d9cc;--accent:#205840;--soft:#e5efe2;--key:#d8ee6c;--key-ink:#223015;--shadow:0 8px 24px #17201c0a}
+    :root[data-theme="dark"]{color-scheme:dark;--bg:#151c18;--paper:#1d2721;--ink:#ebf0e7;--muted:#a7b9a9;--line:#39483f;--accent:#aae4b6;--soft:#2b3d30;--key:#d8ee6c;--key-ink:#223015;--shadow:0 8px 24px #0002}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,"Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+    [hidden]{display:none!important}
+    a{color:var(--accent);text-underline-offset:3px}
+    button,select,input{font:inherit;color:inherit}
+    button,select,input[type="search"],input[type="text"]{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:.45rem .7rem;min-height:2.55rem}
+    button,select,summary{cursor:pointer}
+    button:hover:not(:disabled),a:hover{color:var(--accent)}
+    button:disabled{opacity:.48;cursor:not-allowed}
+    :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+    .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+    .mast{border-bottom:1px solid var(--line);padding:1.55rem 0 1.35rem}
+    .topline,.issue,.toolbar,.filters,.meta,.links,.actions,.footer{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem}
+    .topline,.issue,.toolbar,.footer{justify-content:space-between}
+    .eyebrow{font-size:.77rem;font-weight:800;letter-spacing:.14em;color:var(--accent);margin:0}
+    h1{font-size:clamp(2.1rem,6vw,4.25rem);letter-spacing:-.075em;line-height:1.1;margin:.55rem 0 .45rem}
+    .lede,.hint{margin:0;color:var(--muted)}
+    .issue{margin-top:1.4rem}
+    .issue strong{font-variant-numeric:tabular-nums}
+    main{padding:1.25rem 0 3rem}
+    .panel,.card,.empty{border:1px solid var(--line);background:var(--paper);border-radius:14px;box-shadow:var(--shadow)}
+    .panel,.empty{padding:1rem 1.12rem;margin-bottom:1rem}
+    .panel h2,.empty h2{margin:0 0 .55rem;font-size:1rem;letter-spacing:-.02em}
+    .stats{display:grid;grid-template-columns:repeat(5,1fr);margin:0;padding:0}
+    .stats>div{border-left:1px solid var(--line);padding:.2rem .7rem .2rem 1rem}
+    .stats>div:first-child{border-left:0;padding-left:0}
+    dt{font-size:.8rem;color:var(--muted)}
+    dd{margin:0;font-size:clamp(1.15rem,3.4vw,1.8rem);font-weight:780;line-height:1.25;font-variant-numeric:tabular-nums}
+    dd small{font-size:.75rem;color:var(--muted);font-weight:600}
+    details{border-top:1px solid var(--line);margin-top:.8rem;padding-top:.6rem}
+    summary{color:var(--accent);font-weight:700;font-size:.9rem}
+    details p,details ul{margin:.45rem 0}
+    details ul{padding-left:1.25rem}
+    .detail-label{font-weight:700;margin-top:.8rem}
+    .toolbar label{display:flex;align-items:center;gap:.45rem}
+    .toolbar .query{flex:1 1 240px}
+    .query input{width:100%;min-width:0}
+    .filters{margin-top:.7rem}
+    .filters button{border-radius:999px;padding:.24rem .7rem;min-height:2.15rem;font-size:.86rem}
+    .filters button[aria-pressed="true"],.actions button[aria-pressed="true"]{background:var(--soft);color:var(--accent);border-color:var(--accent);font-weight:750}
+    .count{font-size:.72rem;color:var(--muted);margin-left:.38rem;font-variant-numeric:tabular-nums}
+    .footer{margin:.25rem 0 .8rem;color:var(--muted);font-size:.9rem}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}
+    .card{padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.62rem}
+    .card.is-read{opacity:.7}
+    .card.is-read:is(:hover,:focus-within){opacity:1}
+    .card h3{font-size:1.18rem;line-height:1.37;letter-spacing:-.038em;margin:0}
+    .card p{margin:0}
+    .meta{font-size:.79rem;color:var(--muted)}
+    .badge{border-radius:5px;padding:.12rem .45rem;background:var(--soft);color:var(--accent);font-weight:720}
+    .badge.featured{background:var(--key);color:var(--key-ink)}
+    .score{font-weight:800;color:var(--ink);text-decoration:underline dotted;text-underline-offset:3px}
+    .tags{display:flex;flex-wrap:wrap;gap:.4rem;color:var(--muted);font-size:.79rem}
+    .links{margin-top:auto;gap:.45rem .75rem;font-size:.87rem;font-weight:680}
+    .actions{border-top:1px solid var(--line);padding-top:.55rem}
+    .actions button{font-size:.78rem;min-height:2rem;padding:.28rem .5rem}
+    .note{display:flex;align-items:center;gap:.55rem;font-size:.85rem;color:var(--muted)}
+    .note input{flex:1;min-width:0}
+    #toast{position:fixed;bottom:1rem;right:1rem;left:auto;max-width:min(26rem,calc(100% - 2rem));background:var(--ink);color:var(--paper);padding:.7rem 1rem;border-radius:8px;box-shadow:var(--shadow);z-index:3}
+    .sr-only{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+    @media(max-width:700px){.wrap{width:calc(100% - 28px)}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,1fr);row-gap:.65rem}.stats>div:nth-child(4){padding-left:0;border-left:0}}
+    @media(max-width:380px){.stats{grid-template-columns:repeat(2,1fr)}.stats>div:nth-child(4){padding-left:.7rem;border-left:1px solid var(--line)}.stats>div:nth-child(odd){padding-left:0;border-left:0}}
+  </style>
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap">
+      <div class="topline">
+        <p class="eyebrow">리서치 아카이브 · ASIA/SEOUL</p>
+        <button id="theme" type="button">다크 모드</button>
+      </div>
+      <h1>AI 일일 리서치</h1>
+      <p class="lede">디자인부터 후반 제작까지, 원문과 시각 자료로 확인하는 제작 소식.</p>
+      <div class="issue">
+        <strong id="issue">일일 아카이브</strong>
+        <nav class="meta" aria-label="발행일 선택">
+          <button type="button" id="previous" disabled>◀ 이전</button>
+          <label class="sr-only" for="dates">발행일</label>
+          <select id="dates" disabled><option>날짜 불러오는 중</option></select>
+          <button type="button" id="next" disabled>다음 ▶</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="notice" class="empty" aria-live="polite">
+      <h2 id="notice-title">아카이브를 불러오는 중입니다</h2>
+      <p class="hint" id="notice-text">잠시만 기다려 주세요.</p>
+    </section>
+    <section id="quality" class="panel" aria-labelledby="quality-title" hidden>
+      <h2 id="quality-title">일일 수집 품질</h2>
+      <dl class="stats" id="stats"></dl>
+      <details id="holds"><summary>보류(미확인)</summary><ul id="hold-list"></ul></details>
+      <details id="coverage"><summary>수집 메모와 실패 출처</summary><div id="coverage-body"></div></details>
+    </section>
+    <section class="panel" id="controls" aria-label="후보 검색 및 필터" hidden>
+      <div class="toolbar">
+        <label class="query"><span class="sr-only">키워드·태그·작성자 검색</span><input type="search" id="search" placeholder="키워드·태그·작성자 검색"></label>
+        <label><span>정렬</span><select id="sort"><option value="score">점수 높은순</option><option value="category">분야별</option><option value="recent">최신순</option></select></label>
+        <button id="copy-favorites" type="button">찜한 항목 일괄 복사 <span id="fav-count"></span></button>
+      </div>
+      <div class="filters" id="modes" role="group" aria-label="상태 및 우선순위"></div>
+      <div class="filters" id="categories" role="group" aria-label="분야"></div>
+      <div class="filters" id="subareas" role="group" aria-label="AI 디자인 세부 분야" hidden></div>
+    </section>
+    <div class="footer" id="list-head" hidden>
+      <span id="result-count" aria-live="polite"></span>
+      <button type="button" id="read-all">현재 목록 모두 읽음 처리</button>
+    </div>
+    <section aria-label="리서치 후보" class="grid" id="cards"></section>
+    <div id="toast" role="status" hidden></div>
+  </main>
+  <script>
+    'use strict';
+    const $ = id => document.getElementById(id);
+    const cats = ['전체','AI 디자인','모델·툴','오픈소스','프롬프트','스타일','밈','LLM','후반 제작'];
+    const subAreas = ['전체','브랜드·그래픽','UI/UX·웹','모션','광고·제품','벡터·3D','생산성·협업'];
+    const modes = [['all','전체'],['featured','★ 주목(80+)'],['normal','일반'],['reference','참고/레퍼런스'],['unread','안 읽음'],['starred','내가 찜한 후보']];
+    const scoreLabels = {freshness:'최신성',utility:'제작 활용성',differentiation:'차별성',visual:'시각 증거',reliability:'출처 신뢰도',community:'커뮤니티'};
+    const storageKey = 'ai-daily-research:v1:' + new URL('.', location.href).pathname;
+    const filters = {mode:'all',category:'전체',subarea:'전체'};
+    let archive = [], activeDate = '', daily, requestId = 0, toastTimer;
+    let personal = Object.create(null);
+    try { Object.assign(personal, JSON.parse(localStorage.getItem(storageKey) || '{}')); } catch {}
+
+    function el(tag, text, className) {
+      const node = document.createElement(tag);
+      if (text != null) node.textContent = text;
+      if (className) node.className = className;
+      return node;
+    }
+    function toast(text) {
+      $('toast').textContent = text;
+      $('toast').hidden = false;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { $('toast').hidden = true; }, 3000);
+    }
+    function store() {
+      try { localStorage.setItem(storageKey, JSON.stringify(personal)); }
+      catch { toast('이 브라우저에 개인 상태를 저장할 수 없습니다. 현재 탭에만 반영됩니다.'); }
+    }
+    function link(text, value) {
+      try {
+        const url = new URL(value);
+        if (!['http:', 'https:'].includes(url.protocol) || url.username || url.password) return null;
+        const a = el('a', text);
+        a.href = url.href;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        return a;
+      } catch { return null; }
+    }
+    function appendLink(container, text, url) {
+      const a = link(text, url);
+      if (a) container.append(a);
+    }
+    function button(text, action) {
+      const b = el('button', text);
+      b.type = 'button';
+      b.addEventListener('click', action);
+      return b;
+    }
+    function setTheme(theme) {
+      document.documentElement.dataset.theme = theme;
+      $('theme').textContent = theme === 'dark' ? '라이트 모드' : '다크 모드';
+      $('theme').setAttribute('aria-pressed', String(theme === 'dark'));
+    }
+    let theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    try { theme = localStorage.getItem(storageKey + ':theme') || theme; } catch {}
+    setTheme(theme);
+    $('theme').addEventListener('click', () => {
+      theme = theme === 'light' ? 'dark' : 'light';
+      setTheme(theme);
+      try { localStorage.setItem(storageKey + ':theme', theme); } catch {}
+    });
+
+    const itemKey = item => item.dedup_key || item.source_url || item.id;
+    const stateOf = item => personal[itemKey(item)] || {};
+    const snapshot = item => ({category:item.category,title:item.title,summary:item.summary,source_url:item.source_url});
+    const shareText = item => `[${item.category}] ${item.title}\n${item.summary}\n원문: ${item.source_url}`;
+    const favoriteCount = () => Object.values(personal).filter(state => state?.starred && state.item).length;
+    function updateState(item, update) {
+      const state = {...stateOf(item), ...update};
+      if (state.starred) state.item = snapshot(item);
+      else delete state.item;
+      if (state.starred || state.read || state.note) personal[itemKey(item)] = state;
+      else delete personal[itemKey(item)];
+    }
+    async function copy(text, success) {
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch {
+        const active = document.activeElement;
+        const buffer = el('textarea');
+        buffer.value = text;
+        buffer.readOnly = true;
+        buffer.style.cssText = 'position:fixed;left:-9999px';
+        document.body.append(buffer);
+        buffer.select();
+        let ok = false;
+        try { ok = document.execCommand('copy'); } catch {}
+        buffer.remove();
+        active?.focus();
+        if (!ok) { toast('클립보드 복사를 허용하지 않는 환경입니다.'); return; }
+      }
+      toast(success);
+    }
+    $('copy-favorites').addEventListener('click', () => {
+      const favorites = Object.values(personal).filter(state => state?.starred && state.item);
+      if (!favorites.length) return;
+      copy(favorites.map(state => `### ${shareText(state.item)}${state.note ? `\n메모: ${state.note}` : ''}`).join('\n\n'), `찜한 항목 ${favorites.length}건을 복사했습니다.`);
+    });
+    const percent = value => Number.isFinite(value) ? `${Math.round(100 * value)}%` : '—';
+    const count = value => Number.isFinite(value) ? value.toLocaleString('ko-KR') : '—';
+    function renderQuality() {
+      const metrics = daily.metrics || {};
+      const issue = archive.find(day => day.date === activeDate) || {};
+      const holdItems = [...(daily.holds || []), ...daily.items.filter(item => item.status === '보류')];
+      const values = [
+        ['확인 후보',count(metrics.verified_count),'건'],
+        ['AI 디자인',count(issue.design_count ?? metrics.category_counts?.['AI 디자인']),' / 15건 목표'],
+        ['주목(80+) ',count(issue.featured_count ?? daily.items.filter(item => item.status === '확인' && item.priority === '주목').length),'건'],
+        ['24h 최신 비율',percent(issue.freshness_24h_ratio ?? (metrics.verified_count ? metrics.freshness_24h_count / metrics.verified_count : 0)),''],
+        ['시각 자료 비율',percent(metrics.visual_evidence_ratio),'']
+      ];
+      $('stats').replaceChildren(...values.map(([label,value,suffix]) => {
+        const box = el('div'), term = el('dt',label), number = el('dd',value);
+        if (suffix) number.append(el('small',suffix));
+        box.append(term,number);
+        return box;
+      }));
+      $('holds').open = false;
+      $('holds').querySelector('summary').textContent = `보류(미확인) · ${holdItems.length}건`;
+      $('hold-list').replaceChildren(...(holdItems.length ? holdItems.map(item => {
+        const row = el('li', `[${item.category}] ${item.title} — ${item.reason || item.summary || '검증 대기'} `);
+        appendLink(row, '후보 링크 ↗', item.source_url);
+        return row;
+      }) : [el('li', '보류 후보가 없습니다.')]));
+      $('coverage').open = false;
+      const failed = metrics.failed_sources || [];
+      $('coverage').querySelector('summary').textContent = `수집 메모와 실패 출처 · 실패 ${failed.length}곳`;
+      const detail = $('coverage-body');
+      detail.replaceChildren(
+        el('p',`발견 ${count(metrics.raw_urls_discovered)} · 참고 ${count(metrics.reference_count)} · 제외 ${count(metrics.excluded_count)} · 공식/원작자 ${percent(metrics.official_or_creator_ratio)}`),
+        el('p',`확인한 출처 그룹: ${metrics.source_groups_checked?.join(' · ') || '기록 없음'}`),
+        el('p',metrics.coverage_notes || '수집 메모가 없습니다.')
+      );
+      if (failed.length) {
+        const list = el('ul');
+        for (const source of failed) {
+          const row = el('li', typeof source === 'string' ? source : [source.name || source.id || '출처', source.error || source.reason].filter(Boolean).join(' · '));
+          if (typeof source !== 'string') { row.append(' '); appendLink(row,'출처 ↗',source.url); }
+          list.append(row);
+        }
+        detail.append(el('p','실패 출처','detail-label'),list);
+      }
+    }
+
+    const items = () => daily?.items.filter(item => item.status !== '보류') ?? [];
+    const reference = item => item.status === '참고' || item.priority === '참고' || item.is_design_reference_only;
+    function selectedItems() {
+      const query = $('search').value.trim().toLocaleLowerCase('ko-KR').split(/\s+/).filter(Boolean);
+      const result = items().filter(item => {
+        const state = stateOf(item);
+        const { mode, category, subarea } = filters;
+        if (mode === 'featured' && (reference(item) || item.priority !== '주목')) return false;
+        if (mode === 'normal' && (reference(item) || item.priority !== '일반')) return false;
+        if (mode === 'reference' && !reference(item)) return false;
+        if (mode === 'unread' && state.read || mode === 'starred' && !state.starred) return false;
+        if (category !== '전체' && category !== item.category) return false;
+        if (category === 'AI 디자인' && subarea !== '전체' && subarea !== item.sub_area) return false;
+        const searchable = [item.title,item.summary,item.author,item.category,item.sub_area,...(item.tags || [])].join(' ').toLocaleLowerCase('ko-KR');
+        return query.every(word => searchable.includes(word));
+      });
+      const score = (a,b) => (b.score?.total ?? 0) - (a.score?.total ?? 0);
+      const dateValue = item => Date.parse(item.original_published_at) || -Infinity;
+      if ($('sort').value === 'category') return result.sort((a,b) => cats.indexOf(a.category) - cats.indexOf(b.category) || score(a,b));
+      if ($('sort').value === 'recent') return result.sort((a,b) => dateValue(b) - dateValue(a) || score(a,b));
+      return result.sort(score);
+    }
+    function chips(id, entries, selected, onClick) {
+      const box = $(id);
+      const wanted = box.contains(document.activeElement) ? document.activeElement.dataset.value : null;
+      box.replaceChildren(...entries.map(([value,label,n]) => {
+        const b = button(label, () => onClick(value));
+        b.setAttribute('aria-pressed', String(value === selected));
+        b.dataset.value = value;
+        if (n !== undefined) b.append(el('span', n, 'count'));
+        return b;
+      }));
+      if (wanted) [...box.children].find(b => b.dataset.value === wanted)?.focus();
+    }
+    function renderFilters() {
+      const all = items();
+      chips('modes', modes, filters.mode, value => { filters.mode = value; renderFilters(); renderCards(); });
+      chips('categories', cats.map(value => [value, value, value === '전체' ? all.length : all.filter(item => item.category === value).length]),
+        filters.category, value => { filters.category = value; filters.subarea = '전체'; renderFilters(); renderCards(); });
+      $('subareas').hidden = filters.category !== 'AI 디자인';
+      if (!$('subareas').hidden) chips('subareas', subAreas.map(value => [value,value]), filters.subarea, value => {
+        filters.subarea = value; renderFilters(); renderCards();
+      });
+    }
+    function card(item) {
+      const state = stateOf(item);
+      const entry = el('article', null, 'card' + (state.read ? ' is-read' : ''));
+      entry.dataset.item = itemKey(item);
+      const meta = el('div', null, 'meta');
+      meta.append(el('span', item.priority, 'badge' + (item.priority === '주목' ? ' featured' : '')));
+      if (Number.isFinite(item.score?.total)) {
+        const score = el('span', `${item.score.total}점`, 'score');
+        score.tabIndex = 0;
+        score.title = Object.entries(scoreLabels).map(([key,label]) => `${label}: ${item.score[key]}점`).join(' · ');
+        score.setAttribute('aria-label', `${item.score.total}점 · ${score.title}`);
+        meta.append(score);
+      }
+      meta.append(el('span', [item.category,item.sub_area].filter(Boolean).join(' / ')),el('span',item.freshness,'badge'));
+      if (item.author) meta.append(el('span', item.author));
+      if (item.is_design_reference_only) meta.append(el('span', '디자인 레퍼런스'));
+      const tags = el('div',null,'tags');
+      for (const tag of item.tags || []) tags.append(el('span',`#${tag}`));
+      const links = el('div',null,'links');
+      appendLink(links,'원문 보기 ↗',item.source_url);
+      appendLink(links,'시각 자료/데모 ↗',item.visual_url);
+      for (const extra of item.additional_urls || []) appendLink(links,`${extra.label} ↗`,extra.url);
+      const actions = el('div',null,'actions');
+      const toggle = (text, field) => {
+        const b = button(text, () => {
+          updateState(item, { [field]: !stateOf(item)[field] });
+          store(); renderCards();
+          const sameCard = [...$('cards').children].find(node => node.dataset.item === itemKey(item));
+          (sameCard?.querySelector(`[data-action="${field}"]`) || $('result-count')).focus();
+        });
+        b.dataset.action = field;
+        b.setAttribute('aria-pressed', String(Boolean(state[field])));
+        return b;
+      };
+      actions.append(toggle('✓ 읽음', 'read'),toggle('★ 찜하기', 'starred'),button('공유 복사',() => copy(shareText(item),'공유 텍스트를 복사했습니다.')));
+      const label = el('label','메모','note');
+      const note = el('input');
+      note.type = 'text';
+      note.maxLength = 240;
+      note.placeholder = '개인 한 줄 메모';
+      note.value = state.note || '';
+      note.addEventListener('input', () => { updateState(item, { note: note.value }); store(); });
+      label.append(note);
+      entry.append(meta, el('h3', item.title), el('p', item.summary), tags, links, actions, label);
+      return entry;
+    }
+    function renderCards() {
+      const visible = selectedItems();
+      $('result-count').textContent = `${visible.length}건 표시 · 전체 ${items().length}건`;
+      $('result-count').tabIndex = -1;
+      $('read-all').disabled = !visible.some(item => !stateOf(item).read);
+      const favorites = favoriteCount();
+      $('fav-count').textContent = `(${favorites})`;
+      $('copy-favorites').disabled = !favorites;
+      $('cards').replaceChildren(...(visible.length ? visible.map(card) : [el('p','표시할 후보가 없습니다. 필터를 바꾸거나 검색어를 지워 보세요.','hint')]));
+    }
+    $('search').addEventListener('input', renderCards);
+    $('sort').addEventListener('change', renderCards);
+    $('read-all').addEventListener('click', () => {
+      const visible = selectedItems().filter(item => !stateOf(item).read);
+      if (!visible.length) return;
+      visible.forEach(item => updateState(item, { read: true }));
+      store(); renderCards();
+      $('result-count').focus();
+      toast(`${visible.length}건을 읽음 처리했습니다.`);
+    });
+
+    const validDate = date => typeof date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(date);
+    const getJson = async url => {
+      const response = await fetch(url, {cache:'no-cache'});
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return response.json();
+    };
+    function notice(title,text) {
+      $('notice-title').textContent = title;
+      $('notice-text').textContent = text;
+      $('notice').hidden = false;
+    }
+    function showDay(visible) {
+      for (const id of ['quality','controls','list-head','cards']) $(id).hidden = !visible;
+    }
+    function nav() {
+      const i = archive.findIndex(day => day.date === activeDate);
+      $('issue').textContent = activeDate ? `${activeDate} 발행분` : '일일 아카이브';
+      $('dates').value = i >= 0 ? activeDate : '';
+      $('previous').disabled = i < 0 || i >= archive.length - 1;
+      $('next').disabled = i <= 0;
+    }
+    function urlDate() {
+      const hash = location.hash.slice(1);
+      return new URLSearchParams(location.search).get('date') || new URLSearchParams(hash).get('date') || (validDate(hash) ? hash : null);
+    }
+    let latestDate = '';
+    async function loadDay(date) {
+      if (!validDate(date)) return;
+      activeDate = date;
+      daily = null;
+      nav(); showDay(false);
+      const token = ++requestId;
+      notice('일일 후보를 불러오는 중입니다', `${date} 발행분`);
+      try {
+        const data = await getJson(`./data/${date}.json`);
+        if (token !== requestId) return;
+        if (data.date !== date || !Array.isArray(data.items)) throw new Error('데이터 형식 오류');
+        daily = data;
+        $('notice').hidden = true;
+        renderQuality(); renderFilters(); renderCards(); showDay(true);
+      } catch (error) {
+        if (token === requestId) notice('이 날짜의 자료를 열 수 없습니다', `${date} (${error.message}). 발행일 목록에서 다른 날짜를 선택해 주세요.`);
+      }
+    }
+    function chooseDate(date) {
+      if (!validDate(date) || date === activeDate) return;
+      const url = new URL(location.href);
+      url.searchParams.set('date',date);
+      url.hash = '';
+      history.pushState(null,'',url);
+      void loadDay(date);
+    }
+    const onRoute = () => {
+      if (!latestDate) return;
+      const requested = urlDate();
+      const date = validDate(requested) ? requested : latestDate;
+      if (date !== activeDate) void loadDay(date);
+    };
+    window.addEventListener('popstate', onRoute);
+    window.addEventListener('hashchange', onRoute);
+    $('dates').addEventListener('change', () => chooseDate($('dates').value));
+    $('previous').addEventListener('click', () => chooseDate(archive[archive.findIndex(day => day.date === activeDate) + 1]?.date));
+    $('next').addEventListener('click', () => chooseDate(archive[archive.findIndex(day => day.date === activeDate) - 1]?.date));
+    async function start() {
+      if (location.protocol === 'file:') {
+        notice('로컬 웹 서버에서 열어 주세요', '브라우저에서 파일을 직접 열면 JSON을 읽을 수 없습니다. README의 로컬 서버 실행 방법을 확인해 주세요.');
+        return;
+      }
+      try {
+        const index = await getJson('./data/index.json');
+        archive = (Array.isArray(index.days) ? index.days : []).filter(day => validDate(day.date)).sort((a,b) => b.date.localeCompare(a.date));
+        latestDate = archive.some(day => day.date === index.latest_date) ? index.latest_date : archive[0]?.date;
+        if (!latestDate) throw new Error('발행 목록이 비어 있음');
+        const prompt = el('option','발행일 선택');
+        prompt.value = ''; prompt.disabled = true;
+        $('dates').replaceChildren(prompt, ...archive.map(day => {
+          const option = el('option',day.date);
+          option.value = day.date;
+          return option;
+        }));
+        $('dates').disabled = false;
+        onRoute();
+      } catch (error) {
+        $('dates').replaceChildren(el('option','발행일 없음'));
+        notice('아직 공개된 발행분을 열 수 없습니다', `일일 JSON을 작성하고 node scripts/validate.mjs --fix를 실행해 발행 목록을 만들어 주세요. (${error.message})`);
+      }
+    }
+    void start();
+  </script>
+</body>
+</html>

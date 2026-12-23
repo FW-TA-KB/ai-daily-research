@@ -1,0 +1,12 @@
+# TA 관리 문서 및 로컬 캐시는 공개 GitHub 저장소에 커밋하지 않음
+AGENTS.md
+STATUS.md
+TODO.md
+_cache/
+node_modules/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.key
+*키*.txt
