@@ -136,15 +136,16 @@
     .card.is-expanded .spec-val{white-space:normal}
     .full-summary{margin:.2rem 0 0;padding-top:.32rem;border-top:1px dashed var(--line-soft);font-size:11.6px;line-height:1.5;color:var(--title);opacity:.88}
 
-    /* 하단 푸터 + ① 신호등 이용조건 배지 */
-    .card-foot{margin-top:auto;padding:.38rem .68rem .46rem;border-top:1px solid var(--line-soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.32rem}
-    .foot-left,.foot-right{display:flex;flex-wrap:wrap;align-items:center;gap:.32rem}
-    .access-pill{display:inline-flex;align-items:center;gap:.26rem;border-radius:999px;padding:.07rem .48rem;font-size:10.8px;font-weight:720;white-space:nowrap;border:1px solid var(--lim-line);background:var(--lim-bg);color:var(--lim-ink)}
-    .access-pill::before{content:"";width:.38rem;height:.38rem;border-radius:50%;background:currentColor}
+    /* 하단 푸터 (4열 와이드 화면에서도 1줄 고정 정렬) + ① 신호등 이용조건 배지 */
+    .card-foot{margin-top:auto;padding:.38rem .68rem .46rem;border-top:1px solid var(--line-soft);display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:.28rem}
+    .foot-left{display:flex;flex-wrap:nowrap;align-items:center;gap:.24rem;min-width:0;overflow:hidden}
+    .foot-right{display:flex;align-items:center;flex-shrink:0}
+    .access-pill{display:inline-flex;align-items:center;gap:.24rem;border-radius:999px;padding:.07rem .44rem;font-size:10.6px;font-weight:720;white-space:nowrap;border:1px solid var(--lim-line);background:var(--lim-bg);color:var(--lim-ink);flex-shrink:0}
+    .access-pill::before{content:"";width:.36rem;height:.36rem;border-radius:50%;background:currentColor}
     .access-pill.open{background:var(--open-bg);border-color:var(--open-line);color:var(--open-ink)}
     .access-pill.paid{background:var(--paid-bg);border-color:var(--paid-line);color:var(--paid-ink)}
-    .foot-link,.preview-btn{font-size:11.2px;font-weight:650;color:var(--body);white-space:nowrap;padding:.06rem .28rem;border-radius:5px;min-height:1.4rem;background:transparent;border:1px solid transparent}
-    .preview-btn{background:var(--pill-bg);border-color:var(--pill-line);color:var(--title)}
+    .foot-link,.preview-btn{font-size:11px;font-weight:650;color:var(--body);white-space:nowrap;padding:.05rem .24rem;border-radius:5px;min-height:1.38rem;background:transparent;border:1px solid transparent;flex-shrink:0}
+    .preview-btn{background:var(--pill-bg);border-color:var(--pill-line);color:var(--title);padding:.05rem .36rem}
     .foot-link:hover,.preview-btn:hover{color:var(--title);background:var(--btn-hover)}
 
     .icon-btn{border-radius:6px;padding:.06rem .32rem;min-height:1.38rem;font-size:11.2px;color:var(--muted);background:transparent;border:1px solid transparent}
@@ -829,7 +830,7 @@
 
       const pKind = previewKind(item.visual_url);
       if (pKind) {
-        const pBtn = button(pKind === 'video' ? '▶ 영상 보기' : '이미지 보기', () => openLightbox(item));
+        const pBtn = button(pKind === 'video' ? '▶ 영상' : '미리보기', () => openLightbox(item));
         pBtn.className = 'preview-btn';
         pBtn.title = '새 탭 이동 없이 화면에서 바로 보기';
         left.append(pBtn);
