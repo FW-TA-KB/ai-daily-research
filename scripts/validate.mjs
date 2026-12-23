@@ -5,6 +5,7 @@ import { isDate, normalizeUrl, readJson, root, seoulTimestamp, shiftDate } from 
 export const categories = ['AI 디자인', '모델·툴', '오픈소스', '프롬프트', '스타일', '밈', 'LLM', '후반 제작'];
 const freshness = ['24h', '48h', '최근 보완', '날짜 미확인'];
 const statuses = ['확인', '참고', '보류'];
+const accessTiers = ['open', 'paid', 'limited'];
 const weights = { freshness: 20, utility: 30, differentiation: 20, visual: 15, reliability: 10, community: 5 };
 const record = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 const nonempty = value => typeof value === 'string' && value.trim().length > 0;
@@ -122,6 +123,13 @@ export function validateDay(input, date, { fix = false } = {}) {
     required(item.original_published_at === null || isDate(item.original_published_at) || timestamp(item.original_published_at), `${label}.original_published_at: ISO 날짜·시각 또는 null 필요`);
     required(timestamp(item.collected_at), `${label}.collected_at: 시간대가 명시된 ISO 시각 필요`);
     required(item.sub_area == null || typeof item.sub_area === 'string', `${label}.sub_area: 문자열 필요`);
+    required(item.entity == null || nonempty(item.entity), `${label}.entity: 비어 있지 않은 문자열 필요`);
+    required(item.access_tier == null || accessTiers.includes(item.access_tier), `${label}.access_tier: open | paid | limited 필요`);
+    required(item.access_label == null || nonempty(item.access_label), `${label}.access_label: 비어 있지 않은 문자열 필요`);
+    if (item.specs != null) {
+      required(Array.isArray(item.specs) && item.specs.length >= 2 && item.specs.length <= 4
+        && item.specs.every(row => record(row) && nonempty(row.label) && nonempty(row.text)), `${label}.specs: 2~4개의 {label, text} 배열 필요`);
+    }
     required(Array.isArray(item.tags) && item.tags.every(nonempty), `${label}.tags: 문자열 배열 필요`);
     for (const field of ['is_design_reference_only', 'is_official_or_creator']) required(item[field] === undefined
       || typeof item[field] === 'boolean', `${label}.${field}: 불리언 필요`);

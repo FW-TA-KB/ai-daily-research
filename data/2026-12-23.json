@@ -81,7 +81,7 @@
   "items": [
     {
       "dedup_key": "Darwin & Verne|Eugin AI-First Brand Identity|2026-12-22",
-      "title": "Darwin & Verne, AI 도구가 레이아웃을 바꿔도 로고 비례·타이포 위계를 유지하는 Eugin 'AI-First' 브랜드 아이덴티티 공개",
+      "title": "가로·세로 자동 변환에도 로고 비례 유지",
       "category": "AI 디자인",
       "sub_area": "브랜드·그래픽",
       "tags": [
@@ -111,11 +111,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": false,
-      "id": "2026-12-23-001"
+      "id": "2026-12-23-001",
+      "entity": "Darwin & Verne",
+      "access_tier": "limited",
+      "access_label": "제작 사례",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "AI 레이아웃 변환에도 로고 비례와 타이포 위계를 유지하는 Eugin 리브랜딩"
+        },
+        {
+          "label": "구성",
+          "text": "배아 세포의 만남을 형상화한 심벌과 편집 가능한 원본·규칙 시트로 구성"
+        },
+        {
+          "label": "조건",
+          "text": "고정 요소와 가변 요소를 구분해 가로·세로 포맷 전환에 적용"
+        }
+      ]
     },
     {
       "dedup_key": "Recraft|Best AI Drawing Generators SVG Comparison|2026-12-22",
-      "title": "Recraft, AI 드로잉 생성기 7종 실무 비교 및 편집 가능한 SVG 라인아트 변환 가이드 공개",
+      "title": "AI 드로잉 도구 7종과 SVG 출력 비교",
       "category": "AI 디자인",
       "sub_area": "브랜드·그래픽",
       "tags": [
@@ -145,11 +162,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-002"
+      "id": "2026-12-23-002",
+      "entity": "Recraft",
+      "access_tier": "open",
+      "access_label": "브리프 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "드로잉 도구 7종의 스타일·입출력 비교와 V4.1 라인아트 테스트 결과 공개"
+        },
+        {
+          "label": "방법",
+          "text": "연필·잉크·목탄 스타일과 사진·스케치 입력, 편집용 SVG 출력 비교"
+        },
+        {
+          "label": "조건",
+          "text": "즉시 실행 가능한 드로잉 브리프 3종과 도구별 상업적 권리 조건 제시"
+        }
+      ]
     },
     {
       "dedup_key": "Creative Bloq|2027 Graphic Design Trends AI Authorship|2026-12-22",
-      "title": "2027 그래픽 디자인 8대 트렌드 전망: AI 시각물 범람에 맞선 제작 과정 증명과 자립형 브랜드 가이드라인",
+      "title": "2027 그래픽 디자인 8대 트렌드 전망",
       "category": "AI 디자인",
       "sub_area": "브랜드·그래픽",
       "tags": [
@@ -179,11 +213,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": false,
-      "id": "2026-12-23-003"
+      "id": "2026-12-23-003",
+      "entity": "Creative Bloq",
+      "access_tier": "limited",
+      "access_label": "트렌드 전망",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "AI가 손그림 질감까지 재현하는 환경에서 현업 리더가 꼽은 8대 디자인 전망"
+        },
+        {
+          "label": "방법",
+          "text": "메이킹 필름으로 인간 저작성을 보여주고 촉각적 패키지 구조로 화면과 차별화"
+        },
+        {
+          "label": "조건",
+          "text": "반복 로고 목업 GIF 대신 고객사가 자립 운영할 브랜드 시스템에 주목"
+        }
+      ]
     },
     {
       "dedup_key": "FORCEpkg|AI Packaging Design Prepress Hidden Costs|2026-12-21",
-      "title": "FORCEpkg, AI 패키지 디자인 시안을 인쇄용 칼선(Die-line)으로 전환할 때의 프리프레스 재작업과 실무 한계 분석",
+      "title": "AI 패키지 시안의 인쇄 칼선 재작업 분석",
       "category": "AI 디자인",
       "sub_area": "브랜드·그래픽",
       "tags": [
@@ -213,11 +264,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-004"
+      "id": "2026-12-23-004",
+      "entity": "Tom Newmaster · FORCEpkg",
+      "access_tier": "limited",
+      "access_label": "실무 분석",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "콘셉트용 AI 패키지 렌더를 인쇄 데이터로 옮길 때의 재작업 비용 분석"
+        },
+        {
+          "label": "구성",
+          "text": "플렉소·그라비어·오프셋용 편집 레이어와 칼선·별색·기판별 분판 구분"
+        },
+        {
+          "label": "조건",
+          "text": "인쇄용 파일 재구축 비용과 브랜드별 AI 사용 제한을 사전 검토"
+        }
+      ]
     },
     {
       "dedup_key": "Supernova|Agent-Ready Design System 5-Layer Checklist|2026-12-22",
-      "title": "Supernova, AI 코딩 에이전트가 디자인 시스템을 오차 없이 해석하기 위한 5단계 계약 체크리스트 발표",
+      "title": "AI 에이전트용 디자인 시스템 5단계 점검",
       "category": "AI 디자인",
       "sub_area": "UI/UX·웹",
       "tags": [
@@ -247,11 +315,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-005"
+      "id": "2026-12-23-005",
+      "entity": "Supernova",
+      "access_tier": "limited",
+      "access_label": "실무 체크",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "코딩 에이전트의 임의 색상·미지원 속성 생성을 막는 디자인 시스템 점검표"
+        },
+        {
+          "label": "구성",
+          "text": "DTCG 토큰, 타입 선언, 폐기 항목 대체 안내, 팀 문서, 범위 제한 MCP"
+        },
+        {
+          "label": "조건",
+          "text": "토큰에 설명을 포함하고 각 계층을 통과·실패 기준으로 검증"
+        }
+      ]
     },
     {
       "dedup_key": "Jinson Johny|Figma Slots AI-Ready Screen Templates|2026-12-22",
-      "title": "Figma Slots 기반 화면 템플릿을 AI의 첫 진입점으로 설계해 디자인 시스템 일탈을 줄이는 아키텍처 실험",
+      "title": "Figma Slots로 화면 규칙 이탈 억제",
       "category": "AI 디자인",
       "sub_area": "UI/UX·웹",
       "tags": [
@@ -281,11 +366,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-006"
+      "id": "2026-12-23-006",
+      "entity": "Jinson Johny",
+      "access_tier": "limited",
+      "access_label": "실험 사례",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "개별 컴포넌트 대신 화면 템플릿을 먼저 참조시켜 5분 내 예약 흐름 생성"
+        },
+        {
+          "label": "방법",
+          "text": "레이아웃·업무 규칙을 고정한 Shell 템플릿과 화면 카탈로그를 AI에 제공"
+        },
+        {
+          "label": "조건",
+          "text": "가변 콘텐츠만 Figma Slot으로 열어 임의 조립 범위를 제한"
+        }
+      ]
     },
     {
       "dedup_key": "Elyx|Elyx 1.0 Plain-Text Git Design Editor CLI|2026-12-17",
-      "title": "Elyx 정식 출시: 디자인을 플레인 텍스트(.elyx)로 Git에서 관리하고 코딩 에이전트와 직접 협업하는 무료 UI 에디터와 CLI",
+      "title": "UI 디자인을 텍스트로 저장하고 Git 관리",
       "category": "AI 디자인",
       "sub_area": "UI/UX·웹",
       "tags": [
@@ -324,11 +426,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-007"
+      "id": "2026-12-23-007",
+      "entity": "Elyx",
+      "access_tier": "open",
+      "access_label": "무료 도구",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "UI 원본을 소스 코드 옆의 .elyx 마크업으로 관리하는 무한 캔버스 에디터"
+        },
+        {
+          "label": "방법",
+          "text": "Claude Code·Codex·Cursor가 파일을 직접 읽어 수정·렌더·CSS 추출"
+        },
+        {
+          "label": "조건",
+          "text": "MCP 연결 없이 파일로 협업 가능, 무료 CLI v1.0.3 제공"
+        }
+      ]
     },
     {
       "dedup_key": "Webflow|MCP Backup Restore Accessibility SEO Audits|2026-12-17",
-      "title": "Webflow MCP 서버 업데이트: AI 에이전트를 통한 사이트 백업·복원, 접근성·SEO 자동 감사 및 배포 권한 분리",
+      "title": "MCP 사이트 백업·복원과 SEO 자동 감사",
       "category": "AI 디자인",
       "sub_area": "UI/UX·웹",
       "tags": [
@@ -363,11 +482,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-008"
+      "id": "2026-12-23-008",
+      "entity": "Webflow",
+      "access_tier": "paid",
+      "access_label": "상용 업데이트",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "공식 MCP에 사이트 백업·복원, 접근성·SEO 감사, 슬롯 기본값 제어 추가"
+        },
+        {
+          "label": "방법",
+          "text": "변경 전에 사이트를 백업하고 대체 텍스트·제목 계층·메타 태그 누락 점검"
+        },
+        {
+          "label": "조건",
+          "text": "읽기·복원·배포 도구를 분리해 에이전트 권한을 작업별로 제어"
+        }
+      ]
     },
     {
       "dedup_key": "Framer|ChatGPT and Codex Official Plugin|2026-12-17",
-      "title": "Framer, ChatGPT 및 Codex 대화창에서 랜딩페이지 생성·미리보기·퍼블리시까지 수행하는 공식 플러그인 출시",
+      "title": "ChatGPT·Codex에서 웹페이지 생성·배포",
       "category": "AI 디자인",
       "sub_area": "UI/UX·웹",
       "tags": [
@@ -402,11 +538,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-009"
+      "id": "2026-12-23-009",
+      "entity": "Framer",
+      "access_tier": "paid",
+      "access_label": "공식 플러그인",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "ChatGPT·Codex 대화창에서 웹페이지 제작과 CMS 갱신·미리보기·배포 지원"
+        },
+        {
+          "label": "방법",
+          "text": "기존 컴포넌트와 브랜드 톤을 참조해 공식 플러그인에서 랜딩페이지 제작"
+        },
+        {
+          "label": "조건",
+          "text": "레이아웃과 타이포를 다듬을 때는 Framer 캔버스로 바로 전환"
+        }
+      ]
     },
     {
       "dedup_key": "Adobe|After Effects AI Assistant 4 Editor Workflows|2026-12-22",
-      "title": "Adobe After Effects AI Assistant 실무 활용: 복잡한 프로젝트 정리, 깨진 익스프레션 복구·작성 및 Premiere MOGRT 자동 생성",
+      "title": "After Effects 프로젝트 정리·수식 복구",
       "category": "AI 디자인",
       "sub_area": "모션",
       "tags": [
@@ -441,11 +594,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-010"
+      "id": "2026-12-23-010",
+      "entity": "Michelle Gallina · Adobe",
+      "access_tier": "limited",
+      "access_label": "실무 가이드",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "에셋 정리·익스프레션 복구·화면비 변환·MOGRT 제작의 4가지 자동화 절차"
+        },
+        {
+          "label": "방법",
+          "text": "레이어 이름 변경에 따른 익스프레션 오류를 추적하고 슬라이더 컨트롤 생성"
+        },
+        {
+          "label": "조건",
+          "text": "외주 프로젝트의 의존성은 보존하고 MOGRT는 Premiere로 연계"
+        }
+      ]
     },
     {
       "dedup_key": "Maxim Tincu|Rive Desktop Editor Local MCP Setup|2026-12-21",
-      "title": "Rive 데스크톱 에디터를 로컬 MCP로 Claude Code·Cursor에 연결해 스테이트 머신·뷰모델·WGSL 셰이더 자동화하기",
+      "title": "Rive 로컬 MCP로 상태 머신·셰이더 제어",
       "category": "AI 디자인",
       "sub_area": "모션",
       "tags": [
@@ -480,11 +650,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-011"
+      "id": "2026-12-23-011",
+      "entity": "Maxim Tincu",
+      "access_tier": "open",
+      "access_label": "스크립트 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "코딩 에이전트로 열린 Rive 파일의 아트보드·본 체인·상태 머신 제어"
+        },
+        {
+          "label": "방법",
+          "text": "데스크톱 로컬 MCP에 연결해 뷰모델·Luau 스크립트·WGSL 셰이더 편집"
+        },
+        {
+          "label": "조건",
+          "text": "Rive 데스크톱 앱과 열린 파일 필요, 점검 스크립트와 프롬프트 공개"
+        }
+      ]
     },
     {
       "dedup_key": "GMIDave|AI Motion Studio 38 Open-Source Tools Toolkit|2026-12-18",
-      "title": "모션 그래픽·3D·오디오 오픈소스 38종을 코딩 에이전트 스킬로 통합한 'AI Motion Studio' 공개",
+      "title": "모션·3D 도구 38종을 6개 스킬로 통합",
       "category": "AI 디자인",
       "sub_area": "모션",
       "tags": [
@@ -519,11 +706,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-012"
+      "id": "2026-12-23-012",
+      "entity": "GMIDave",
+      "access_tier": "open",
+      "access_label": "MIT 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "AI Motion Studio에서 모션·3D·오디오 도구 38종을 6개 스킬로 통합"
+        },
+        {
+          "label": "구성",
+          "text": "Remotion·Blender MCP·FFmpeg 등을 라우팅 규칙과 템플릿으로 연결"
+        },
+        {
+          "label": "조건",
+          "text": "MIT 라이선스 공개, 도구 일괄 번들 없이 프로필별 설치 지원"
+        }
+      ]
     },
     {
       "dedup_key": "DesignBookmark|DesignBookmark Motion Animated UI Library|null",
-      "title": "DesignBookmark Motion: Claude·Codex 전용 프롬프트와 코드를 제공하는 애니메이션 UI 컴포넌트 레퍼런스",
+      "title": "UI 모션 47종 코드와 구현 프롬프트 공개",
       "category": "AI 디자인",
       "sub_area": "모션",
       "tags": [
@@ -553,11 +757,28 @@
       },
       "is_design_reference_only": true,
       "is_official_or_creator": true,
-      "id": "2026-12-23-013"
+      "id": "2026-12-23-013",
+      "entity": "DesignBookmark",
+      "access_tier": "open",
+      "access_label": "코드 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "버튼·입력창·카드·텍스트·AI 인터페이스용 모션 컴포넌트 47종 제공"
+        },
+        {
+          "label": "구성",
+          "text": "갤러리·모핑·스트리밍 응답 등 인터랙티브 프리뷰와 소스 코드를 함께 제공"
+        },
+        {
+          "label": "조건",
+          "text": "무료 컴포넌트 47종에 Claude·Codex용 복사 프롬프트 포함"
+        }
+      ]
     },
     {
       "dedup_key": "VCAT 크리젠랩|국립박물관문화재단 뮷즈 유물 AI 홍보영상 제작기|2026-12-18",
-      "title": "크리젠랩 X 국립박물관문화재단 뮷즈(MU:DS): 유물 오차 없는 AI 홍보영상 7컷 분할 설계와 원본 대조 검수 사례",
+      "title": "박물관 굿즈 AI 영상 7컷 분할·고증 검수",
       "category": "AI 디자인",
       "sub_area": "광고·제품",
       "tags": [
@@ -587,11 +808,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-014"
+      "id": "2026-12-23-014",
+      "entity": "VCAT.AI · 크리젠랩",
+      "access_tier": "limited",
+      "access_label": "제작 사례",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "박물관 굿즈 형태·문양을 지키기 위한 18초 AI 홍보영상 제작 사례"
+        },
+        {
+          "label": "방법",
+          "text": "시작과 끝이 정해진 7개 컷으로 나눠 생성하며 임의 소품·문구 추가 억제"
+        },
+        {
+          "label": "조건",
+          "text": "원본과 대조해 고증을 확인하고 공공누리·AI 제작 표기까지 검수"
+        }
+      ]
     },
     {
       "dedup_key": "VCAT|제품 사진 배경 제거 누끼 상세페이지 합성 가이드|2026-12-16",
-      "title": "제품 사진 AI 배경 제거(누끼)·투명 PNG 직접 생성부터 상세페이지 합성까지 브이캣 디자인팀 실측 워크플로",
+      "title": "상품 사진 누끼와 투명 PNG 직접 생성 비교",
       "category": "AI 디자인",
       "sub_area": "광고·제품",
       "tags": [
@@ -630,11 +868,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-015"
+      "id": "2026-12-23-015",
+      "entity": "VCAT.AI",
+      "access_tier": "limited",
+      "access_label": "실무 분석",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "복잡한 상품 경계에서 AI 배경 제거와 그림자를 살린 투명 PNG 생성 비교"
+        },
+        {
+          "label": "방법",
+          "text": "Nano Banana 3 누끼와 Seedream 5.5 투명 배경 출력을 각각 테스트"
+        },
+        {
+          "label": "조건",
+          "text": "운동화 끈·니트·유리병을 기준으로 상세페이지와 배너 합성에 적용"
+        }
+      ]
     },
     {
       "dedup_key": "Canva|New Dream Lab Video Audio Multi-Model Studio|2026-12-16",
-      "title": "Canva 'Dream Lab' 전면 개편: 15종 이상 이미지·영상·오디오 모델 비교 생성과 캠페인 레시피·Magic Layers 연동",
+      "title": "Dream Lab 생성 모델 15종 이상 비교",
       "category": "AI 디자인",
       "sub_area": "광고·제품",
       "tags": [
@@ -664,11 +919,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-016"
+      "id": "2026-12-23-016",
+      "entity": "Canva",
+      "access_tier": "paid",
+      "access_label": "상용 업데이트",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "15종 이상 이미지·영상·오디오 모델을 한 화면에서 비교 생성하도록 개편"
+        },
+        {
+          "label": "구성",
+          "text": "언박싱·가상 피팅·제품 광고 레시피를 Magic Layers 레이어 분해와 연동"
+        },
+        {
+          "label": "조건",
+          "text": "생성 결과를 Canva 편집기로 원클릭 전송해 캠페인 후편집 가능"
+        }
+      ]
     },
     {
       "dedup_key": "GenWaveLLC|SVGMaker Official MCP Server v2.4.0|2026-12-22",
-      "title": "SVGMaker 공식 MCP 서버 v2.4.0 등록: Claude·Cursor에서 자연어로 편집 가능한 SVG 생성·수정·투명 배경 벡터화",
+      "title": "SVGMaker MCP 2.4 자연어 벡터 편집",
       "category": "AI 디자인",
       "sub_area": "벡터·3D",
       "tags": [
@@ -707,11 +979,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-017"
+      "id": "2026-12-23-017",
+      "entity": "GenWave LLC",
+      "access_tier": "open",
+      "access_label": "서버 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "자연어로 편집 가능한 SVG를 생성하고 기존 SVG 색상·형태를 수정하는 MCP"
+        },
+        {
+          "label": "방법",
+          "text": "래스터 이미지 배경을 제거해 SVG로 변환하고 채팅창에서 인라인으로 미리보기"
+        },
+        {
+          "label": "조건",
+          "text": "공식 MCP 서버 저장소 공개, 로컬 stdio와 클라우드 OAuth 지원"
+        }
+      ]
     },
     {
       "dedup_key": "Meshy|ChatGPT Plugin Photo to 3D Printing STL 3MF|2026-12-22",
-      "title": "Meshy 3D ChatGPT 플러그인 3D 프린팅 워크플로: 사진 한 장을 실측 치수 피규어·부조 STL/3MF로 변환하기",
+      "title": "사진 한 장을 실측 피규어·부조로 변환",
       "category": "AI 디자인",
       "sub_area": "벡터·3D",
       "tags": [
@@ -746,11 +1035,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-018"
+      "id": "2026-12-23-018",
+      "entity": "Meshy AI",
+      "access_tier": "open",
+      "access_label": "제작 레시피",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "사진 한 장으로 받침대 달린 피규어 또는 두께를 지정한 3D 부조 생성"
+        },
+        {
+          "label": "방법",
+          "text": "ChatGPT·Codex의 3D 플러그인에서 약 2분 만에 모델링해 STL·3MF 출력"
+        },
+        {
+          "label": "조건",
+          "text": "7단계 가이드 공개, 최종 밀리미터 높이는 슬라이서에서 재검증"
+        }
+      ]
     },
     {
       "dedup_key": "Anthropic|Claude 3D Builds 베타|2026-12-21",
-      "title": "Anthropic 'Claude 3D Builds' 베타 출시: 대화형 3D 기구·제품 설계, 물리·응력 시뮬레이션 및 STL·3MF·STEP 내보내기",
+      "title": "Claude 3D Builds 대화형 실물 설계",
       "category": "AI 디자인",
       "sub_area": "벡터·3D",
       "tags": [
@@ -780,11 +1086,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-019"
+      "id": "2026-12-23-019",
+      "entity": "Anthropic",
+      "access_tier": "limited",
+      "access_label": "베타 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "CAD 경험 없이 대화로 기어 구동 완구나 수납 케이스 등 실물 모델 설계"
+        },
+        {
+          "label": "방법",
+          "text": "텍스트·사진·스케치와 치수를 입력하고 아티팩트에서 동작·파손·휨 테스트"
+        },
+        {
+          "label": "조건",
+          "text": "베타에서 프린팅용 STL·3MF, CAD용 STEP과 조립 도면 출력 지원"
+        }
+      ]
     },
     {
       "dedup_key": "Pascal|Pascal Open-Source Browser 3D Architecture Editor MCP|2026-12-21",
-      "title": "오픈소스 브라우저 3D 건축·공간 에디터 'Pascal Editor': Scan-to-BIM 및 MCP로 디자이너와 AI 에이전트 동시 설계",
+      "title": "Pascal Editor 스캔 기반 3D 협업 설계",
       "category": "AI 디자인",
       "sub_area": "벡터·3D",
       "tags": [
@@ -819,11 +1142,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-020"
+      "id": "2026-12-23-020",
+      "entity": "Pascal",
+      "access_tier": "open",
+      "access_label": "MIT 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "브라우저에서 3D 스캔을 참조해 벽·슬래브·지붕·가구와 IFC 노드 모델링"
+        },
+        {
+          "label": "구성",
+          "text": "React Three Fiber·WebGPU 기반에 로컬 CLI와 공식 MCP 연동"
+        },
+        {
+          "label": "조건",
+          "text": "MIT 오픈소스, 코딩 에이전트도 동일한 씬 그래프를 편집·검증 가능"
+        }
+      ]
     },
     {
       "dedup_key": "Luma Labs|Luma Build Beta Custom Creative Apps Canvas|2026-12-21",
-      "title": "Luma Labs 'Luma Build' 베타 출시: 코딩 없이 대화로 커스텀 크리에이티브 툴을 제작·리믹스하는 멀티플레이어 캔버스 스토어",
+      "title": "Luma Build 대화형 협업 도구 제작",
       "category": "AI 디자인",
       "sub_area": "생산성·협업",
       "tags": [
@@ -858,11 +1198,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-021"
+      "id": "2026-12-23-021",
+      "entity": "Luma Labs",
+      "access_tier": "limited",
+      "access_label": "베타 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "코딩 없이 자연어로 맞춤 제작 도구를 만들고 협업 캔버스에서 바로 실행"
+        },
+        {
+          "label": "구성",
+          "text": "커뮤니티 앱 포크와 3D 프리비즈·멀티트랙 편집·레이어 이미지 편집 제공"
+        },
+        {
+          "label": "조건",
+          "text": "베타 제공, 레이어 이미지 편집기는 PSD·SVG·인쇄용 PDF 출력 지원"
+        }
+      ]
     },
     {
       "dedup_key": "Adobe|Photoshop 28.1 Lightroom Generative AI Off Switch|2026-12-21",
-      "title": "Adobe, Photoshop 28.1·Lightroom에 '생성형 AI 기능 끄기' 스위치 추가 — NYT 프리랜서 사용 금지 해제",
+      "title": "Photoshop·Lightroom 생성형 AI 끄기",
       "category": "AI 디자인",
       "sub_area": "생산성·협업",
       "tags": [
@@ -892,11 +1249,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": false,
-      "id": "2026-12-23-022"
+      "id": "2026-12-23-022",
+      "entity": "Adobe",
+      "access_tier": "paid",
+      "access_label": "상용 업데이트",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "일반 보정 작업이 생성형 AI 이미지로 분류되는 문제를 막는 비활성화 설정 추가"
+        },
+        {
+          "label": "방법",
+          "text": "Photoshop 데스크톱·웹과 Lightroom에서 생성형 AI 기능을 끄는 방식"
+        },
+        {
+          "label": "조건",
+          "text": "1월 중 Illustrator·InDesign과 기업 관리자 일괄 제어로 확대 예정"
+        }
+      ]
     },
     {
       "dedup_key": "MediaDeck AI|Multi-Turn Image Edits Without Subject Drift Layer Split|2026-12-22",
-      "title": "Seedream 5.5·Nano Banana 3 다회차 편집에서 피사체 변형을 막는 '고정 우선·단일 변경' 프롬프트와 레이어 분해법",
+      "title": "이미지 반복 편집에서 피사체 변형 억제",
       "category": "프롬프트",
       "sub_area": "이미지 프롬프트",
       "tags": [
@@ -926,11 +1300,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-023"
+      "id": "2026-12-23-023",
+      "entity": "MediaDeck AI",
+      "access_tier": "open",
+      "access_label": "편집 레시피",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "Seedream·Nano Banana 다회차 편집에서 얼굴·의상·제품 실루엣 보존"
+        },
+        {
+          "label": "방법",
+          "text": "1K에서 Keep 절로 보존 대상을 먼저 명시하고 라운드당 한 가지 변경만 적용"
+        },
+        {
+          "label": "조건",
+          "text": "정밀 배치가 필요하면 바운딩 박스 기반의 투명 PNG 레이어 분해로 전환"
+        }
+      ]
     },
     {
       "dedup_key": "Higgsfield Studio|Anime Studio The Iron String Full Scene Breakdown|2026-12-21",
-      "title": "Higgsfield Anime Studio 단편 'The Iron String' 전 장면 프롬프트 해부: 12fps 작화(On Twos)와 투사체 추적 카메라 디렉팅",
+      "title": "The Iron String 전 장면 프롬프트 공개",
       "category": "프롬프트",
       "sub_area": "영상 프롬프트",
       "tags": [
@@ -965,11 +1356,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-024"
+      "id": "2026-12-23-024",
+      "entity": "Higgsfield Studio",
+      "access_tier": "open",
+      "access_label": "프롬프트 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "Claude·MCP·Soul 2.0을 연동해 만든 손그림풍 웨스턴 단편 제작 해부"
+        },
+        {
+          "label": "기법",
+          "text": "정지 영상에서 아역 시트를 추출하고 콜라주를 참조해 30초 결투를 시간순 연출"
+        },
+        {
+          "label": "조건",
+          "text": "On Twos·Ones 작화 간격, 샷 간 색 맞춤과 블랙 스크린 BGM 추출 포함"
+        }
+      ]
     },
     {
       "dedup_key": "AIGearTools|Midjourney 7-Slot Prompt Anatomy 10 Lighting Phrases|2026-12-21",
-      "title": "Midjourney 실전 프롬프트 7단 가중치 구조와 분위기를 좌우하는 10대 조명 구문·25선 검증 템플릿",
+      "title": "Midjourney 7단 문장 구조와 조명 템플릿",
       "category": "프롬프트",
       "sub_area": "이미지 프롬프트",
       "tags": [
@@ -999,11 +1407,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-025"
+      "id": "2026-12-23-025",
+      "entity": "Jason Grant · AIGearTools",
+      "access_tier": "open",
+      "access_label": "프롬프트 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "A/B 테스트를 바탕으로 한 7단 프롬프트 구조와 복사 가능한 템플릿 25선"
+        },
+        {
+          "label": "구성",
+          "text": "피사체·배경·매체·조명·카메라와 구도·색감·파라미터 순서로 배치"
+        },
+        {
+          "label": "조건",
+          "text": "화질 수식어를 덜어 15~40단어로 작성하고 Vary-Region으로 수정"
+        }
+      ]
     },
     {
       "dedup_key": "Higgsfield|Arena Zero 2 Seedance 2.6 39934 Generations Pipeline|2026-12-18",
-      "title": "Higgsfield 단편 'Arena Zero 2' 제작 파이프라인 및 프롬프트 플러그인 공개: 3블록 러프 애니매틱과 5초 캐릭터 테이프",
+      "title": "Arena Zero 2 애니매틱·프롬프트 공개",
       "category": "프롬프트",
       "sub_area": "영상 프롬프트",
       "tags": [
@@ -1038,11 +1463,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-026"
+      "id": "2026-12-23-026",
+      "entity": "Higgsfield",
+      "access_tier": "open",
+      "access_label": "프롬프트 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "Seedance 2.6·Claude MCP로 만든 10분 단편의 6개 씬 프롬프트 공개"
+        },
+        {
+          "label": "기법",
+          "text": "5초 캐릭터 테이프로 음성·동작을 고정하고 4초 3D 초안으로 카메라 지시"
+        },
+        {
+          "label": "조건",
+          "text": "1만 5천 자 한도 대응용 중국어 압축 노하우와 Claude Code 플러그인 공개"
+        }
+      ]
     },
     {
       "dedup_key": "Designbase|Midjourney V9 and Kling 4.5 45s Video Workflow|2026-12-18",
-      "title": "Midjourney V9 첫 프레임과 Kling 4.5 Preview 16,000토큰 프롬프트·480p 드래프트로 45초 영상 연출하는 법",
+      "title": "첫 프레임과 480p 초안으로 45초 영상 연출",
       "category": "프롬프트",
       "sub_area": "영상 프롬프트",
       "tags": [
@@ -1072,11 +1514,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": false,
-      "id": "2026-12-23-027"
+      "id": "2026-12-23-027",
+      "entity": "디자인베이스",
+      "access_tier": "limited",
+      "access_label": "작례 분석",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "Midjourney V9 첫 프레임을 Kling 4.5로 잇는 4단계 작례 분석"
+        },
+        {
+          "label": "방법",
+          "text": "구도·붓터치와 인물 정·측면을 먼저 확정한 뒤 컷 순서·카메라·대사 지시"
+        },
+        {
+          "label": "조건",
+          "text": "480p Draft에서 동선을 저비용으로 검증한 뒤 1080p로 마감"
+        }
+      ]
     },
     {
       "dedup_key": "Recraft|Kling 4.5 연속 동작 프롬프트 테스트|2026-12-17",
-      "title": "Recraft Studio 내 Kling 4.5 Preview 실측 테스트: 20초 연속 원테이크 액션 체인과 480p 드래프트 블로킹 검증",
+      "title": "Kling 4.5 원테이크 20초 동작 검증",
       "category": "프롬프트",
       "sub_area": "영상 프롬프트",
       "tags": [
@@ -1111,11 +1570,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-028"
+      "id": "2026-12-23-028",
+      "entity": "Recraft",
+      "access_tier": "open",
+      "access_label": "연출 레시피",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "V4.1 Pro 첫 프레임으로 6초·20초 원테이크의 피사체 이탈과 동작 연속성 검증"
+        },
+        {
+          "label": "방법",
+          "text": "동작을 시간순으로 쓰고 고정 와이드 숏과 피사체의 프레임 내 유지를 명시"
+        },
+        {
+          "label": "조건",
+          "text": "테스트에서 480p 초안의 타이밍이 1080p 본편에도 재현됨을 확인"
+        }
+      ]
     },
     {
       "dedup_key": "Recraft|Pixverse V7 타임스탬프 프롬프트 테스트|2026-12-17",
-      "title": "Pixverse V7 타임스탬프 프롬프트 프레임별 실측: [3.0s] 표기로 조명 플래시와 피사체 액션 타이밍 제어하기",
+      "title": "Pixverse V7 타임스탬프로 동작 제어",
       "category": "프롬프트",
       "sub_area": "영상 프롬프트",
       "tags": [
@@ -1145,11 +1621,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-029"
+      "id": "2026-12-23-029",
+      "entity": "Recraft",
+      "access_tier": "open",
+      "access_label": "연출 레시피",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "15초 촬영장 테스트에서 조명 플래시 같은 짧은 이벤트의 프레임 타이밍 검증"
+        },
+        {
+          "label": "방법",
+          "text": "문장 앞에 [0.0s]·[3.0s]·[8.0s]처럼 타임스탬프를 붙여 시점 지시"
+        },
+        {
+          "label": "조건",
+          "text": "최대 60초·1440p 지원, 느린 동작에는 타임 마크 간 2~3초 권장"
+        }
+      ]
     },
     {
       "dedup_key": "AfterPrompt|AI Video Prompt Examples Vendor Rules Compared|2026-12-17",
-      "title": "Veo·Kling 4.0·Seedance 2.5·Runway 공식 가이드 대조: 모델별 샷·카메라 무브·사운드·대사 프롬프트 문법",
+      "title": "영상 모델 4종의 카메라·대사 문법 비교",
       "category": "프롬프트",
       "sub_area": "영상 프롬프트",
       "tags": [
@@ -1184,11 +1677,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-030"
+      "id": "2026-12-23-030",
+      "entity": "AfterPrompt",
+      "access_tier": "open",
+      "access_label": "샷 예시 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "Veo·Kling·Seedance·Runway 공식 가이드 대조와 13개 샷 예시 공개"
+        },
+        {
+          "label": "방법",
+          "text": "Runway는 카메라 지시를 앞에 배치하고 Veo는 콜론 대사와 오디오 문장 분리"
+        },
+        {
+          "label": "조건",
+          "text": "Kling은 음악·자막 제외 문구, Seedance는 시간 구간과 이미지 참조 사용"
+        }
+      ]
     },
     {
       "dedup_key": "Promptsref|Vintage Fashion Illustration sref 3811278856 Dark Surreal Blend|2026-12-22",
-      "title": "Midjourney 빈티지 패션 라인아트(--sref 3811278856) 및 다크 서리얼 인쇄 질감 블렌드(--sref 2101019913 2938266455) 레시피",
+      "title": "빈티지 패션 선화와 네온 인쇄 질감 코드",
       "category": "스타일",
       "sub_area": "스타일 레시피",
       "tags": [
@@ -1227,11 +1737,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-031"
+      "id": "2026-12-23-031",
+      "entity": "underwood · Promptsref",
+      "access_tier": "open",
+      "access_label": "스타일 코드",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "저채도 팔레트의 패션 선화와 거친 네온 인쇄 질감을 재현하는 스타일 코드 공개"
+        },
+        {
+          "label": "구성",
+          "text": "선화 3811278856, 질감 블렌드 2101019913 2938266455"
+        },
+        {
+          "label": "조건",
+          "text": "Midjourney의 --sref에 입력해 색감·조명과 프롬프트 조합 적용"
+        }
+      ]
     },
     {
       "dedup_key": "Elevated Magazines|Seedream 5.5 2000s Y2K Fashion Magazine Cover Recipe|2026-12-21",
-      "title": "Seedream 5.5로 재현하는 2000년대 Y2K 패션 매거진 커버 스타일 레시피: 직광 플래시·소재 큐·마스트헤드 연출",
+      "title": "개인 코디를 2000년대 잡지 표지로 변환",
       "category": "스타일",
       "sub_area": "스타일 레시피",
       "tags": [
@@ -1261,11 +1788,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-032"
+      "id": "2026-12-23-032",
+      "entity": "Elevated Magazines",
+      "access_tier": "open",
+      "access_label": "스타일 레시피",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "Seedream 5.5로 개인 코디 사진에 Y2K 패션 잡지 표지 무드를 입히는 레시피"
+        },
+        {
+          "label": "기법",
+          "text": "직광 플래시와 밝게 날린 하이라이트, 핫핑크·베이비블루·실버 색상 조합"
+        },
+        {
+          "label": "조건",
+          "text": "소재 단서를 2~3개로 제한하고 3:4 비율에 짧은 표제·커버라인 배치"
+        }
+      ]
     },
     {
       "dedup_key": "NavXD|Midjourney V9 SREF Studies Hatching Prism Ink|2026-12-20",
-      "title": "Midjourney V9 실전 스타일 코드(--sref)와 광학·질감 레시피 분석: 고문서 크로스해칭·녹금색 프리즘 측광·주홍 지본화",
+      "title": "Midjourney V9 해칭·굴절광 스타일 코드",
       "category": "스타일",
       "sub_area": "스타일 레시피",
       "tags": [
@@ -1295,11 +1839,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": false,
-      "id": "2026-12-23-033"
+      "id": "2026-12-23-033",
+      "entity": "NavXD",
+      "access_tier": "open",
+      "access_label": "스타일 코드",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "서로 다른 피사체를 한 화풍으로 묶는 이중 조합과 개별 sref 스타일 공개"
+        },
+        {
+          "label": "구성",
+          "text": "이중 sref 1125220488 4775853, 고문서 펜선 2915592055"
+        },
+        {
+          "label": "조건",
+          "text": "V9에서 녹금색 굴절광·월광 암부의 재질별 반응을 대조하는 실험 포함"
+        }
+      ]
     },
     {
       "dedup_key": "Nura Studios|Showcraft Style Bank 500 Moodboards Multi-Model Presets|2026-12-18",
-      "title": "Nura Studios Showcraft 'Style Bank' 공개: 무드보드와 마스터 스타일 프롬프트를 짝지은 500종+ 멀티모델 프리셋",
+      "title": "Showcraft 스타일 프리셋 500종 이상 공개",
       "category": "스타일",
       "sub_area": "스타일 레시피",
       "tags": [
@@ -1334,11 +1895,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-034"
+      "id": "2026-12-23-034",
+      "entity": "Nura Studios",
+      "access_tier": "open",
+      "access_label": "무료 샘플",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "500종 이상 스타일에 무드보드와 마스터 프롬프트를 묶어 초기 비주얼 결정 지원"
+        },
+        {
+          "label": "구성",
+          "text": "Seedream·GPT Image·Nano Banana·Flux용 스타일 프리셋 구성"
+        },
+        {
+          "label": "조건",
+          "text": "무료 샘플 룩으로 스타일을 확인하고 모델에 맞는 프리셋을 적용"
+        }
+      ]
     },
     {
       "dedup_key": "Atlas Cloud|Santa vs Grinch Shonen Anime Sakuga Trend Kling 4.5|2026-12-22",
-      "title": "'산타 vs 그린치' 소년만화 작화(Sakuga) 배틀 AI 영상 밈 확산과 Kling 4.5 45초 연출 레시피",
+      "title": "산타·그린치 45초 소년만화 연출 레시피",
       "category": "밈",
       "sub_area": "비주얼 트렌드",
       "tags": [
@@ -1368,11 +1946,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": false,
-      "id": "2026-12-23-035"
+      "id": "2026-12-23-035",
+      "entity": "Atlas Cloud",
+      "access_tier": "open",
+      "access_label": "프롬프트 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "X·TikTok에서 확산한 소년만화 밈을 Kling 4.5로 만드는 프롬프트 공개"
+        },
+        {
+          "label": "기법",
+          "text": "흑백 임팩트·스미어·스피드 라인·적녹 빔 충돌 등 5가지 작화 표현 활용"
+        },
+        {
+          "label": "조건",
+          "text": "공개 프롬프트는 6개 타임코드 구간으로 나눠 장면 반전 시점 지정"
+        }
+      ]
     },
     {
       "dedup_key": "On4t|Human Printer Life-Size Print Reveal TikTok AI Trend|2026-12-21",
-      "title": "거대 롤러 인쇄기에서 실물 크기 종이로 뽑혀 나오는 'Human Printer(인간 프린터)' AI 영상 밈과 제작 가이드",
+      "title": "사람이 등신대 인쇄물로 바뀌는 영상 착시",
       "category": "밈",
       "sub_area": "비주얼 트렌드",
       "tags": [
@@ -1407,11 +2002,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": false,
-      "id": "2026-12-23-036"
+      "id": "2026-12-23-036",
+      "entity": "On4t",
+      "access_tier": "open",
+      "access_label": "제작 레시피",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "대형 프린터에 들어간 사람이 같은 복장의 종이 인쇄물로 나오는 14초 AI 영상 밈"
+        },
+        {
+          "label": "방법",
+          "text": "시작·끝 이미지를 프롬프트로 연결해 핸드헬드 원테이크처럼 이어지는 착시 연출"
+        },
+        {
+          "label": "조건",
+          "text": "전신 원본 사진을 준비하고 생성 영상 게시 시 AI 라벨 표기 권장"
+        }
+      ]
     },
     {
       "dedup_key": "Tencent Hunyuan|Hy World 3 편집 가능한 3D 월드 생성|2026-12-22",
-      "title": "생성·재구성·코딩 에이전트를 결합해 편집 가능한 대규모 3D 월드를 만드는 Hy-World 3",
+      "title": "Hy-World 3 편집형 3D 월드 생성",
       "category": "오픈소스",
       "sub_area": "3D 월드 모델",
       "tags": [
@@ -1446,11 +2058,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-037"
+      "id": "2026-12-23-037",
+      "entity": "Tencent Hunyuan",
+      "access_tier": "limited",
+      "access_label": "논문 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "직접 탐색하고 오브젝트를 편집할 수 있는 고해상도 3D 월드 구축"
+        },
+        {
+          "label": "구성",
+          "text": "파노라마·신규 시점 생성과 정밀 복원, 코딩 에이전트의 씬 분해·메시 조합 통합"
+        },
+        {
+          "label": "조건",
+          "text": "논문 공개, 실행 코드와 모델 가중치 공개 여부는 원문 요약에서 미확인"
+        }
+      ]
     },
     {
       "dedup_key": "LLLab|LLScenes 에이전트 기반 편집 가능 Blender 3D 씬|2026-12-22",
-      "title": "실세계 촬영 영상을 카메라·조명·재질이 살아있는 편집 가능한 Blender 프로젝트로 재구성한 LLScenes",
+      "title": "LLScenes 실사 기반 Blender 씬 공개",
       "category": "오픈소스",
       "sub_area": "Blender·3D 씬",
       "tags": [
@@ -1485,11 +2114,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-038"
+      "id": "2026-12-23-038",
+      "entity": "LLLab",
+      "access_tier": "open",
+      "access_label": "공개 데이터",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "실사 촬영 자료를 재구성한 편집 가능 Blender 3D 씬 공개"
+        },
+        {
+          "label": "방법",
+          "text": "다중 시점 이미지를 분석해 재질·조명·촬영 궤적을 담은 씬을 Python으로 생성"
+        },
+        {
+          "label": "조건",
+          "text": "검수를 거친 실내외 씬 2,000개 공개, 라이선스는 요약에서 미확인"
+        }
+      ]
     },
     {
       "dedup_key": "KAIST AI|SyncStream 실시간 2시점 동기화 비디오 스트리밍 및 리앵글링|2026-12-22",
-      "title": "1초 미만 첫 프레임 지연으로 두 카메라 각도의 영상을 동시 스트리밍·리앵글링하는 SyncStream",
+      "title": "SyncStream 실시간 두 시점 생성·전환",
       "category": "오픈소스",
       "sub_area": "비디오 카메라 제어",
       "tags": [
@@ -1524,11 +2170,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-039"
+      "id": "2026-12-23-039",
+      "entity": "KAIST AI",
+      "access_tier": "limited",
+      "access_label": "논문 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "첫 프레임 지연 1초 미만으로 한 장면의 두 카메라 시점을 동시 스트리밍"
+        },
+        {
+          "label": "기법",
+          "text": "3D 복원 없이 청크당 4단계 디노이징으로 텍스트 생성·기존 영상 시점 변경"
+        },
+        {
+          "label": "조건",
+          "text": "논문 공개, 실행 코드와 모델 가중치 공개 여부는 원문 요약에서 미확인"
+        }
+      ]
     },
     {
       "dedup_key": "AI at Meta|ActionMeshV2 영상 조건부 3D 메시·가우시안 애니메이션|2026-12-21",
-      "title": "형태 왜곡 없이 참조 영상의 움직임을 3D 메시와 가우시안에 입히는 ActionMeshV2",
+      "title": "ActionMeshV2 형태 유지 3D 모션 전이",
       "category": "오픈소스",
       "sub_area": "3D·4D 애니메이션",
       "tags": [
@@ -1563,11 +2226,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-040"
+      "id": "2026-12-23-040",
+      "entity": "Meta AI",
+      "access_tier": "limited",
+      "access_label": "논문 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "참조 영상의 움직임을 옮겨 메시·3D 가우시안 애니메이션을 기존보다 11배 빠르게 생성"
+        },
+        {
+          "label": "기법",
+          "text": "에셋의 고유 형태와 프레임당 128개 변형 노드 포즈를 분리해 형태 유지"
+        },
+        {
+          "label": "조건",
+          "text": "일반 3D 툴로 임포트 가능, 코드·가중치 공개 여부는 미확인"
+        }
+      ]
     },
     {
       "dedup_key": "PolyU|WorldMirror 3 단일 GPU 2000프레임 3D 재구성|2026-12-21",
-      "title": "단일 GPU에서 2,000장 이상의 영상 프레임을 한 번에 3D 공간으로 복원하는 WorldMirror 3",
+      "title": "WorldMirror 3 단일 GPU 대규모 복원",
       "category": "오픈소스",
       "sub_area": "3D 공간 재구성",
       "tags": [
@@ -1602,11 +2282,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-041"
+      "id": "2026-12-23-041",
+      "entity": "홍콩이공대",
+      "access_tier": "limited",
+      "access_label": "논문 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "단일 GPU에서 2,000프레임 이상 대규모 씬과 360도 파노라마를 3D로 복원"
+        },
+        {
+          "label": "기법",
+          "text": "기하 기반 희소 어텐션으로 뷰 수에 따른 메모리 증가를 선형화"
+        },
+        {
+          "label": "조건",
+          "text": "논문상 VGGT 대비 4.5배 속도, 코드·가중치 공개는 미확인"
+        }
+      ]
     },
     {
       "dedup_key": "ElevenLabs|Eleven Lipsync 화자 선택형 립싱크 비디오 모델|2026-12-17",
-      "title": "투샷에서도 실제 말하는 화자의 입모양만 새 음성에 맞추는 Eleven Lipsync 출시",
+      "title": "Eleven Lipsync 발화자만 입모양 동기화",
       "category": "후반 제작",
       "sub_area": "영상 더빙·립싱크",
       "tags": [
@@ -1637,11 +2334,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-042"
+      "id": "2026-12-23-042",
+      "entity": "ElevenLabs",
+      "access_tier": "paid",
+      "access_label": "상용 서비스",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "투샷에서 청자의 반응은 그대로 두고 발화자의 입모양만 새 음성에 동기화"
+        },
+        {
+          "label": "방법",
+          "text": "원본 영상에 새 오디오 트랙을 넣어 재촬영 없이 다국어 더빙·대사 교체"
+        },
+        {
+          "label": "조건",
+          "text": "ElevenCreative·API·MCP로 즉시 이용 가능"
+        }
+      ]
     },
     {
       "dedup_key": "ElevenLabs|Voice Design v4 세부 억양·질감 보이스 생성 및 리믹스|2026-12-16",
-      "title": "세부 지역 억양과 속삭임·거친 성대 질감까지 설계하고 기존 음성을 리믹스하는 Voice Design v4",
+      "title": "Voice Design v4 억양·음색 설계",
       "category": "후반 제작",
       "sub_area": "보이스 디자인",
       "tags": [
@@ -1671,11 +2385,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-043"
+      "id": "2026-12-23-043",
+      "entity": "ElevenLabs",
+      "access_tier": "paid",
+      "access_label": "상용 서비스",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "세부 지역 억양과 속삭임·거친 발성을 일관되게 유지하는 캐릭터 음성 생성"
+        },
+        {
+          "label": "방법",
+          "text": "텍스트로 새 음성을 설계하거나 기존 음성의 연령대·억양을 바꾸고 노이즈 정제"
+        },
+        {
+          "label": "조건",
+          "text": "ElevenLabs 상용 기능, 세부 플랜과 과금 단위는 요약에 미기재"
+        }
+      ]
     },
     {
       "dedup_key": "Google|2026 Google AI 실전 팁·프롬프트 70선 공개|2026-12-21",
-      "title": "Nano Banana 3 부분 편집·HEX 색상 지정부터 Project Genie 월드 생성까지 구글 공식 프롬프트 70선",
+      "title": "Nano Banana 3 등 실전 프롬프트 70선",
       "category": "프롬프트",
       "sub_area": "멀티모달 프롬프트",
       "tags": [
@@ -1706,11 +2437,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-044"
+      "id": "2026-12-23-044",
+      "entity": "Google",
+      "access_tier": "open",
+      "access_label": "프롬프트 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "이미지 부분 편집부터 영상 조명 변경·3D 월드 탐색까지 실전 프롬프트 공개"
+        },
+        {
+          "label": "구성",
+          "text": "단일 오브젝트 수정, HEX 색 지정, 투명 스티커, 사진 기반 월드 탐색 예시"
+        },
+        {
+          "label": "조건",
+          "text": "Google 공식 블로그에서 70가지 프롬프트 활용 예시 열람 가능"
+        }
+      ]
     },
     {
       "dedup_key": "Google|Google Vids Gemini Omni 2.1 Flash 무료 25편 프로모션|2026-12-16",
-      "title": "Gemini Omni 2.1 Flash와 Lyria 3.5 기반 Google Vids AI 영상 무료 생성 월 25편으로 확대",
+      "title": "Google Vids 무료 영상 월 25편 확대",
       "category": "모델·툴",
       "sub_area": "비즈니스·프로모션 영상",
       "tags": [
@@ -1740,11 +2488,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-045"
+      "id": "2026-12-23-045",
+      "entity": "Google Workspace",
+      "access_tier": "open",
+      "access_label": "무료 프로모션",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "1080p AI 영상 무료 제작 한도를 기존 월 4편에서 최대 25편으로 확대"
+        },
+        {
+          "label": "구성",
+          "text": "Gemini Omni 2.1 Flash 영상에 Lyria 3.5 배경음악 활용"
+        },
+        {
+          "label": "조건",
+          "text": "개인·Workspace 계정 대상, 2027년 1월 31일까지 무료 혜택"
+        }
+      ]
     },
     {
       "dedup_key": "Figma|Figma Specs 코드 레이어·비디오 삽입 및 ChatGPT 통합 인증|2026-12-17",
-      "title": "디자인 사양서(Figma Specs)에 실제 작동하는 코드 레이어와 인터랙션 영상을 직접 삽입",
+      "title": "Figma Specs 작동 코드·시연 영상 삽입",
       "category": "AI 디자인",
       "sub_area": "UI/UX·웹",
       "tags": [
@@ -1779,11 +2544,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-046"
+      "id": "2026-12-23-046",
+      "entity": "Figma",
+      "access_tier": "paid",
+      "access_label": "상용 서비스",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "디자인 사양서 안에 작동하는 코드 레이어와 인터랙션 시연 영상 삽입"
+        },
+        {
+          "label": "방법",
+          "text": "코드 레이어를 드래그해 동작 확인·수정, 시연 영상 첨부와 PDF 내보내기 지원"
+        },
+        {
+          "label": "조건",
+          "text": "통합 인증으로 ChatGPT·Codex에서 재로그인 없이 Figma 권한 연동"
+        }
+      ]
     },
     {
       "dedup_key": "Figma|Slack 내 @Figma 에이전트 호출 및 MCP 디자인 가이드라인 일괄 관리|2026-12-16",
-      "title": "Slack 스레드에서 @Figma로 피드백을 즉시 디자인·프로토타입에 반영하고 MCP로 가이드라인 일괄 편집",
+      "title": "Figma Agent 슬랙 피드백 즉시 반영",
       "category": "AI 디자인",
       "sub_area": "생산성·협업",
       "tags": [
@@ -1813,11 +2595,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-047"
+      "id": "2026-12-23-047",
+      "entity": "Figma",
+      "access_tier": "paid",
+      "access_label": "상용 서비스",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "Slack 스레드에서 논의한 피드백을 디자인에 반영하거나 인터랙티브 프로토타입 생성"
+        },
+        {
+          "label": "방법",
+          "text": "@Figma 멘션으로 작업을 요청하고 MCP로 라이브러리 가이드라인 일괄 추가·수정"
+        },
+        {
+          "label": "조건",
+          "text": "Slack 피드백은 연결된 Figma 디자인 파일에 직접 적용"
+        }
+      ]
     },
     {
       "dedup_key": "NanoRelive|실시간 비디오 리플레이 및 가우시안 오브젝트 편집|2026-12-17",
-      "title": "촬영된 영상을 멈추거나 재생하며 43 FPS로 카메라 시점과 오브젝트 위치를 바꾸는 NanoRelive",
+      "title": "NanoRelive 43 FPS 시점·사물 편집",
       "category": "오픈소스",
       "sub_area": "비디오 3D 재구성·편집",
       "tags": [
@@ -1852,11 +2651,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-048"
+      "id": "2026-12-23-048",
+      "entity": "Yue Chen 외",
+      "access_tier": "limited",
+      "access_label": "논문 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "촬영 영상의 재생을 멈추거나 이어가며 43 FPS로 시점·사물 위치 수정"
+        },
+        {
+          "label": "기법",
+          "text": "단일 영상을 가우시안 프록시와 압축 씬 토큰으로 바꾸고 가려진 배경을 1단계로 복원"
+        },
+        {
+          "label": "조건",
+          "text": "단일 촬영 영상 입력, 실행 코드와 가중치 공개 여부는 미확인"
+        }
+      ]
     },
     {
       "dedup_key": "Adobe Research|IDEdit 비디오 편집 비편집 영역 4D 보존 학습|2026-12-16",
-      "title": "깊이와 광학 흐름 기반 4D 보존 점수로 텍스트 비디오 편집의 배경·구조 왜곡을 절반으로 축소하는 IDEdit",
+      "title": "IDEdit 영상 구조 왜곡 48.9% 감소",
       "category": "오픈소스",
       "sub_area": "비디오 편집 연구",
       "tags": [
@@ -1891,11 +2707,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-049"
+      "id": "2026-12-23-049",
+      "entity": "Adobe Research · UNC",
+      "access_tier": "limited",
+      "access_label": "논문 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "텍스트로 영상 속 사물이나 스타일을 편집할 때 배경·구조 왜곡 48.9% 감소"
+        },
+        {
+          "label": "기법",
+          "text": "공간 마스크·깊이·광학 흐름으로 비편집 영역의 4D 보존도를 재고 강화학습 보상에 반영"
+        },
+        {
+          "label": "조건",
+          "text": "논문에 보고된 왜곡 감소율, 코드·가중치 공개 여부는 미확인"
+        }
+      ]
     },
     {
       "dedup_key": "Runway|Muse Video 2 영상·오디오 참조 입력|2026-12-21",
-      "title": "영상과 오디오 참조를 함께 넣어 Muse Video 2 장면 생성",
+      "title": "Muse Video 2 영상·음성 참조 생성",
       "category": "모델·툴",
       "sub_area": "영상 생성",
       "tags": [
@@ -1929,11 +2762,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-050"
+      "id": "2026-12-23-050",
+      "entity": "Runway",
+      "access_tier": "paid",
+      "access_label": "유료 API",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "영상과 음성을 함께 참조해 새 장면을 생성할 수 있도록 입력 방식 확장"
+        },
+        {
+          "label": "방법",
+          "text": "참조 영상과 오디오를 각각 최대 5개까지 넣어 720p 영상 생성"
+        },
+        {
+          "label": "조건",
+          "text": "Runway Dev 유료 API에서 이용, 출력 길이 4~30초"
+        }
+      ]
     },
     {
       "dedup_key": "Mage|Cherry 2 Pro Draft Mode 및 Seedance 2.6 Flash|2026-12-22",
-      "title": "480p 초안 확인 후 4K 본렌더링하는 Cherry 2 Pro Draft Mode와 Seedance 2.6 Flash 지원",
+      "title": "Cherry 2 Pro 초안 검토 후 4K 렌더",
       "category": "모델·툴",
       "sub_area": "영상 생성",
       "tags": [
@@ -1963,11 +2813,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-051"
+      "id": "2026-12-23-051",
+      "entity": "Mage",
+      "access_tier": "paid",
+      "access_label": "상용 서비스",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "Draft Mode에서 480p로 초안을 확인하고 고른 샷만 1080p·4K로 렌더링"
+        },
+        {
+          "label": "구성",
+          "text": "Seedance 2.6 Flash 30초 음성 영상·Lemon 2 4K 출력 추가"
+        },
+        {
+          "label": "조건",
+          "text": "Mage에서 지원, 선택한 샷의 고해상도 렌더링은 7일 내 가능"
+        }
+      ]
     },
     {
       "dedup_key": "Runway|Seedance 2.6 API 제공|2026-12-18",
-      "title": "참조 이미지·영상·음성을 조합해 최대 4K 영상 생성하는 Seedance 2.6 API",
+      "title": "Seedance 2.6 다중 참조 4K 영상",
       "category": "모델·툴",
       "sub_area": "영상 생성 API",
       "tags": [
@@ -2001,11 +2868,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-052"
+      "id": "2026-12-23-052",
+      "entity": "Runway",
+      "access_tier": "paid",
+      "access_label": "유료 API",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "Seedance 2.6으로 여러 종류의 참조 자료를 반영한 영상 생성 지원"
+        },
+        {
+          "label": "방법",
+          "text": "참조 이미지·영상·음성을 조합해 4~30초 분량의 영상 생성"
+        },
+        {
+          "label": "조건",
+          "text": "Runway Dev 유료 API에서 제공, 출력 해상도 최대 4K"
+        }
+      ]
     },
     {
       "dedup_key": "Runway|HappyWan Prime 4K SDR HDR|2026-12-18",
-      "title": "HappyWan Prime 영상에 10비트 4K SDR·HDR 출력 추가",
+      "title": "HappyWan Prime 4K 10비트 영상 출력",
       "category": "모델·툴",
       "sub_area": "영상 생성 API",
       "tags": [
@@ -2034,11 +2918,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-053"
+      "id": "2026-12-23-053",
+      "entity": "Runway",
+      "access_tier": "paid",
+      "access_label": "유료 API",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "HappyWan Prime 영상 생성에 10비트 4K SDR·HDR 출력 추가"
+        },
+        {
+          "label": "구성",
+          "text": "2~45초 분량의 생성 영상을 10비트 HEVC 인코딩 MP4로 출력"
+        },
+        {
+          "label": "조건",
+          "text": "Runway Dev API에서 제공, 세부 과금 단가는 요약에 미기재"
+        }
+      ]
     },
     {
       "dedup_key": "Runway|Krea Image 3 API 제공|2026-12-17",
-      "title": "일곱 장의 참조 이미지와 사고 모드로 복잡한 2K 레이아웃 이미지 생성",
+      "title": "Krea Image 3 복합 레이아웃 2K 생성",
       "category": "모델·툴",
       "sub_area": "이미지 생성",
       "tags": [
@@ -2067,11 +2968,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-054"
+      "id": "2026-12-23-054",
+      "entity": "Runway / Krea",
+      "access_tier": "paid",
+      "access_label": "유료 API",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "여러 참조 이미지를 활용해 복잡한 화면 구성을 담은 2K 이미지 생성"
+        },
+        {
+          "label": "방법",
+          "text": "참조 이미지를 최대 7장까지 입력하고 복잡한 구성에 thinking 모드 활용"
+        },
+        {
+          "label": "조건",
+          "text": "Runway API에서 제공, 세부 과금 단가는 요약에 미기재"
+        }
+      ]
     },
     {
       "dedup_key": "Runway|Tripo H3.5 API 제공|2026-12-21",
-      "title": "문장이나 다중 시점 이미지에서 면 수를 조절해 GLB 3D 메시 생성",
+      "title": "Tripo H3.5 면 수 조절 GLB 생성",
       "category": "모델·툴",
       "sub_area": "3D 생성 API",
       "tags": [
@@ -2100,11 +3018,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-055"
+      "id": "2026-12-23-055",
+      "entity": "Runway / Tripo",
+      "access_tier": "paid",
+      "access_label": "유료 API",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "텍스트나 다중 시점 이미지로 폴리곤 수를 조절할 수 있는 3D 메시 생성"
+        },
+        {
+          "label": "방법",
+          "text": "텍스트 또는 최대 4개 시점 이미지를 입력해 텍스처와 지오메트리 품질 조절"
+        },
+        {
+          "label": "조건",
+          "text": "Runway Dev API에서 제공, 메시 출력 형식은 GLB"
+        }
+      ]
     },
     {
       "dedup_key": "Comfy-Org|워크플로 템플릿 v0.11.145|2026-12-22",
-      "title": "영상 인물 교체와 Topaz 처리용 ComfyUI 공식 워크플로 템플릿 추가",
+      "title": "ComfyUI 인물 교체·Topaz 템플릿",
       "category": "오픈소스",
       "sub_area": "ComfyUI 워크플로",
       "tags": [
@@ -2133,11 +3068,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-056"
+      "id": "2026-12-23-056",
+      "entity": "Comfy-Org",
+      "access_tier": "open",
+      "access_label": "공개 템플릿",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "영상 인물 교체와 Topaz 처리를 위한 ComfyUI 공식 워크플로 추가"
+        },
+        {
+          "label": "구성",
+          "text": "Seedance 2.6 Flash·MiniMax H3 인물 교체·Topaz 처리 템플릿"
+        },
+        {
+          "label": "조건",
+          "text": "공개 워크플로 템플릿 v0.11.145 릴리스에서 확인 가능"
+        }
+      ]
     },
     {
       "dedup_key": "Comfy-Org|comfy-cli v1.33.0|2026-12-22",
-      "title": "에이전트 메모 구분과 영상 프레임 수 반올림 경고를 comfy-cli에 추가",
+      "title": "comfy-cli 에이전트 노트 구분·프레임 경고",
       "category": "오픈소스",
       "sub_area": "ComfyUI 자동화",
       "tags": [
@@ -2166,11 +3118,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-057"
+      "id": "2026-12-23-057",
+      "entity": "Comfy-Org",
+      "access_tier": "open",
+      "access_label": "오픈소스",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "에이전트가 작성한 노트를 구분하고 영상 길이의 내부 반올림을 경고"
+        },
+        {
+          "label": "구성",
+          "text": "LTX·Wan 영상 길이 변경 경고와 VRAM·참조 제한 정보 표시"
+        },
+        {
+          "label": "조건",
+          "text": "공개 CLI v1.33.0부터 제공, 영상 길이 경고 대상은 LTX·Wan"
+        }
+      ]
     },
     {
       "dedup_key": "Comfy-Org|Ideogram Layerize 파트너 노드|2026-12-22",
-      "title": "평면 이미지를 배경과 개별 투명 레이어로 분리하는 ComfyUI 노드 병합",
+      "title": "Ideogram Layerize 투명 레이어 분리",
       "category": "오픈소스",
       "sub_area": "ComfyUI 파트너 노드",
       "tags": [
@@ -2199,11 +3168,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-058"
+      "id": "2026-12-23-058",
+      "entity": "Comfy-Org",
+      "access_tier": "paid",
+      "access_label": "파트너 노드",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "평면 이미지에서 배경과 개별 요소를 분리하는 ComfyUI 노드 병합"
+        },
+        {
+          "label": "방법",
+          "text": "단일 이미지를 입력하면 배경과 편집 가능한 개별 투명 래스터 레이어 반환"
+        },
+        {
+          "label": "조건",
+          "text": "ComfyUI 노드 코드는 공개, 실제 처리는 외부 파트너 API 호출"
+        }
+      ]
     },
     {
       "dedup_key": "PanoWorld|3D-FRONT 가공 학습 데이터|2026-12-21",
-      "title": "실내 3D 장면 재구성·파노라마 생성용 3D-FRONT 가공 데이터 공개",
+      "title": "PanoWorld 실내 3D·파노라마 학습 데이터",
       "category": "오픈소스",
       "sub_area": "3D 월드 모델",
       "tags": [
@@ -2237,11 +3223,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-059"
+      "id": "2026-12-23-059",
+      "entity": "PanoWorld 연구팀",
+      "access_tier": "open",
+      "access_label": "공개 데이터",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "실내 3D 씬 재구성과 파노라마 생성을 위한 가공 3D-FRONT 데이터 공개"
+        },
+        {
+          "label": "구성",
+          "text": "실내 3D 장면 재구성 및 2D 파노라마 생성기 학습에 쓰이는 데이터"
+        },
+        {
+          "label": "조건",
+          "text": "Hugging Face와 GitHub에 공개, 라이선스는 요약에서 미확인"
+        }
+      ]
     },
     {
       "dedup_key": "Panova|Panova 1.0 추론 코드와 가중치|2026-12-16",
-      "title": "360도 파노라마 생성·인페인팅용 MIT 추론 코드와 4K 가중치 공개",
+      "title": "Panova 360도 4K 파노라마 생성·편집",
       "category": "오픈소스",
       "sub_area": "파노라마 생성",
       "tags": [
@@ -2275,11 +3278,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-060"
+      "id": "2026-12-23-060",
+      "entity": "Panova 연구팀",
+      "access_tier": "open",
+      "access_label": "MIT 코드",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "최대 4K 360도 파노라마 생성과 지정 영역 인페인팅 지원"
+        },
+        {
+          "label": "구성",
+          "text": "Panova 1.0 추론 코드와 1K·2K·4K 해상도별 모델 가중치 제공"
+        },
+        {
+          "label": "조건",
+          "text": "공개 추론 코드에 MIT 라이선스 적용, 해상도별 가중치도 공개"
+        }
+      ]
     },
     {
       "dedup_key": "Comfy-Org|Rodin 리깅과 저폴리 노드|2026-12-18",
-      "title": "3D 모델에 리깅 뼈대를 붙이고 저폴리 메시로 재구성하는 ComfyUI 노드",
+      "title": "Rodin 3D 자동 리깅·저폴리 노드 추가",
       "category": "오픈소스",
       "sub_area": "ComfyUI 3D",
       "tags": [
@@ -2313,11 +3333,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-061"
+      "id": "2026-12-23-061",
+      "entity": "Comfy-Org",
+      "access_tier": "paid",
+      "access_label": "파트너 노드",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "생성한 3D 에셋을 애니메이션용으로 리깅하거나 경량 메시로 재구성"
+        },
+        {
+          "label": "구성",
+          "text": "Rodin 3D로 뼈대를 붙이고 Smart Low-Poly로 저폴리 메시 생성"
+        },
+        {
+          "label": "조건",
+          "text": "ComfyUI v0.49.3에 병합, 실제 처리는 파트너 API 호출"
+        }
+      ]
     },
     {
       "dedup_key": "Comfy-Org|Seed3D 3.0 파트너 노드|2026-12-16",
-      "title": "단일 사진에서 텍스처 포함 3D 모델을 생성하는 Seed3D 3.0 노드",
+      "title": "Seed3D 3.0 단일 사진으로 3D 메시 생성",
       "category": "오픈소스",
       "sub_area": "ComfyUI 3D",
       "tags": [
@@ -2351,11 +3388,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-062"
+      "id": "2026-12-23-062",
+      "entity": "Comfy-Org",
+      "access_tier": "paid",
+      "access_label": "파트너 노드",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "사진 한 장으로 텍스처가 입혀진 3D 메시를 만드는 ComfyUI 노드 추가"
+        },
+        {
+          "label": "방법",
+          "text": "사진을 노드에 입력하고 ByteDance Seed3D 3.0 메시 생성 기능 호출"
+        },
+        {
+          "label": "조건",
+          "text": "ComfyUI v0.49.2에 추가, 외부 파트너 API를 호출하는 방식"
+        }
+      ]
     },
     {
       "dedup_key": "Comfy-Org|LTX Layout to Render AlphaGen 노드|2026-12-16",
-      "title": "3D 레이아웃에서 완성 샷을 렌더링하고 다중 피사체 알파 마스크를 추출하는 LTX 노드",
+      "title": "LTX 3D 레이아웃 렌더·다중 마스크",
       "category": "오픈소스",
       "sub_area": "ComfyUI 영상 VFX",
       "tags": [
@@ -2389,11 +3443,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-063"
+      "id": "2026-12-23-063",
+      "entity": "Comfy-Org / Lightricks",
+      "access_tier": "paid",
+      "access_label": "파트너 노드",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "3D 레이아웃을 완성 샷으로 렌더링하고 합성용 피사체 알파 마스크 추출"
+        },
+        {
+          "label": "구성",
+          "text": "Layout to Render로 샷 생성, AlphaGen으로 최대 5개 마스크 분리"
+        },
+        {
+          "label": "조건",
+          "text": "ComfyUI v0.49.2에 추가, 외부 파트너 API를 호출하는 노드"
+        }
+      ]
     },
     {
       "dedup_key": "Suno|Studio 2.1|2026-12-21",
-      "title": "영상 트랙을 직접 불러와 음악을 맞추고 보컬 피치를 세밀 편집하는 Suno Studio 2.1",
+      "title": "Suno Studio 2.1 영상 싱크·보컬 튠",
       "category": "후반 제작",
       "sub_area": "음악·오디오 편집",
       "tags": [
@@ -2427,11 +3498,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-064"
+      "id": "2026-12-23-064",
+      "entity": "Suno",
+      "access_tier": "paid",
+      "access_label": "상용 서비스",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "영상 타이밍에 맞춰 배경음악을 작업하고 보컬 피치를 세밀하게 조정"
+        },
+        {
+          "label": "구성",
+          "text": "타임라인에 영상 업로드, 같은 화면에서 피치 편집·스템 분리·MIDI 변환"
+        },
+        {
+          "label": "조건",
+          "text": "Suno Studio 2.1에서 제공, 세부 플랜과 요금은 요약에 미기재"
+        }
+      ]
     },
     {
       "dedup_key": "Runway|Fish Audio S2.1 Pro 및 Drama 3 API 제공|2026-12-17",
-      "title": "대본 내 속삭임·감정 지시 태그로 대사와 내레이션 연기를 제어하는 Fish Audio API",
+      "title": "Fish Audio 감정 태그로 대사 연기 제어",
       "category": "후반 제작",
       "sub_area": "음성 생성",
       "tags": [
@@ -2460,11 +3548,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-065"
+      "id": "2026-12-23-065",
+      "entity": "Runway / Fish Audio",
+      "access_tier": "paid",
+      "access_label": "유료 API",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "S2.1 Pro·Drama 3에서 감정과 속삭임 등 대사·내레이션 연기 제어"
+        },
+        {
+          "label": "방법",
+          "text": "대본 안에 감정·속삭임 태그를 넣어 연기 톤을 지정하고 WAV·MP3로 출력"
+        },
+        {
+          "label": "조건",
+          "text": "Runway Dev API에서 이용, 대본은 최대 5,000자 입력"
+        }
+      ]
     },
     {
       "dedup_key": "Runway|ACE Music v1 API 제공|2026-12-16",
-      "title": "가사·악기·보컬 스타일 지시로 최대 6분 무손실 음원을 생성하는 ACE Music v1",
+      "title": "ACE Music v1 최대 6분 무손실 음원",
       "category": "후반 제작",
       "sub_area": "음악 생성",
       "tags": [
@@ -2493,11 +3598,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-066"
+      "id": "2026-12-23-066",
+      "entity": "Runway",
+      "access_tier": "paid",
+      "access_label": "유료 API",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "가사 있는 곡과 연주곡을 최대 6분짜리 무손실 음원으로 생성"
+        },
+        {
+          "label": "방법",
+          "text": "장르·악기·보컬 스타일·가사를 지정하고 WAV 또는 FLAC으로 출력"
+        },
+        {
+          "label": "조건",
+          "text": "Runway Dev API에서 제공, 세부 과금 단가는 요약에 미기재"
+        }
+      ]
     },
     {
       "dedup_key": "Anthropic|Claude Opus 5.6 및 Sonnet 5.6|2026-12-21",
-      "title": "장시간 코딩과 3D 도면·디자인 이해를 강화한 Claude Opus·Sonnet 5.6 출시",
+      "title": "Claude 5.6 장시간 코딩·3D 도면 이해",
       "category": "LLM",
       "sub_area": "멀티모달·코딩",
       "tags": [
@@ -2526,11 +3648,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-067"
+      "id": "2026-12-23-067",
+      "entity": "Anthropic",
+      "access_tier": "paid",
+      "access_label": "상용 서비스",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "장시간 코딩과 3D 도면 이해를 강화한 Claude Opus·Sonnet 5.6 출시"
+        },
+        {
+          "label": "구성",
+          "text": "Opus는 복잡한 작업과 3D 도면 이해, Sonnet은 빠른 반복 코딩에 초점"
+        },
+        {
+          "label": "조건",
+          "text": "Claude 앱과 API에 정식 출시, 세부 플랜과 요금은 요약에 미기재"
+        }
+      ]
     },
     {
       "dedup_key": "OpenAI|Voyager GPT-Ada 제한적 제공|2026-12-21",
-      "title": "편집 가능한 3D 장면과 게임 제작에 쓰이는 GPT-Ada 파트너 프로그램 공개",
+      "title": "GPT-Ada 편집형 3D 씬·게임 에셋 제작",
       "category": "LLM",
       "sub_area": "에이전트·창작",
       "tags": [
@@ -2559,11 +3698,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-068"
+      "id": "2026-12-23-068",
+      "entity": "OpenAI",
+      "access_tier": "limited",
+      "access_label": "파트너 한정",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "편집 가능한 3D 장면과 게임 에셋 제작에 쓰이는 GPT-Ada 제한 제공"
+        },
+        {
+          "label": "구성",
+          "text": "Voyager 프로그램에 3D 씬 편집과 게임 에셋 제작 활용 사례 포함"
+        },
+        {
+          "label": "조건",
+          "text": "Voyager에서 선정된 파트너만 접근 가능, 일반 공개 범위는 미확인"
+        }
+      ]
     },
     {
       "dedup_key": "OpenAI|GPT-Live-1.2 실시간 영상|2026-12-18",
-      "title": "화면과 카메라 프레임을 실시간으로 보며 대화하는 GPT-Live-1.2 출시",
+      "title": "GPT-Live-1.2 화면·카메라 음성 대화",
       "category": "LLM",
       "sub_area": "실시간 멀티모달",
       "tags": [
@@ -2592,11 +3748,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-069"
+      "id": "2026-12-23-069",
+      "entity": "OpenAI",
+      "access_tier": "paid",
+      "access_label": "상용 서비스",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "공유 화면이나 카메라 영상의 내용을 보면서 실시간으로 음성 대화 지원"
+        },
+        {
+          "label": "방법",
+          "text": "영상 프레임과 화면 공유 입력을 실시간 처리하면서 음성으로 상호작용"
+        },
+        {
+          "label": "조건",
+          "text": "OpenAI API와 유료 모바일 앱에 반영, 세부 요금은 요약에 미기재"
+        }
+      ]
     },
     {
       "dedup_key": "OpenAI|ChatGPT for Marketing 캠페인 디자인·영상 통합 플러그인|2026-12-18",
-      "title": "OpenAI ChatGPT for Marketing 출시: Figma·Canva·Adobe·Runway·Higgsfield를 브랜드 가이드라인 Space에 연결",
+      "title": "Marketing Space 브랜드 가이드 연동 제작",
       "category": "AI 디자인",
       "sub_area": "광고·제품",
       "tags": [
@@ -2636,11 +3809,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-070"
+      "id": "2026-12-23-070",
+      "entity": "OpenAI",
+      "access_tier": "paid",
+      "access_label": "상용 서비스",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "브랜드 톤을 유지하며 광고 시안·랜딩페이지·영상을 제작하는 캠페인 공간 출시"
+        },
+        {
+          "label": "구성",
+          "text": "가이드·리서치를 모아 Figma·Canva·Adobe·Runway 등 제작 툴 연동"
+        },
+        {
+          "label": "조건",
+          "text": "ChatGPT for Marketing 기능, 세부 플랜과 요금은 요약에 미기재"
+        }
+      ]
     },
     {
       "dedup_key": "vflow|15590 AI Video Prompts Library 12 Models|2026-12-22",
-      "title": "vflow: Seedance 2.5·Kling 4.5·MAGI-2 등 12개 영상 모델의 실제 생성 클립 15,590건과 원문 프롬프트 색인 공개",
+      "title": "vflow 영상 15,590건과 프롬프트 공개",
       "category": "프롬프트",
       "sub_area": "영상 프롬프트",
       "tags": [
@@ -2680,11 +3870,28 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-071"
+      "id": "2026-12-23-071",
+      "entity": "vflow",
+      "access_tier": "open",
+      "access_label": "무료 자료실",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "12개 영상 모델로 실제 생성한 클립 15,590건과 원문 프롬프트 색인 공개"
+        },
+        {
+          "label": "방법",
+          "text": "31개 카테고리 클립을 재생하고 원문을 복사해 모델별 카메라·조명 문구 비교"
+        },
+        {
+          "label": "조건",
+          "text": "무료로 Seedance 2.5·Kling 4.5·MAGI-2 등 모델별 자료 열람"
+        }
+      ]
     },
     {
       "dedup_key": "Kalsentic|콘티 엔진 v1.3 Kling 4.5 2D 애니메이션 스피드램프|2026-12-22",
-      "title": "스레드 크리에이터 칼센(@kalsentic), Kling 4.5·Seedance 2.6용 45초 블록 콘티·스피드 램프 설계 노하우 공개",
+      "title": "45초 블록 콘티·샷 내부 속도 설계 공개",
       "category": "프롬프트",
       "sub_area": "영상 프롬프트",
       "tags": [
@@ -2715,7 +3922,24 @@
       },
       "is_design_reference_only": false,
       "is_official_or_creator": true,
-      "id": "2026-12-23-072"
+      "id": "2026-12-23-072",
+      "entity": "칼센 @kalsentic",
+      "access_tier": "open",
+      "access_label": "공개 콘티",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "최대 45초 분량의 단편·액션 PV·뮤직비디오 티저를 위한 블록 콘티 공개"
+        },
+        {
+          "label": "기법",
+          "text": "입력 블록 분할에 스피드 램프·카메라·조명·연기 지시와 사전 점검 18항목 결합"
+        },
+        {
+          "label": "조건",
+          "text": "Kling 4.5·Seedance 2.6용 콘티 v1.3·작례 Threads 공개"
+        }
+      ]
     }
   ],
   "holds": [

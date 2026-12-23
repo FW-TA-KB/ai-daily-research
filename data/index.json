@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:41:57.094+09:00",
+  "updated_at": "2026-12-23T12:50:58.862+09:00",
   "latest_date": "2026-12-23",
   "days": [
     {
@@ -12,9 +12,9 @@
       "featured_count": 41,
       "freshness_24h_ratio": 0.2817,
       "top_titles": [
-        "Higgsfield 단편 'Arena Zero 2' 제작 파이프라인 및 프롬프트 플러그인 공개: 3블록 러프 애니매틱과 5초 캐릭터 테이프",
-        "Anthropic 'Claude 3D Builds' 베타 출시: 대화형 3D 기구·제품 설계, 물리·응력 시뮬레이션 및 STL·3MF·STEP 내보내기",
-        "'산타 vs 그린치' 소년만화 작화(Sakuga) 배틀 AI 영상 밈 확산과 Kling 4.5 45초 연출 레시피"
+        "Arena Zero 2 애니매틱·프롬프트 공개",
+        "Claude 3D Builds 대화형 실물 설계",
+        "산타·그린치 45초 소년만화 연출 레시피"
       ]
     }
   ]
