@@ -105,42 +105,31 @@
     @media(max-width:940px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:610px){.grid{grid-template-columns:1fr}}
 
-    /* 예시 2안 구획형 카드 (좌측 스탬프 + 우측 제목·주체 분리 + 3줄 고정 라벨 + 신호등 푸터) */
-    .card{border-radius:10px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--c-line);background:var(--c-bg);transition:border-color .15s ease,opacity .15s ease,box-shadow .2s ease}
-    .card.tier-s{background:var(--s-bg);border-color:var(--s-line)}
-    .card.tier-a{background:var(--a-bg);border-color:var(--a-line)}
-    .card.tier-b{background:var(--b-bg);border-color:var(--b-line)}
-    .card.tier-c{background:var(--c-bg);border-color:var(--c-line)}
-    .card.is-read{opacity:.48}
-    .card.is-read:is(:hover,:focus-within){opacity:.95}
+    /* 통일된 차분한 카드 톤 + 단일 좌측 정렬선 (배치 1안) */
+    .card{border-radius:10px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line);background:var(--paper);transition:border-color .15s ease,opacity .15s ease,box-shadow .2s ease}
+    .card.is-featured{border-color:var(--s-line);box-shadow:inset 0 1px 0 #7ee78718}
+    :root[data-theme="light"] .card.is-featured{border-color:#9fd4b5;box-shadow:none}
+    .card:hover{border-color:var(--muted)}
+    .card.is-featured:hover{border-color:var(--s-tag)}
+    .card.is-read{opacity:.46}
+    .card.is-read:is(:hover,:focus-within){opacity:.94}
     .card.flash{box-shadow:0 0 0 2px var(--s-tag),0 10px 28px #0008}
 
-    .card-top{display:grid;grid-template-columns:3.55rem minmax(0,1fr);border-bottom:1px solid var(--line-soft)}
-    .stamp{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:.46rem .25rem;border-right:1px solid var(--line-soft);background:var(--c-stamp);font-variant-numeric:tabular-nums;text-align:center;gap:.06rem;cursor:help}
-    .tier-s .stamp{background:var(--s-stamp)}
-    .tier-a .stamp{background:var(--a-stamp)}
-    .tier-b .stamp{background:var(--b-stamp)}
-    .stamp-grade{font-size:13px;font-weight:850;line-height:1.15;letter-spacing:-.02em}
-    .tier-s .stamp-grade{color:var(--s-tag)}
-    .tier-a .stamp-grade{color:var(--a-tag)}
-    .tier-b .stamp-grade{color:var(--b-tag)}
-    .tier-c .stamp-grade{color:var(--c-tag)}
-    .stamp-date{font-size:10.4px;color:var(--muted);line-height:1.2}
-    .stamp-fresh{font-size:9.8px;font-weight:700;color:var(--muted);display:inline-flex;align-items:center;gap:.2rem;line-height:1.2}
-    .stamp-fresh.is-24h{color:var(--s-tag)}
-    .live-dot{width:.38rem;height:.38rem;border-radius:50%;background:var(--s-tag);display:inline-block}
-
-    .head-main{padding:.48rem .65rem .46rem;display:flex;flex-direction:column;justify-content:center;gap:.24rem;min-width:0}
-    .title-row{display:flex;align-items:center;justify-content:space-between;gap:.35rem}
-    .card h3{flex:1;min-width:0;font-size:13.2px;font-weight:780;line-height:1.34;letter-spacing:-.02em;color:var(--title);margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .card-top{padding:.55rem .72rem .46rem;border-bottom:1px solid var(--line-soft);display:flex;flex-direction:column;gap:.26rem;min-width:0}
+    .title-row{display:flex;align-items:center;justify-content:space-between;gap:.4rem}
+    .card h3{flex:1;min-width:0;font-size:13.4px;font-weight:780;line-height:1.34;letter-spacing:-.02em;color:var(--title);margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     .card.is-expanded h3{white-space:normal}
     .quick-icons{display:flex;align-items:center;gap:.12rem;flex-shrink:0}
-    .entity-row{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;font-size:11.2px;line-height:1.25}
+    .entity-row{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;font-size:11.2px;line-height:1.25;color:var(--muted);font-variant-numeric:tabular-nums}
     .cat-tag{display:inline-flex;align-items:center;padding:.05rem .38rem;border-radius:4px;font-size:10.5px;font-weight:700;background:var(--pill-bg);border:1px solid var(--pill-line);color:var(--body);white-space:nowrap}
-    .entity-name{font-weight:650;color:var(--label);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:14rem}
+    .entity-name{font-weight:650;color:var(--label);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:13rem}
+    .meta-sub{display:inline-flex;align-items:center;gap:.26rem;color:var(--muted);font-size:11px;white-space:nowrap}
+    .live-dot{width:.36rem;height:.36rem;border-radius:50%;background:var(--s-tag);display:inline-block}
+    .score-sub{cursor:help;color:var(--muted)}
+    .is-featured .score-sub{color:var(--label);font-weight:650}
 
-    /* 3줄 개조식 라벨 그리드 (기본 1줄 고정 · 클릭 시 상세 펼침) */
-    .spec-list{padding:.5rem .7rem .46rem;display:flex;flex-direction:column;gap:.26rem;margin:0;cursor:pointer}
+    /* 3줄 개조식 라벨 그리드 (단일 좌측선 정렬 · 기본 1줄 고정 · 클릭 시 상세 펼침) */
+    .spec-list{padding:.5rem .72rem .48rem;display:flex;flex-direction:column;gap:.26rem;margin:0;cursor:pointer}
     .spec-row{display:grid;grid-template-columns:2.1rem minmax(0,1fr);align-items:baseline;gap:.4rem;font-size:11.8px;line-height:1.42}
     .spec-key{font-size:10.7px;font-weight:750;color:var(--label);letter-spacing:-.01em;user-select:none;white-space:nowrap}
     .spec-val{color:var(--body);margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -239,11 +228,10 @@
           <strong class="summary-strong" id="issue">일일 아카이브</strong>
           <div id="stats" class="nav-group"></div>
         </div>
-        <div class="legend" aria-label="등급 및 단축 안내">
-          <span><i class="dot s"></i>S 상위(85+)</span>
-          <span><i class="dot a"></i>A 주요(75~84)</span>
-          <span><i class="dot b"></i>B 일반(65~74)</span>
+        <div class="legend" aria-label="단축 조작 안내">
+          <span>본문 클릭=상세 펼침</span>
           <span>· Alt+클릭=읽음</span>
+          <span>· /=검색</span>
         </div>
       </div>
       <div id="top-strip" class="top-strip" aria-label="오늘의 분야별 1위 요약"></div>
@@ -738,12 +726,13 @@
     function card(item) {
       const key = itemKey(item);
       const state = stateOf(item);
-      const tier = tierOf(item);
+      const totalNum = Number.isFinite(item.score?.total) ? Math.round(item.score.total) : null;
+      const featured = !reference(item) && (item.priority === '주목' || (totalNum != null && totalNum >= 80));
       const expanded = expandedCards.has(key);
-      const entry = el('article', null, `card ${tier.cls}${state.read ? ' is-read' : ''}${expanded ? ' is-expanded' : ''}`);
+      const entry = el('article', null, `card${featured ? ' is-featured' : ''}${state.read ? ' is-read' : ''}${expanded ? ' is-expanded' : ''}`);
       entry.dataset.item = key;
 
-      /* Alt+클릭 또는 빈 영역 더블클릭으로 빠른 읽음 토글 */
+      /* Alt+클릭으로 빠른 읽음 토글 */
       entry.addEventListener('click', e => {
         if (!e.altKey) return;
         if (e.target.closest('a,button,input')) return;
@@ -752,31 +741,8 @@
         store(); renderCards();
       });
 
-      /* 상단 구획: 좌측 스탬프(점수 + 날짜 + ● 24h) | 우측 짧은 제목 + [분야] 주체 */
+      /* 상단 구획 (배치 1안): 1행 제목 + 우측 아이콘 / 2행 [분야] 주체 · 날짜 · 점수 */
       const top = el('div', null, 'card-top');
-      const stamp = el('div', null, 'stamp');
-      const total = Number.isFinite(item.score?.total) ? Math.round(item.score.total) : '—';
-      stamp.append(
-        el('span', `${tier.code} ${total}`, 'stamp-grade'),
-        el('span', shortMmDd(item.original_published_at), 'stamp-date')
-      );
-      const fresh = el('span', null, 'stamp-fresh' + (item.freshness === '24h' ? ' is-24h' : ''));
-      if (item.freshness === '24h') {
-        const dot = el('i', null, 'live-dot');
-        dot.setAttribute('aria-hidden', 'true');
-        fresh.append(dot, '24h');
-      } else {
-        fresh.textContent = item.freshness === '최근 보완' ? '보완' : (item.freshness === '날짜 미확인' ? '미상' : item.freshness);
-      }
-      stamp.append(fresh);
-      if (item.score) {
-        stamp.tabIndex = 0;
-        const breakdown = Object.entries(scoreLabels).map(([k, l]) => `${l} ${item.score[k]}`).join(' · ');
-        stamp.title = `${item.priority} (${total}점) — ${breakdown}`;
-        stamp.setAttribute('aria-label', stamp.title);
-      }
-
-      const headMain = el('div', null, 'head-main');
       const titleRow = el('div', null, 'title-row');
       const title = el('h3', item.title);
       title.title = item.title;
@@ -811,10 +777,27 @@
       catBadge.title = (item.tags || []).map(t => `#${t}`).join(' ');
       const entity = el('span', entityOf(item), 'entity-name');
       entity.title = item.author || '';
-      entityRow.append(catBadge, entity);
 
-      headMain.append(titleRow, entityRow);
-      top.append(stamp, headMain);
+      const metaSub = el('span', null, 'meta-sub');
+      metaSub.append('· ');
+      if (item.freshness === '24h') {
+        const dot = el('i', null, 'live-dot');
+        dot.title = '최근 24시간 내 공개';
+        metaSub.append(dot);
+      }
+      metaSub.append(shortMmDd(item.original_published_at));
+      if (totalNum != null) {
+        const scoreEl = el('span', `· ${totalNum}점`, 'score-sub');
+        if (item.score) {
+          scoreEl.tabIndex = 0;
+          const breakdown = Object.entries(scoreLabels).map(([k, l]) => `${l} ${item.score[k]}`).join(' · ');
+          scoreEl.title = `${item.priority} (${totalNum}점) — ${breakdown}`;
+          scoreEl.setAttribute('aria-label', scoreEl.title);
+        }
+        metaSub.append(scoreEl);
+      }
+      entityRow.append(catBadge, entity, metaSub);
+      top.append(titleRow, entityRow);
 
       /* 본문 구획: 3줄 개조식 고정 라벨 그리드 (1줄 고정 · 클릭 시 상세 원문 요약 펼침) */
       const specBox = el('div', null, 'spec-list');
