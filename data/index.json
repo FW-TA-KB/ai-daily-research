@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-24T11:00:08.822+09:00",
-  "latest_date": "2026-12-24",
+  "updated_at": "2026-12-25T08:50:39.002+09:00",
+  "latest_date": "2026-12-25",
   "days": [
+    {
+      "date": "2026-12-25",
+      "generated_at": "2026-12-25T10:20:00+09:00",
+      "verified_count": 64,
+      "reference_count": 1,
+      "hold_count": 6,
+      "design_count": 17,
+      "featured_count": 45,
+      "freshness_24h_ratio": 0.3125,
+      "top_titles": [
+        "1.25MB 에이전트 3D·패스트레이싱",
+        "12GB 구동 상업 무료 2K 3D 텍스처",
+        "영상을 3D 코드로 복원해 멀티캠 편집"
+      ]
+    },
     {
       "date": "2026-12-24",
       "generated_at": "2026-12-24T10:42:00+09:00",

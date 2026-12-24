@@ -1,0 +1,3535 @@
+{
+  "date": "2026-12-25",
+  "timezone": "Asia/Seoul",
+  "generated_at": "2026-12-25T10:20:00+09:00",
+  "guide_version": "2.0",
+  "metrics": {
+    "raw_urls_discovered": 708,
+    "excluded_count": 637,
+    "source_groups_checked": [
+      "공식·LLM",
+      "공식·이미지·영상",
+      "공식·AI 디자인",
+      "공식·후반 제작",
+      "공개 모델·연구",
+      "오픈소스",
+      "커뮤니티",
+      "신생 제품",
+      "웹 제작·인터랙션",
+      "디자인 레퍼런스",
+      "디자인 매체",
+      "Threads (국내외 크리에이터·디자이너)",
+      "크리에이터·프롬프트·스타일 레시피 다국어 검색"
+    ],
+    "failed_sources": [
+      {
+        "id": "midjourney",
+        "name": "Midjourney Updates",
+        "group": "공식·이미지·영상",
+        "url": "https://updates.midjourney.com/",
+        "error": "링크 패턴과 일치하는 항목이 없습니다."
+      },
+      {
+        "id": "reddit-comfy",
+        "name": "r/comfyui Top Today",
+        "group": "커뮤니티",
+        "url": "https://www.reddit.com/r/comfyui/top.json?t=day&limit=20",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "reddit-sd",
+        "name": "r/StableDiffusion Top Today",
+        "group": "커뮤니티",
+        "url": "https://www.reddit.com/r/StableDiffusion/top.json?t=day&limit=20",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "canva",
+        "name": "Canva Newsroom",
+        "group": "공식·AI 디자인",
+        "url": "https://www.canva.com/newsroom/news/?category=product",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "webflow",
+        "name": "Webflow Updates",
+        "group": "웹 제작·인터랙션",
+        "url": "https://webflow.com/updates",
+        "error": "fetch failed · UND_ERR_HEADERS_OVERFLOW"
+      }
+    ],
+    "coverage_notes": "고정 관찰망 27개 성공 출처(새 원시 후보 545 URL)와 Threads 한국어·영문 쿼리 5종 및 관찰 계정, GitHub·Hugging Face·arXiv·디자인 전문 매체 심층 검색을 병행했다. 최근 14일(12월 23~24일, 136건) 기수록 항목을 전량 제외하고 최근 24~48시간(12월 23~25일) 신규 공개·실무 사례 38건(확인 37건·참고 1건)을 최우선 수록했다.",
+    "verified_count": 64,
+    "reference_count": 1,
+    "hold_count": 6,
+    "freshness_24h_count": 20,
+    "freshness_48h_count": 17,
+    "freshness_recent_count": 25,
+    "official_or_creator_ratio": 0.7813,
+    "visual_evidence_ratio": 0.75,
+    "category_counts": {
+      "AI 디자인": 17,
+      "모델·툴": 11,
+      "오픈소스": 11,
+      "프롬프트": 8,
+      "스타일": 3,
+      "밈": 3,
+      "LLM": 5,
+      "후반 제작": 6
+    }
+  },
+  "items": [
+    {
+      "dedup_key": "Bndrwe|Bob 1.25MB 3D Modeling Lighting Path Tracing Engine for AI Agents|2026-12-24",
+      "title": "1.25MB 에이전트 3D·패스트레이싱",
+      "entity": "Bob",
+      "category": "AI 디자인",
+      "sub_area": "벡터·3D",
+      "tags": [
+        "3D엔진",
+        "패스트레이싱",
+        "MCP"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "Bndrwe",
+      "access_tier": "open",
+      "access_label": "MIT 무료",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "체적·간섭 자가 검수 3D 모델링·실사 렌더"
+        },
+        {
+          "label": "구성",
+          "text": "1.25MB 단일 바이너리·CLI·MCP 서버"
+        },
+        {
+          "label": "조건",
+          "text": "MIT 무료·GLB/STEP/USDZ 출력"
+        }
+      ],
+      "summary": "AI 에이전트가 짧은 파이프 스크립트로 3D 모델링·조명·털·날씨·캐릭터 애니메이션을 생성하고 밀폐 여부와 부품 간 미세 간섭 경고를 읽어 스스로 수정하는 1.25MB 무의존성 엔진 Bob이 급부상했다. 31개 부품 벤치마크에서 Blender 대비 평균 265배 빠르게 GLB·STEP·3MF·USDZ 파일을 출력하며 MCP 배치 생성 시 토큰을 약 70% 절감한다.",
+      "visual_url": "https://github.com/Bndrwe/bob/raw/main/bench/results/figures/summary.png",
+      "source_url": "https://github.com/Bndrwe/bob",
+      "additional_urls": [
+        {
+          "label": "최신 릴리스 다운로드",
+          "url": "https://github.com/bndrwe/bob/releases/latest"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 29,
+        "differentiation": 19,
+        "visual": 14,
+        "reliability": 10,
+        "community": 5,
+        "total": 97
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-001"
+    },
+    {
+      "dedup_key": "aminulzisan|Kinetic Reel Editor v1.3.0 AI Video Editing Skill|2026-12-24",
+      "title": "토킹 영상→키네틱 자막·소품 릴스 편집",
+      "entity": "Kinetic Reel Editor",
+      "category": "AI 디자인",
+      "sub_area": "모션",
+      "tags": [
+        "키네틱타이포",
+        "릴스편집",
+        "Claude스킬"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "aminulzisan",
+      "access_tier": "open",
+      "access_label": "MIT 무료",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "인물 뒤 헤드라인·단어 자막·3D 소품 합성"
+        },
+        {
+          "label": "구성",
+          "text": "6종 모션 테마·61종 효과음·plan.json"
+        },
+        {
+          "label": "조건",
+          "text": "MIT 상업 무료·인물 분리 모델만 GPL"
+        }
+      ],
+      "summary": "토킹헤드 영상을 넣으면 화자를 분리해 인물 뒤에 대형 타이포그래피를 배치하고 발화 타이밍 자막, 38종 3D 소품, 지도 경로, 61종 효과음과 배경음악을 자동 연출하는 에이전트 스킬 Kinetic Reel Editor v1.3.0이 공개되었다. 모든 편집 내역이 plan.json 텍스트로 남고 번들 소품·음원까지 MIT 상업 이용이 허용된다.",
+      "visual_url": "https://github.com/aminulzisan/kinetic-reel-editor/raw/main/docs/banner.jpg",
+      "source_url": "https://github.com/aminulzisan/kinetic-reel-editor",
+      "additional_urls": [
+        {
+          "label": "사운드 포함 샘플 데모",
+          "url": "https://aminulzisan.github.io/kinetic-reel-editor/"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 29,
+        "differentiation": 18,
+        "visual": 14,
+        "reliability": 9,
+        "community": 4,
+        "total": 94
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-002"
+    },
+    {
+      "dedup_key": "enhengX|KritaRelay AI Agent Layer Editing Plugin and Skill|2026-12-23",
+      "title": "Krita 레이어별 에이전트 비파괴 편집",
+      "entity": "KritaRelay",
+      "category": "AI 디자인",
+      "sub_area": "생산성·협업",
+      "tags": [
+        "Krita",
+        "레이어편집",
+        "에이전트스킬"
+      ],
+      "original_published_at": "2026-12-23",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "48h",
+      "author": "enhengX",
+      "access_tier": "open",
+      "access_label": "MIT 무료",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "원본 보존 채 특정 글자·배경만 레이어 수정"
+        },
+        {
+          "label": "구성",
+          "text": "Krita 5 브리지 플러그인·CLI·스킬"
+        },
+        {
+          "label": "조건",
+          "text": "MIT 무료·macOS 및 Windows x64"
+        }
+      ],
+      "summary": "Claude Code나 Codex가 오픈소스 페인팅 앱 Krita 5의 캔버스와 레이어 트리를 직접 읽고, 특정 문구 색상 변경·배경 분리·파형 그래픽 추가를 개별 레이어로 수행하는 KritaRelay가 출시되었다. 전체 이미지를 재생성하지 않고 실행 취소 가능한 .kra 작업 파일을 그대로 유지한다.",
+      "visual_url": "https://github.com/enhengX/krita-relay/raw/main/assets/banner-en.png",
+      "source_url": "https://github.com/enhengX/krita-relay",
+      "additional_urls": [
+        {
+          "label": "PyPI 패키지",
+          "url": "https://pypi.org/project/krita-relay/"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 18,
+        "utility": 28,
+        "differentiation": 18,
+        "visual": 14,
+        "reliability": 9,
+        "community": 3,
+        "total": 90
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-003"
+    },
+    {
+      "dedup_key": "21ar|Open UI 2400 Real App Interactions and DESIGN.md Guides|2026-12-23",
+      "title": "앱 인터랙션 2,400종·에이전트 명세",
+      "entity": "Open UI",
+      "category": "AI 디자인",
+      "sub_area": "UI/UX·웹",
+      "tags": [
+        "UI인터랙션",
+        "모션패턴",
+        "DESIGN.md"
+      ],
+      "original_published_at": "2026-12-23",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "48h",
+      "author": "21ar",
+      "access_tier": "open",
+      "access_label": "무료 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "503개 실서비스 앱 녹화 영상·전환 패턴 색인"
+        },
+        {
+          "label": "구성",
+          "text": "인터랙션 녹화본 + DESIGN.md 가이드"
+        },
+        {
+          "label": "조건",
+          "text": "웹 갤러리·GitHub 무료(4.2k 스타)"
+        }
+      ],
+      "summary": "500여 개 실제 앱과 웹사이트에서 수집한 2,400건 이상의 탭·스와이프·드래그 인터랙션 녹화본에 코딩 에이전트용 DESIGN.md 분석 가이드를 결합한 Open UI가 공개 이틀 만에 4,200스타를 돌파했다. 에이전트가 트리거·고정 요소·감속 정착 규칙을 읽고 프로젝트 디자인 토큰에 맞춰 모션을 재현할 수 있다.",
+      "visual_url": "https://github.com/21ar/open-ui/raw/main/design/gallery.png",
+      "source_url": "https://github.com/21ar/open-ui",
+      "additional_urls": [
+        {
+          "label": "Open UI 라이브 갤러리",
+          "url": "https://openui.lol/"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 18,
+        "utility": 28,
+        "differentiation": 18,
+        "visual": 15,
+        "reliability": 9,
+        "community": 5,
+        "total": 93
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-004"
+    },
+    {
+      "dedup_key": "PostHog|tastelab Interactive UI Copy Motion Calibration MCP|2026-12-23",
+      "title": "코드 작성 전 UI·카피 조율 MCP",
+      "entity": "PostHog · tastelab",
+      "category": "AI 디자인",
+      "sub_area": "UI/UX·웹",
+      "tags": [
+        "UI스케치",
+        "카피교정",
+        "MCP"
+      ],
+      "original_published_at": "2026-12-23",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "48h",
+      "author": "PostHog",
+      "access_tier": "open",
+      "access_label": "무료 MCP",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "브라우저 탭 2안 비교·카피 인라인 수정·드로잉"
+        },
+        {
+          "label": "구성",
+          "text": "로컬 Rust MCP·토큰 주입 iframe"
+        },
+        {
+          "label": "조건",
+          "text": "무료 바이너리·Claude/Codex 등 호환"
+        }
+      ],
+      "summary": "PostHog가 코딩 에이전트가 실제 프레임워크 코드를 짜기 전에 로컬 브라우저 탭을 띄워 레이아웃 시안 A/B 비교, 모션 프리뷰, UI 문구 인라인 편집, 손그림 스케치 피드백을 주고받는 로컬 MCP 서버 tastelab을 공개했다. 프로젝트 CSS 토큰을 자동 주입해 확정된 안만 코드베이스에 반영한다.",
+      "visual_url": "https://github.com/PostHog/tastelab/raw/main/assets/screenshot-light.png",
+      "source_url": "https://github.com/PostHog/tastelab",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 18,
+        "utility": 28,
+        "differentiation": 18,
+        "visual": 14,
+        "reliability": 10,
+        "community": 4,
+        "total": 92
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-005"
+    },
+    {
+      "dedup_key": "azakhary|Humanoit Browser 3D Character Hair Garment Editor|2026-12-24",
+      "title": "체형·헤어·2D 의상 패턴 통합 에디터",
+      "entity": "Humanoit",
+      "category": "AI 디자인",
+      "sub_area": "벡터·3D",
+      "tags": [
+        "3D캐릭터",
+        "의상패턴",
+        "웹에디터"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "Avetis Zakharyan",
+      "access_tier": "open",
+      "access_label": "MIT 무료",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "얼굴 조형·머리카락 빗질·2D 옷본 봉제 통합"
+        },
+        {
+          "label": "구성",
+          "text": "Three.js 웹 에디터·MCP·GLB 출력"
+        },
+        {
+          "label": "조건",
+          "text": "코드 MIT 무료·일부 에셋 개별 약관 확인"
+        }
+      ],
+      "summary": "신체·표정 스컬프팅, 가닥 단위 헤어 그루밍, 2D 재단 패턴 봉제·드레이핑 시뮬레이션을 하나의 브라우저 탭과 MCP 가이드로 묶은 오픈소스 3D 캐릭터 에디터 Humanoit이 7,600스타를 넘기며 주목받고 있다. 체형 치수를 바꾼 뒤 앱 이동 없이 의상 핏을 즉시 재검증하고 리깅된 GLB·OBJ로 내보낸다.",
+      "visual_url": "https://github.com/azakhary/humanoit/raw/main/docs/images/pattern.webp",
+      "source_url": "https://github.com/azakhary/humanoit",
+      "additional_urls": [
+        {
+          "label": "Humanoit 웹 에디터",
+          "url": "https://humanoit.dev/"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 27,
+        "differentiation": 18,
+        "visual": 15,
+        "reliability": 9,
+        "community": 5,
+        "total": 94
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-006"
+    },
+    {
+      "dedup_key": "CheshireMew|character-3d Blender Character Modeling Alignment Skill|2026-12-23",
+      "title": "원화 윤곽 대조 블렌더 3D 캐릭터 제작",
+      "entity": "character-3d",
+      "category": "AI 디자인",
+      "sub_area": "벡터·3D",
+      "tags": [
+        "Blender",
+        "캐릭터모델링",
+        "원화정렬"
+      ],
+      "original_published_at": "2026-12-23",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "48h",
+      "author": "CheshireMew",
+      "access_tier": "open",
+      "access_label": "MPL-2.0",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "원화 윤곽선 대조해 편집형 .blend 생성"
+        },
+        {
+          "label": "방법",
+          "text": "두상 선승인 후 전신 조형·부위별 PDF 매뉴얼"
+        },
+        {
+          "label": "조건",
+          "text": "MPL-2.0 무료·로컬 Blender 필요"
+        }
+      ],
+      "summary": "캐릭터 일러스트를 전달하면 AI 에이전트가 로컬 Blender에서 두상부터 조형하고, 동일 각도 렌더 위에 원화 윤곽선을 겹쳐 비례 오차를 스스로 교정한 뒤 편집 가능한 .blend 파일과 부품 분해 PDF 매뉴얼을 만드는 character-3d 스킬이 공개되었다.",
+      "visual_url": "https://github.com/CheshireMew/character-3d/raw/main/assets/readme/nyxie-front.png",
+      "source_url": "https://github.com/CheshireMew/character-3d",
+      "additional_urls": [
+        {
+          "label": "영문 README",
+          "url": "https://github.com/CheshireMew/character-3d/blob/main/README.en.md"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 18,
+        "utility": 27,
+        "differentiation": 17,
+        "visual": 14,
+        "reliability": 9,
+        "community": 3,
+        "total": 88
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-007"
+    },
+    {
+      "dedup_key": "Design Hub|Figma Library Guidelines Three Editing Routes Analysis|2026-12-24",
+      "title": "피그마 라이브러리 규칙 3대 편집 경로",
+      "entity": "디자인 허브",
+      "category": "AI 디자인",
+      "sub_area": "생산성·협업",
+      "tags": [
+        "Figma",
+        "디자인시스템",
+        "MCP"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "디자인 허브 (Design Hub)",
+      "access_tier": "open",
+      "access_label": "무료 가이드",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "편집기·에이전트·MCP로 디자인 규칙 파일 수정"
+        },
+        {
+          "label": "구성",
+          "text": "md/txt/json 200KB·게시 후 반영"
+        },
+        {
+          "label": "조건",
+          "text": "유료·교육 플랜 지원·외부 MCP 생성 미적용"
+        }
+      ],
+      "summary": "피그마 디자인 라이브러리에 부착해 에이전트의 컴포넌트 오용을 막는 가이드라인(.md·.txt·.json)을 텍스트 편집기, 피그마 에이전트, MCP 일괄 관리 등 세 경로로 수정하는 실무 절차와 한계가 정리되었다. 수정 후 반드시 라이브러리를 재게시해야 반영되며 파일 메모리·스킬과의 역할 분담 기준을 제시한다.",
+      "visual_url": "https://designrefs.com/articles/img/figma-library-guidelines-edit-three-ways-shot1.webp",
+      "source_url": "https://designrefs.com/articles/figma-library-guidelines-edit-three-ways/",
+      "additional_urls": [
+        {
+          "label": "Figma 공식 릴리스 노트",
+          "url": "https://www.figma.com/release-notes/"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 27,
+        "differentiation": 16,
+        "visual": 13,
+        "reliability": 9,
+        "community": 3,
+        "total": 88
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": false,
+      "priority": "주목",
+      "id": "2026-12-25-008"
+    },
+    {
+      "dedup_key": "DesignBookmark|DesignBookmark Motion Pro MCP 80 UI Components|2026-12-24",
+      "title": "UI 모션 80종 자연어 삽입 MCP",
+      "entity": "DesignBookmark",
+      "category": "AI 디자인",
+      "sub_area": "모션",
+      "tags": [
+        "UI모션",
+        "컴포넌트",
+        "MCP"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "DesignBookmark",
+      "access_tier": "paid",
+      "access_label": "Pro 구독",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "빗방울 유리·파쇄 등 80종 모션 즉시 이식"
+        },
+        {
+          "label": "방법",
+          "text": "OAuth 1회 연결 후 에이전트 자연어 호출"
+        },
+        {
+          "label": "조건",
+          "text": "Motion Pro 구독·12종 에이전트 호환"
+        }
+      ],
+      "summary": "DesignBookmark가 큐레이션한 80개 인터랙티브 UI 모션 컴포넌트를 Claude Code·Codex·OpenCode·Cursor 등 12종 에이전트에서 자연어 요청만으로 프로젝트 코드에 바로 심어주는 Motion MCP를 출시했다.",
+      "visual_url": "https://designbookmark.com/motion-preview/db-rain-glass.webp",
+      "source_url": "https://designbookmark.com/motion/mcp",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 26,
+        "differentiation": 16,
+        "visual": 14,
+        "reliability": 10,
+        "community": 3,
+        "total": 89
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-009"
+    },
+    {
+      "dedup_key": "tenten.co|USD Layered 3D Pipeline vs Direct 4K Video Rerender|2026-12-24",
+      "title": "반복 수정 광고용 USD 3D 레이어 전환",
+      "entity": "Tenten @tenten.co",
+      "category": "AI 디자인",
+      "sub_area": "광고·제품",
+      "tags": [
+        "USD파이프라인",
+        "광고제작",
+        "재렌더절감"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "tenten.co",
+      "access_tier": "open",
+      "access_label": "실무 분석",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "4K 통생성 대신 USD 층 분리로 부분 수정"
+        },
+        {
+          "label": "기법",
+          "text": "의상·배경·카메라 레이어 분리 후 단일 층 교체"
+        },
+        {
+          "label": "조건",
+          "text": "스레드 실무 분석 공개·상업 광고 수정 최적화"
+        }
+      ],
+      "summary": "크리에이티브 스튜디오 Tenten이 Higgsfield East Reach 제작진이 동작 확정 전 4K 렌더링으로 GPU 할당량의 75.8%와 579프레임을 폐기한 뒤 장면을 USD 3D 레이어로 분리해 주인공 배색 오류를 수분 만에 부분 수정한 사례를 분석하며 상업 캠페인용 분층 설계 기준을 제시했다.",
+      "visual_url": null,
+      "source_url": "https://www.threads.com/@tenten.co/post/DhRxnGpjElj",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 26,
+        "differentiation": 16,
+        "visual": 0,
+        "reliability": 9,
+        "community": 3,
+        "total": 74
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "일반",
+      "id": "2026-12-25-010"
+    },
+    {
+      "dedup_key": "hridaya423|Kelvin v0.2.3 Rust KiCad 10 PCB Editor with Agent MCP|2026-12-24",
+      "title": "에이전트 리뷰 내장 고속 회로 기판 설계",
+      "entity": "Kelvin",
+      "category": "AI 디자인",
+      "sub_area": "생산성·협업",
+      "tags": [
+        "PCB설계",
+        "하드웨어디자인",
+        "MCP"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "hridaya423",
+      "access_tier": "open",
+      "access_label": "GPL-3.0",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "KiCad 10 호환·3D 분할 뷰·DRC 가속"
+        },
+        {
+          "label": "구성",
+          "text": "Rust·wgpu 네이티브 앱 + 로컬 MCP"
+        },
+        {
+          "label": "조건",
+          "text": "GPL-3.0 무료·토큰 56.3% 절감"
+        }
+      ],
+      "summary": "KiCad 10 프로젝트를 그대로 열고 저장하며 3D 보드 뷰와 실시간 배선·DRC 검증을 한 창에서 처리하는 Rust 오픈소스 PCB 설계 도구 Kelvin v0.2.3 베타가 공개되었다. 내장 MCP와 변경 승인 패널을 통해 Claude Code·Codex가 기존 대비 56.3% 적은 토큰으로 보드를 공동 편집한다.",
+      "visual_url": "https://raw.githubusercontent.com/hridaya423/kelvin/main/.github/assets/board-and-3d.webp",
+      "source_url": "https://github.com/hridaya423/kelvin",
+      "additional_urls": [
+        {
+          "label": "Kelvin 공식 사이트",
+          "url": "https://trykelvin.app/"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 25,
+        "differentiation": 18,
+        "visual": 14,
+        "reliability": 9,
+        "community": 4,
+        "total": 90
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-011"
+    },
+    {
+      "dedup_key": "goemon-labs|Pixel Grove 20000 Pure JS Animated Pixel Art Sprites CC0|2026-12-21",
+      "title": "순수 JS 애니메이션 픽셀 에셋 2만 종",
+      "entity": "Pixel Grove",
+      "category": "AI 디자인",
+      "sub_area": "브랜드·그래픽",
+      "tags": [
+        "픽셀아트",
+        "CC0에셋",
+        "바이브코딩"
+      ],
+      "original_published_at": "2026-12-21",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "goemon-labs (@Goemon_Tokyo)",
+      "access_tier": "open",
+      "access_label": "CC0 무료",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "4천 주제×5종 화풍 12fps 도트 애니메이션"
+        },
+        {
+          "label": "구성",
+          "text": "순수 JS·SVG/PNG/GIF 추출·llms"
+        },
+        {
+          "label": "조건",
+          "text": "CC0 퍼블릭 도메인·출처 표기 없이 상업 무료"
+        }
+      ],
+      "summary": "외부 이미지 파일 없이 순수 JavaScript 코드만으로 4,000개 피사체를 8비트·16비트·1비트·아이소메트릭 등 5가지 스타일(총 20,000종) 12fps 애니메이션으로 렌더링하는 Pixel Grove가 공개되었다. llms.txt를 포함해 코딩 에이전트가 즉시 검색·삽입할 수 있으며 웹 도감에서 SVG·스프라이트 시트·GIF로 원클릭 추출된다.",
+      "visual_url": "https://github.com/goemon-labs/pixel-grove/raw/main/assets/preview.png",
+      "source_url": "https://github.com/goemon-labs/pixel-grove",
+      "additional_urls": [
+        {
+          "label": "웹 카탈로그·추출기",
+          "url": "https://goemon-labs.github.io/pixel-grove/"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 16,
+        "utility": 28,
+        "differentiation": 18,
+        "visual": 14,
+        "reliability": 9,
+        "community": 4,
+        "total": 89
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-012"
+    },
+    {
+      "dedup_key": "Jaksenc|Icon Design SVG Product Icon Skill and Optical Checker|2026-12-21",
+      "title": "라이트·다크 시각 보정 SVG 아이콘 스킬",
+      "entity": "Icon Design",
+      "category": "AI 디자인",
+      "sub_area": "벡터·3D",
+      "tags": [
+        "SVG아이콘",
+        "디자인시스템",
+        "시각검수"
+      ],
+      "original_published_at": "2026-12-21",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "Jaksenc",
+      "access_tier": "open",
+      "access_label": "MIT 무료",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "기존 선 굵기 매칭·16/24px 아이콘 제작"
+        },
+        {
+          "label": "구성",
+          "text": "Python SVG 감사기·스퀸트 비교 갤러리"
+        },
+        {
+          "label": "조건",
+          "text": "MIT 무료·Claude/Codex/Cursor"
+        }
+      ],
+      "summary": "앱이 사용 중인 Lucide·Heroicons 등의 스트로크 규칙을 먼저 분석해 어울리는 커스텀 SVG 아이콘을 그리거나 전체 아이콘 폴더의 다크모드 컷아웃 오류·중심축 이탈을 감사하는 Icon Design 스킬이 공개되었다. 실제 UI 글자 옆 16px·24px 크기와 블러(Squint) 뷰로 시각적 무게감을 자동 대조한다.",
+      "visual_url": "https://github.com/Jaksenc/icon-design/raw/main/assets/showcase.png",
+      "source_url": "https://github.com/Jaksenc/icon-design",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 16,
+        "utility": 28,
+        "differentiation": 17,
+        "visual": 14,
+        "reliability": 9,
+        "community": 4,
+        "total": 88
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-013"
+    },
+    {
+      "dedup_key": "nocodehack|film-director 7-Step Code-Drawn 3D Animated Film Skill|2026-12-22",
+      "title": "7단계 검수형 순수 코드 3D 단편 제작",
+      "entity": "film-director",
+      "category": "AI 디자인",
+      "sub_area": "모션",
+      "tags": [
+        "코드애니메이션",
+        "WebGL2",
+        "스토리보드검수"
+      ],
+      "original_published_at": "2026-12-22",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "NoCodeHack",
+      "access_tier": "open",
+      "access_label": "Apache2",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "콘티 승인·조명·발 미끄러짐 수치 검증 연출"
+        },
+        {
+          "label": "구성",
+          "text": "GLSL/JS 스타터 + 발·카메라 계측 도구"
+        },
+        {
+          "label": "조건",
+          "text": "Apache-2.0 무료·Claude Code용"
+        }
+      ],
+      "summary": "비디오 생성 모델이나 Blender 없이 WebGL2 코드만으로 3D 단편 애니메이션을 연출하는 Claude Code 스킬 film-director가 공개되었다. 대사 타이밍, 사용자 스토리보드 승인 게이트, 발 접지 슬라이드 0 검증(check_feet.py), 카메라 급회전 계측 등 7단계 체크포인트로 토큰 낭비를 막는다.",
+      "visual_url": "https://github.com/nocodehack/film-director/raw/main/docs/img/film.webp",
+      "source_url": "https://github.com/nocodehack/film-director",
+      "additional_urls": [
+        {
+          "label": "전체 프롬프트 가이드",
+          "url": "https://guide.nocodehack.io/guides/3d-films-with-claude"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 16,
+        "utility": 27,
+        "differentiation": 18,
+        "visual": 14,
+        "reliability": 9,
+        "community": 3,
+        "total": 87
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-014"
+    },
+    {
+      "dedup_key": "krisuuu2|code-animation-skill 10 Handcrafted Styles in Code|2026-12-22",
+      "title": "클레이·목판화 등 10종 화풍 코드 애니",
+      "entity": "code-animation-skill",
+      "category": "AI 디자인",
+      "sub_area": "모션",
+      "tags": [
+        "모션그래픽",
+        "Three.js",
+        "Blender파이썬"
+      ],
+      "original_published_at": "2026-12-22",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "krisuuu2",
+      "access_tier": "open",
+      "access_label": "MIT 무료",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "클레이·니트·유화 등 10종 질감 코드 렌더링"
+        },
+        {
+          "label": "방법",
+          "text": "렌더 프레임 확인 후 약점 3개 자가 수정"
+        },
+        {
+          "label": "조건",
+          "text": "MIT 무료·Chrome/Blender 연동"
+        }
+      ],
+      "summary": "이미지·영상 생성 AI 없이 Canvas 2D, WebGL2, Three.js, Blender Python 코드로 클레이메이션·살아있는 목판화·유리공예·니트 월드 등 10가지 수공예 화풍 애니메이션을 제작하는 Claude Code 스킬이 공개되었다. 에이전트가 렌더 프레임을 직접 보고 가장 약한 요소 3가지를 스스로 고치는 루프를 내장했다.",
+      "visual_url": "https://github.com/krisuuu2/code-animation-skill/raw/main/docs/styles.jpg",
+      "source_url": "https://github.com/krisuuu2/code-animation-skill",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 16,
+        "utility": 26,
+        "differentiation": 17,
+        "visual": 14,
+        "reliability": 9,
+        "community": 2,
+        "total": 84
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-015"
+    },
+    {
+      "dedup_key": "Creative Bloq|Worst AI Slop of 2026 Brand Packaging Ad Failures|2026-12-24",
+      "title": "브랜드 AI 광고 실패 9선과 검수 교훈",
+      "entity": "Creative Bloq",
+      "category": "AI 디자인",
+      "sub_area": "광고·제품",
+      "tags": [
+        "브랜드광고",
+        "패키지타이포",
+        "품질검수"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "Joe Foley (Creative Bloq)",
+      "access_tier": "open",
+      "access_label": "무료 기사",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "콜게이트·삼성 등 상업 캠페인 역효과 분석"
+        },
+        {
+          "label": "구성",
+          "text": "패키지 문자 왜곡·로고 오류·표절 9대 사례"
+        },
+        {
+          "label": "조건",
+          "text": "배포 전 타이포 후보정·원작 출처 검증 필수"
+        }
+      ],
+      "summary": "Creative Bloq이 2026년 콜게이트 치약 패키지의 뭉개진 타이포그래피, 삼성 카메라 기능 광고의 가상 영상 사용, 스케쳐스 지하철 광고의 로고 왜곡, 바세린의 아티스트 포스터 AI 변형 논란 등 대표 실패 사례를 총정리했다. 상업 디자인에서 패키지 문자 후보정과 브랜드 공예성 정합 검수가 필수임을 짚었다.",
+      "visual_url": "https://cdn.mos.cms.futurecdn.net/mYFWvawAqL7XrgA7gFi6DY.jpg",
+      "source_url": "https://www.creativebloq.com/news/the-worst-ai-slop-of-2026-from-colgate-to-samsung",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 23,
+        "differentiation": 15,
+        "visual": 13,
+        "reliability": 9,
+        "community": 3,
+        "total": 83
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": false,
+      "priority": "주목",
+      "id": "2026-12-25-016"
+    },
+    {
+      "dedup_key": "Creative Bloq|Google Sans Flex AI-Era Subtle Logo Redesign|2026-12-24",
+      "title": "AI 시대 통합 시스템용 워드마크 리디자인",
+      "entity": "Google · Creative Bloq",
+      "category": "AI 디자인",
+      "sub_area": "브랜드·그래픽",
+      "tags": [
+        "워드마크",
+        "GoogleSansFlex",
+        "브랜드시스템"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "Joe Foley (Creative Bloq)",
+      "access_tier": "open",
+      "access_label": "무료 기사",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "10년 만의 워드마크 비례·고채도 팔레트 개편"
+        },
+        {
+          "label": "기법",
+          "text": "Google Sans Flex 기반 터미널 보정"
+        },
+        {
+          "label": "조건",
+          "text": "AI·하드웨어·앱 단일 디자인 시스템 통합"
+        }
+      ],
+      "summary": "구글이 AI 제품군 확장에 맞춰 2015년 이후 처음으로 메인 워드마크를 Google Sans Flex 기반으로 미세 리디자인한 배경과 조형 디테일이 공개되었다. 대소문자 크기 편차를 줄이고 획을 슬림화해 소형 AI 인터페이스부터 하드웨어까지 일관되게 작동하는 단일 브랜드 시스템으로 정렬했다.",
+      "visual_url": "https://cdn.mos.cms.futurecdn.net/PwdGjvJU36buVZNaP3haP6.jpg",
+      "source_url": "https://www.creativebloq.com/news/google-wins-the-award-for-2026s-most-subtle-logo-redesign",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 22,
+        "differentiation": 15,
+        "visual": 13,
+        "reliability": 9,
+        "community": 3,
+        "total": 82
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": false,
+      "priority": "주목",
+      "id": "2026-12-25-017"
+    },
+    {
+      "dedup_key": "TIGER-AI-Lab|WebsiteBench Full-Stack Website Reconstruction Benchmark|2026-12-24",
+      "title": "에이전트 풀스택 웹 복원 한계 벤치마크",
+      "entity": "WebsiteBench",
+      "category": "AI 디자인",
+      "sub_area": "UI/UX·웹",
+      "tags": [
+        "웹프로토타이핑",
+        "상태유지UX",
+        "벤치마크"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "Yuxuan Zhang 외 (UBC · Waterloo · TIGER-AI-Lab)",
+      "access_tier": "open",
+      "access_label": "코드 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "정적 화면 71.2% 대비 상태 흐름 21.8%"
+        },
+        {
+          "label": "구성",
+          "text": "70개 풀스택 사이트·4.6만 기능/시각 검증"
+        },
+        {
+          "label": "조건",
+          "text": "벤치마크 공개·UX 상태 전이 직접 명세 필수"
+        }
+      ],
+      "summary": "소스 코드 없이 브라우저 탐색만으로 70개 풀스택 웹사이트를 재구축하게 평가한 WebsiteBench에서 최고 모델(Claude Opus 5.5)도 단일 페이지 응답은 71.2% 통과했으나 다단계 상태 유지 워크플로는 21.8%에 그쳤다. 관찰한 상태 흐름의 89.7%가 실제 코드로 이어지지 않아 UX 플로우 명세의 중요성을 입증했다.",
+      "visual_url": "https://arxiv.org/html/2612.39766v1/fig01overview.png",
+      "source_url": "https://huggingface.co/papers/2612.39766",
+      "additional_urls": [
+        {
+          "label": "GitHub 저장소",
+          "url": "https://github.com/TIGER-AI-Lab/WebsiteBench"
+        },
+        {
+          "label": "프로젝트 페이지",
+          "url": "https://website-bench.com/"
+        }
+      ],
+      "status": "참고",
+      "score": {
+        "freshness": 20,
+        "utility": 22,
+        "differentiation": 17,
+        "visual": 13,
+        "reliability": 10,
+        "community": 3,
+        "total": 85
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "참고",
+      "id": "2026-12-25-018"
+    },
+    {
+      "dedup_key": "Neurocartel|Kling 4.5 Preview Tops Artificial Analysis vs Kling 4.0 4K|2026-12-24",
+      "title": "4.5 리더보드 1위와 4.0 4K 분기",
+      "entity": "Kling AI · Neurocartel",
+      "category": "모델·툴",
+      "sub_area": "영상 모델 스펙·운용 전략",
+      "tags": [
+        "Kling4.5",
+        "45초원테이크",
+        "해상도선택"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "Neurocartel",
+      "access_tier": "paid",
+      "access_label": "유료 크레딧",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "45초 멀티샷·음향 vs 4.0 네이티브 4K"
+        },
+        {
+          "label": "방법",
+          "text": "480p 드래프트 검수 후 1080p 본렌더"
+        },
+        {
+          "label": "조건",
+          "text": "대형 화면·4K 마감은 Kling 4.0 병행"
+        }
+      ],
+      "summary": "Kling 4.5 Preview의 Artificial Analysis 비디오 리더보드 1위 보도를 계기로 세대별 실무 투입 기준이 정리되었다. 4.5 Preview는 3~45초 멀티샷·네이티브 오디오·480p 드래프트에 강하지만 최대 해상도가 1080p이므로, 대형 스크린이나 미세 텍스트용 4K 마스터는 Kling 4.0과 병행해야 한다.",
+      "visual_url": "https://neurocartel.com/blog-media/kling-4-5-artificial-analysis-pervyj-rejting/illus-1-20261224.webp",
+      "source_url": "https://neurocartel.com/en/blog/kling-4-5-artificial-analysis-top-ranking",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 27,
+        "differentiation": 16,
+        "visual": 12,
+        "reliability": 8,
+        "community": 4,
+        "total": 87
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": false,
+      "priority": "주목",
+      "id": "2026-12-25-019"
+    },
+    {
+      "dedup_key": "Swapnil Biswas|Nano Banana 3 vs Pro Price Retirement and Reference Limits|2026-12-24",
+      "title": "Pro 은퇴 공지와 3 단가·참조 한도",
+      "entity": "Google · Nano Banana",
+      "category": "모델·툴",
+      "sub_area": "이미지 모델 요금·한도 비교",
+      "tags": [
+        "NanoBanana3",
+        "API단가",
+        "스타일참조"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "Swapnil Biswas",
+      "access_tier": "paid",
+      "access_label": "유료 API",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "1K $0.034·객체 10장 vs 스타일 3장"
+        },
+        {
+          "label": "구성",
+          "text": "배치 50% 할인·추론 토큰 별도 과금 구조"
+        },
+        {
+          "label": "조건",
+          "text": "Flow 내 Pro 은퇴·API 유료 과금만"
+        }
+      ],
+      "summary": "12월 24일 기준 Google Gemini 이미지 라인업의 해상도별 단가와 참조 한도가 실측 비교되었다. Nano Banana 3는 1K $0.0336(배치 $0.0168)에 8K·투명 PNG·객체 참조 10장·영상 입력을 지원하며, Google Flow에서 은퇴 공지된 Pro($0.134)는 스타일 참조 이미지(최대 3장)가 필요한 API 작업에만 유효하다.",
+      "visual_url": "https://swapbiswas.com/assets/blog/nano-banana-2-vs-pro/price-per-image.webp",
+      "source_url": "https://swapbiswas.com/blog/nano-banana-2-vs-pro",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 28,
+        "differentiation": 16,
+        "visual": 13,
+        "reliability": 9,
+        "community": 3,
+        "total": 89
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": false,
+      "priority": "주목",
+      "id": "2026-12-25-020"
+    },
+    {
+      "dedup_key": "SolarWM-Lite|SolarWM-Lite 33B Interactive Camera-Controlled World Model|2026-12-23",
+      "title": "24.4FPS 실시간 카메라 월드 모델",
+      "entity": "SolarWM-Lite",
+      "category": "모델·툴",
+      "sub_area": "실시간 인터랙티브 월드 모델",
+      "tags": [
+        "월드모델",
+        "실시간렌더",
+        "메모리LoRA"
+      ],
+      "original_published_at": "2026-12-23",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "48h",
+      "author": "Junchao Huang · Li Jiang 외",
+      "access_tier": "limited",
+      "access_label": "논문·데모",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "768p 24.4FPS 주행·동시 음향 유지"
+        },
+        {
+          "label": "기법",
+          "text": "5% 정제 학습 + 4스텝 무재증류 LoRA"
+        },
+        {
+          "label": "조건",
+          "text": "WBench·Orbia 1위 연구 논문 공개"
+        }
+      ],
+      "summary": "전체 코퍼스의 5% 미만인 6.7만 개 정제 클립만으로 MiniMax-H3의 네이티브 오디오와 이벤트 생성을 보존한 채 FVD를 23% 낮춘 33B 인터랙티브 월드 모델 SolarWM-Lite가 발표되었다. 재증류 없이 메모리·이벤트 LoRA를 4스텝 학생 모델에 바로 꽂아 768p 24.4FPS 실시간 장기 탐색을 구현한다.",
+      "visual_url": null,
+      "source_url": "https://arxiv.org/abs/2612.39765v1",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 18,
+        "utility": 25,
+        "differentiation": 18,
+        "visual": 0,
+        "reliability": 10,
+        "community": 3,
+        "total": 74
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "일반",
+      "id": "2026-12-25-021"
+    },
+    {
+      "dedup_key": "WorldVerse|WorldVerse RankRoPE Any Views To Compose World Model|2026-12-23",
+      "title": "재방문 공간 기억·다중 경로 월드 탐색",
+      "entity": "WorldVerse",
+      "category": "모델·툴",
+      "sub_area": "카메라 제어 월드·신규 시점 합성",
+      "tags": [
+        "월드모델",
+        "3DGS보강",
+        "카메라제어"
+      ],
+      "original_published_at": "2026-12-23",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "48h",
+      "author": "Yuxue Yang · Tengfei Wang · Zhaoxiang Zhang 외",
+      "access_tier": "limited",
+      "access_label": "논문·데모",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "단일 사진·희소 뷰 조합해 끊김 없는 공간 순회"
+        },
+        {
+          "label": "기법",
+          "text": "RankRoPE + 3DGS·4스텝 스트리밍"
+        },
+        {
+          "label": "조건",
+          "text": "프로젝트 데모 공개·미관측 영역 생성 복원 지원"
+        }
+      ],
+      "summary": "프레임 번호 대신 카메라 포즈 순위를 인코딩하는 RankRoPE와 3D 가우시안 스플래팅 가이던스를 결합해 여러 경로로 공간을 재방문해도 구조 일관성을 유지하는 월드 모델 WorldVerse가 공개되었다. 4스텝 자기회귀 변형을 통해 단일 이미지 기반 장기 스트리밍 탐험과 3DGS 결손 보강을 지원한다.",
+      "visual_url": null,
+      "source_url": "https://arxiv.org/abs/2612.39578v1",
+      "additional_urls": [
+        {
+          "label": "프로젝트 쇼케이스",
+          "url": "https://world-verse.github.io/"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 18,
+        "utility": 25,
+        "differentiation": 18,
+        "visual": 0,
+        "reliability": 10,
+        "community": 3,
+        "total": 74
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "일반",
+      "id": "2026-12-25-022"
+    },
+    {
+      "dedup_key": "EverWorld|EverWorld-Omni-1.0 33B 4-Mode Audio-Video Weights|2026-12-23",
+      "title": "단일 33B 4모드 음향·영상 통합 가중치",
+      "entity": "EverWorld",
+      "category": "모델·툴",
+      "sub_area": "오픈 웨이트 오디오·비디오 모델",
+      "tags": [
+        "오디오비디오",
+        "6스텝터보",
+        "지역제한주의"
+      ],
+      "original_published_at": "2026-12-23",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "48h",
+      "author": "EverWorld Team",
+      "access_tier": "limited",
+      "access_label": "지역 제한",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "텍스트·양끝 프레임·참조 4모드 단일 모델"
+        },
+        {
+          "label": "구성",
+          "text": "50스텝 Base·6스텝 Turbo·Comfy"
+        },
+        {
+          "label": "조건",
+          "text": "약관상 한국·미국·EU·영국 이용 제외 주의"
+        }
+      ],
+      "summary": "키프레임용과 참조용 생성기가 분리돼 있던 MiniMax-H3를 단일 33B 트랜스포머로 통합하고 6스텝 Turbo에서도 동등한 품질(4.52/5)과 32kHz 스테레오 음향을 내는 EverWorld-Omni-1.0이 공개되었다. 단, 파생 라이선스 조항에 따라 한국·미국·영국·EU 거주자는 사용 가능 지역에서 제외되므로 도입 전 약관 확인이 필수다.",
+      "visual_url": "https://huggingface.co/EverWorld/EverWorld-Omni-1.0-ComfyUI/resolve/main/assets/courtyard-turbo.mp4",
+      "source_url": "https://huggingface.co/EverWorld/EverWorld-Omni-1.0",
+      "additional_urls": [
+        {
+          "label": "6스텝 Turbo 모델 카드",
+          "url": "https://huggingface.co/EverWorld/EverWorld-Omni-1.0-Turbo"
+        },
+        {
+          "label": "GitHub SDK",
+          "url": "https://github.com/everworld-games/EverWorld-Omni"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 18,
+        "utility": 23,
+        "differentiation": 17,
+        "visual": 14,
+        "reliability": 10,
+        "community": 2,
+        "total": 84
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-023"
+    },
+    {
+      "dedup_key": "Gili Ben Shahar|Ideogram 4.6 QR Code and Optical Illusion ControlNet|2026-12-22",
+      "title": "스캔 가능한 직물 QR·착시 실루엣 합성",
+      "entity": "Gili Ben Shahar",
+      "category": "모델·툴",
+      "sub_area": "이미지 제어 어댑터",
+      "tags": [
+        "Ideogram4.6",
+        "QR코드디자인",
+        "ControlNet"
+      ],
+      "original_published_at": "2026-12-22",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "Gili Ben Shahar",
+      "access_tier": "limited",
+      "access_label": "비상업 무료",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "화풍 질감 속에 실제 스캔되는 QR·로고 은닉"
+        },
+        {
+          "label": "구성",
+          "text": "10.4GB ControlNet·Comfy노드"
+        },
+        {
+          "label": "조건",
+          "text": "비상업 라이선스·고메모리 GPU 권장"
+        }
+      ],
+      "summary": "Ideogram 4.6 Dev 오픈 가중치 위에서 자수 퀼트나 풍경화 질감만으로 실제 스마트폰 카메라에 인식되는 QR 코드와 숨은 로고·착시 도상을 합성하는 QR ControlNet과 ComfyUI 워크플로가 공개되었다.",
+      "visual_url": "https://huggingface.co/gilibenshahar/ideogram-4.6-qr-controlnet/resolve/main/examples/indigo-quilt.png",
+      "source_url": "https://huggingface.co/gilibenshahar/ideogram-4.6-qr-controlnet",
+      "additional_urls": [
+        {
+          "label": "ComfyUI 노드 및 워크플로",
+          "url": "https://github.com/klinter007/ComfyUI-IdeogramQR"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 16,
+        "utility": 25,
+        "differentiation": 18,
+        "visual": 15,
+        "reliability": 9,
+        "community": 3,
+        "total": 86
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-024"
+    },
+    {
+      "dedup_key": "Cultured Code|Things 3.26 Local Mac and Cloud Dual MCP Public Beta|2026-12-22",
+      "title": "로컬 전체 제어·모바일 분리 듀얼 MCP",
+      "entity": "Cultured Code · Things",
+      "category": "모델·툴",
+      "sub_area": "생산성·에이전트 연동 툴",
+      "tags": [
+        "Things3.26",
+        "듀얼MCP",
+        "작업관리"
+      ],
+      "original_published_at": "2026-12-22",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "Cultured Code",
+      "access_tier": "paid",
+      "access_label": "앱 내 베타",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "맥 전체 일정 정리 + 모바일 쓰기 전용 분리"
+        },
+        {
+          "label": "구성",
+          "text": "Mac 로컬 MCP & Cloud 원격 MCP"
+        },
+        {
+          "label": "조건",
+          "text": "공개 베타·맥 체험판 지원·수동 보안 활성화"
+        }
+      ],
+      "summary": "할 일 관리 앱 Things 3.26이 맥 내장 로컬 MCP(전체 목록 읽기·정리·창 배치)와 모바일용 클라우드 MCP(기존 노트 열람 없이 새 할 일·프로젝트만 안전하게 등록)를 이원화한 공개 베타를 출시했다. ChatGPT·Claude·Grok에서 제작 일정과 체크리스트를 대화로 바로 구조화할 수 있다.",
+      "visual_url": "https://culturedcode.com/frozen/2026/12/mcp-hero-io80.jpg",
+      "source_url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 16,
+        "utility": 25,
+        "differentiation": 17,
+        "visual": 13,
+        "reliability": 10,
+        "community": 4,
+        "total": 85
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-025"
+    },
+    {
+      "dedup_key": "Cognition|Devin AI Coding Agent for iPhone and iPad App Launch|2026-12-22",
+      "title": "모바일 음성 지시·PR 병합 코딩 에이전트",
+      "entity": "Cognition · Devin",
+      "category": "모델·툴",
+      "sub_area": "모바일 코딩 에이전트 앱",
+      "tags": [
+        "Devin",
+        "모바일PR승인",
+        "음성세션"
+      ],
+      "original_published_at": "2026-12-22",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "Sarah Perez (TechCrunch) · Cognition",
+      "access_tier": "paid",
+      "access_label": "유료 플랜",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "이동 중 음성 코딩 지시·푸시 승인·PR 병합"
+        },
+        {
+          "label": "구성",
+          "text": "클라우드 실행 + iOS/iPadOS 승인함"
+        },
+        {
+          "label": "조건",
+          "text": "앱 무료·웹 결제($20~)가 30% 저렴"
+        }
+      ],
+      "summary": "Cognition이 클라우드 코딩 에이전트 Devin의 iPhone·iPad 정식 앱을 출시해 이동 중 실시간 음성으로 작업을 지시하고 의사결정이 필요한 시점에 푸시 알림을 받아 PR 코드 리뷰와 병합까지 모바일에서 끝낼 수 있게 했다.",
+      "visual_url": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0535.jpg?w=314",
+      "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 16,
+        "utility": 24,
+        "differentiation": 16,
+        "visual": 12,
+        "reliability": 9,
+        "community": 4,
+        "total": 81
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": false,
+      "priority": "주목",
+      "id": "2026-12-25-026"
+    },
+    {
+      "dedup_key": "OpenAI|Next Generation of Game Development CRITTERZ Bite Size Town GPT-Ada|2026-12-21",
+      "title": "애니→언리얼 2주 게임화·파쇄 물리 생성",
+      "entity": "OpenAI · Native Foreign",
+      "category": "모델·툴",
+      "sub_area": "3D 게임·에셋 파이프라인",
+      "tags": [
+        "UnrealEngine5.9",
+        "파쇄물리",
+        "게임프로토타이핑"
+      ],
+      "original_published_at": "2026-12-21",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "OpenAI",
+      "access_tier": "open",
+      "access_label": "데모 무료",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "영화 컷→3D 섬 & 600개 파쇄 소품 생성"
+        },
+        {
+          "label": "기법",
+          "text": "내부 나뭇결 매핑·Chaos 물리 조각 조립"
+        },
+        {
+          "label": "조건",
+          "text": "게임 2종 무료 배포·모델은 Voyager 한정"
+        }
+      ],
+      "summary": "OpenAI가 애니메이션 CRITTERZ 제작진과 협업해 2주 만에 언리얼 엔진 게임을 완성하고, 보이지 않는 내부 단면 나뭇결까지 연속 매핑된 600여 개 파괴 가능 오브젝트로 구성된 Bite Size Town을 제작한 과정을 공개했다. 두 실행형 게임 프리뷰를 Mac·Windows용으로 무료 배포했다.",
+      "visual_url": "https://images.ctfassets.net/kftzwdyauwt9/1ywJwFJ3cXyiyMXx7CQX0P/1fc493e973a231e095bcb7a2d81a6107/96420aeeab47b267ac7b63c5582c.jpg?w=3840&q=50&fm=webp",
+      "source_url": "https://openai.com/index/next-generation-game-development",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 16,
+        "utility": 26,
+        "differentiation": 19,
+        "visual": 14,
+        "reliability": 10,
+        "community": 4,
+        "total": 89
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-027"
+    },
+    {
+      "dedup_key": "Meta|Muse Network Encrypted Agent-to-Agent Coordination|2026-12-21",
+      "title": "개인 VM 암호화 에이전트 간 일정 조율",
+      "entity": "Meta · Muse",
+      "category": "모델·툴",
+      "sub_area": "다중 사용자 에이전트 협업",
+      "tags": [
+        "MuseNetwork",
+        "에이전트협업",
+        "프라이버시검수"
+      ],
+      "original_published_at": "2026-12-21",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "Juli Clover (MacRumors) · Meta",
+      "access_tier": "open",
+      "access_label": "상호 승인",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "일정 원본 노출 없이 에이전트끼리 약속 확정"
+        },
+        {
+          "label": "구성",
+          "text": "VM 암호화 채널 + 초안·공유규칙 검수 분리"
+        },
+        {
+          "label": "조건",
+          "text": "상호 팔로우 승인제·Spaces 공동 편집 지원"
+        }
+      ],
+      "summary": "Meta가 각 사용자의 개인 에이전트(Muse)끼리 격리된 가상머신 간 암호화 채널로 직접 대화해 캘린더 원본을 노출하지 않고도 미팅·일정을 조율하는 Muse Network를 출시했다. 수신 에이전트가 직접 답장하지 못하고 별도 검수 에이전트가 공유 규칙을 확인한 뒤에만 전송하는 이중 보안 구조를 채택했다.",
+      "visual_url": "https://images.macrumors.com/t/NlOIP1hJxqp4aNcI6KD6DuQG6F4=/400x0/article-new/2026/12/meta-muse-network.jpg?lossy",
+      "source_url": "https://www.macrumors.com/2026/12/21/meta-muse-network/",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 16,
+        "utility": 23,
+        "differentiation": 18,
+        "visual": 12,
+        "reliability": 9,
+        "community": 4,
+        "total": 82
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": false,
+      "priority": "주목",
+      "id": "2026-12-25-028"
+    },
+    {
+      "dedup_key": "Recraft|Seedance 2.6 in Recraft Studio 21:9 and Credit Guide|2026-12-18",
+      "title": "디자인 캔버스 내 21:9·4K 영상 생성",
+      "entity": "Recraft · Seedance 2.6",
+      "category": "모델·툴",
+      "sub_area": "디자인 스튜디오 비디오 통합",
+      "tags": [
+        "RecraftStudio",
+        "Seedance2.6",
+        "21:9시네마틱"
+      ],
+      "original_published_at": "2026-12-18",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "Mitya Meshcheryakov (Recraft)",
+      "access_tier": "paid",
+      "access_label": "유료 플랜",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "벡터·이미지 캔버스에서 21:9·4K 영상 직결"
+        },
+        {
+          "label": "구성",
+          "text": "참조 30개·초당 54cr~213cr(4K)"
+        },
+        {
+          "label": "조건",
+          "text": "480p 저가 시안은 캔버스 내 2.5 병행"
+        }
+      ],
+      "summary": "Recraft Studio가 벡터·이미지 작업 캔버스 안에 Seedance 2.6을 통합하고 2.5와의 해상도·크레딧 차이를 공개했다. 2.6은 21:9 시네마틱 비율과 고속 액션·카메라 지시 이행력이 강화됐으며, 480p 저비용 초안(초당 18cr)이 필요할 때는 기존 2.5로 먼저 테스트한 뒤 동일 입력을 2.6으로 넘기는 워크플로를 권장한다.",
+      "visual_url": "https://cdn.prod.website-files.com/655741af3f04e006606d26ad/6b2589ce1cedfc9c767fba88_3bff2abe-f22b-4c7a-9003-4141472a2f26.webp",
+      "source_url": "https://www.recraft.ai/blog/seedance-2-6",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 14,
+        "utility": 26,
+        "differentiation": 15,
+        "visual": 14,
+        "reliability": 10,
+        "community": 3,
+        "total": 82
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-029"
+    },
+    {
+      "dedup_key": "Studie-Tech|GameAsset-Tex-4B Apache-2.0 12GB GPU 3D Mesh Texturing ComfyUI|2026-12-23",
+      "title": "12GB 구동 상업 무료 2K 3D 텍스처",
+      "entity": "GameAsset-Tex-4B",
+      "category": "오픈소스",
+      "sub_area": "ComfyUI 3D 텍스처링",
+      "tags": [
+        "3D텍스처",
+        "ComfyUI",
+        "상업무료"
+      ],
+      "original_published_at": "2026-12-23",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "48h",
+      "author": "Studie-Tech (GameAsset.dev)",
+      "access_tier": "open",
+      "access_label": "Apache2",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "사진 1장→10시점 생성·2K UV 베이킹"
+        },
+        {
+          "label": "구성",
+          "text": "FLUX.2 Klein 4B + CC0 데이터"
+        },
+        {
+          "label": "조건",
+          "text": "Apache-2.0 상업 무료·피크 8.3GB"
+        }
+      ],
+      "summary": "비상업 라이선스 기반이 대부분이던 기존 3D 텍스처링 모델의 한계를 깨고 Apache-2.0 베이스와 CC0 데이터 43,869건만으로 학습해 상업 게임 판매가 완전히 자유로운 GameAsset-Tex-4B가 ComfyUI 노드와 함께 공개되었다. 사전 계산된 조건 임베딩으로 Qwen3-4B 로드를 생략해 피크 VRAM 8.29GB(12GB GPU)에서 구동된다.",
+      "visual_url": "https://github.com/studie-tech/GameAsset-Tex-4B/raw/main/assets/showcase_grid.jpg",
+      "source_url": "https://github.com/studie-tech/GameAsset-Tex-4B",
+      "additional_urls": [
+        {
+          "label": "Hugging Face 가중치",
+          "url": "https://huggingface.co/GameAsset-dev/GameAsset-Tex-4B"
+        },
+        {
+          "label": "무료 ZeroGPU 데모",
+          "url": "https://huggingface.co/spaces/NanoMathias/GameAsset-Tex-4B"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 18,
+        "utility": 30,
+        "differentiation": 20,
+        "visual": 15,
+        "reliability": 10,
+        "community": 3,
+        "total": 96
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-030"
+    },
+    {
+      "dedup_key": "Nanjing Univ|Video Editing is a Coding Problem 3D Scene Programs|2026-12-24",
+      "title": "영상을 3D 코드로 복원해 멀티캠 편집",
+      "entity": "난징대 · 칭화대 · HKUST",
+      "category": "오픈소스",
+      "sub_area": "코드 기반 3D 영상 편집",
+      "tags": [
+        "비디오편집",
+        "Blender코드",
+        "멀티카메라"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "Hanzhuo Huang · Qi Fan 외",
+      "access_tier": "limited",
+      "access_label": "논문·데모",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "실사 영상을 블렌더 코드로 올려 시점·소품 편집"
+        },
+        {
+          "label": "기법",
+          "text": "화이트모델 코드 검수 + 렌더러 시각 디버깅"
+        },
+        {
+          "label": "조건",
+          "text": "무학습으로 4대 영상 편집 벤치마크 1위"
+        }
+      ],
+      "summary": "픽셀 공간에서 직접 영상을 고치는 대신 입력 영상을 실행 가능한 Blender 3D 씬 프로그램과 첫 프레임으로 복원한 뒤, 코딩 에이전트가 Python 스크립트로 군중 제거·소품 배치·3대 카메라 컷 전환·역운동학 로봇 치환을 수행하는 2루프 프레임워크가 발표되었다.",
+      "visual_url": "https://arxiv.org/html/2612.39604v1/overview.png",
+      "source_url": "https://huggingface.co/papers/2612.39604",
+      "additional_urls": [
+        {
+          "label": "프로젝트 데모 페이지",
+          "url": "https://nagara214.github.io/video-editing-as-coding/"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 28,
+        "differentiation": 19,
+        "visual": 15,
+        "reliability": 10,
+        "community": 3,
+        "total": 95
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-031"
+    },
+    {
+      "dedup_key": "Zhejiang Univ Huawei|ALBUM Asset Localization By Unified Matching|2026-12-24",
+      "title": "사진 클릭→보유 3D 에셋 7자유도 배치",
+      "entity": "ALBUM · 저장대·화웨이",
+      "category": "오픈소스",
+      "sub_area": "인스턴스 3D 씬 재구성",
+      "tags": [
+        "3D레이아웃",
+        "에셋매칭",
+        "인테리어복원"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "Xin Zhang · Anpei Chen 외",
+      "access_tier": "limited",
+      "access_label": "논문·데모",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "다중 사진에서 커스텀 3D 에셋 찾아 정밀 배치"
+        },
+        {
+          "label": "기법",
+          "text": "SAM+DA3 토큰·무재학습 에셋 DB 교체"
+        },
+        {
+          "label": "조건",
+          "text": "단일 패스 추론·미학습 에셋 63.7% 정합"
+        }
+      ],
+      "summary": "카메라 포즈가 없는 다중 시점 사진에서 물체를 점으로 찍으면 외부 3D 에셋 라이브러리에서 가장 일치하는 모델을 검색해 위치·회전·크기(7-DoF)까지 단 한 번의 추론으로 배치하는 ALBUM이 공개되었다. 재학습 없이 사용자 제작 에셋 라이브러리로 교체할 수 있어 재질과 관절 계층이 살아 있는 편집형 3D 씬을 얻는다.",
+      "visual_url": "https://arxiv.org/html/2612.39740v1/teaser.png",
+      "source_url": "https://huggingface.co/papers/2612.39740",
+      "additional_urls": [
+        {
+          "label": "ALBUM 프로젝트 페이지",
+          "url": "https://gaohchen.github.io/ALBUM/"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 27,
+        "differentiation": 18,
+        "visual": 15,
+        "reliability": 10,
+        "community": 2,
+        "total": 92
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-032"
+    },
+    {
+      "dedup_key": "binkljinokef|hyperframes v3.3.0 Open Source Claude Code Timeline Video Editor|2026-12-24",
+      "title": "60fps 타임라인 로컬 AI 영상 편집기",
+      "entity": "hyperframes",
+      "category": "오픈소스",
+      "sub_area": "에이전트 비디오 타임라인 편집",
+      "tags": [
+        "영상편집기",
+        "ClaudeCode",
+        "타임라인"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "binkljinokef",
+      "access_tier": "open",
+      "access_label": "MIT 무료",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "에이전트 연동 프레임 단위 컷 편집·리메이크"
+        },
+        {
+          "label": "구성",
+          "text": "60fps 로컬 타임라인·외부 전송 없는 구동"
+        },
+        {
+          "label": "조건",
+          "text": "MIT 무료 오픈소스·7일간 739스타 기록"
+        }
+      ],
+      "summary": "외부 서버 전송 없이 로컬 PC에서 60fps 프레임 단위 타임라인 프리뷰를 제공하며 Claude Code로 촬영 원본 컷 편집과 영상 리메이크·AI 클립 삽입을 수행하는 MIT 오픈소스 비디오 에디터 hyperframes v3.3.0이 공개되었다.",
+      "visual_url": "https://github.com/binkljinokef/hyperframes/raw/main/docs/assets/banner.svg",
+      "source_url": "https://github.com/binkljinokef/hyperframes",
+      "additional_urls": [
+        {
+          "label": "튜토리얼 문서",
+          "url": "https://binkljinokef.github.io/hyperframes/"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 26,
+        "differentiation": 16,
+        "visual": 12,
+        "reliability": 8,
+        "community": 4,
+        "total": 86
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-033"
+    },
+    {
+      "dedup_key": "Qinfeng Xiao|Code2Object Agentic Procedural 3D Code Generation Harness|2026-12-23",
+      "title": "폴리곤 수리로 토큰 64% 줄인 3D 코딩",
+      "entity": "Code2Object",
+      "category": "오픈소스",
+      "sub_area": "절차적 3D 코딩 하네스",
+      "tags": [
+        "3D코드생성",
+        "토폴로지검수",
+        "스킬메모리"
+      ],
+      "original_published_at": "2026-12-23",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "48h",
+      "author": "Qinfeng Xiao · Rui Chen 외",
+      "access_tier": "limited",
+      "access_label": "논문 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "형상 정밀도와 메시 토폴로지·편집성 동시 향상"
+        },
+        {
+          "label": "기법",
+          "text": "폴리곤 유도 코드 수리 + 경험 증류 메모리"
+        },
+        {
+          "label": "조건",
+          "text": "토큰 42~64% 절감·368개 에셋 검증"
+        }
+      ],
+      "summary": "야생 3D 오브젝트를 아티스트급 절차적 코드로 변환하는 능력을 20개 지표로 평가한 Code2Object 연구가 발표되었다. 비평가 없는 기하 최적화와 폴리곤 기반 코드 수리, 재사용 스킬 메모리를 결합한 하네스로 GPT-6.1 Sol과 Claude Opus 5.5의 메시 품질을 높이면서 토큰 소비를 최대 64% 줄였다.",
+      "visual_url": null,
+      "source_url": "https://arxiv.org/abs/2612.39734v1",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 18,
+        "utility": 25,
+        "differentiation": 17,
+        "visual": 0,
+        "reliability": 10,
+        "community": 2,
+        "total": 72
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "일반",
+      "id": "2026-12-25-034"
+    },
+    {
+      "dedup_key": "Yue Yin Dylan Campbell|Glassmaker Reconstructing Complex Transparent 3D Objects|2026-12-23",
+      "title": "다중 굴절 유리 물체 편집형 3D 복원",
+      "entity": "Glassmaker",
+      "category": "오픈소스",
+      "sub_area": "투명 재질 3D 에셋 복원",
+      "tags": [
+        "유리3D복원",
+        "굴절재질",
+        "제품스캔"
+      ],
+      "original_published_at": "2026-12-23",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "48h",
+      "author": "Yue Yin · Dylan Campbell",
+      "access_tier": "limited",
+      "access_label": "논문·데모",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "굴절로 깨지던 유리·액체 복합 물체 메시 복원"
+        },
+        {
+          "label": "기법",
+          "text": "실루엣 초기화 + VLM 내부 재질 최적화"
+        },
+        {
+          "label": "조건",
+          "text": "형상 오차 5.7배 감소·메시/재질 분리 출력"
+        }
+      ],
+      "summary": "빛의 굴절 때문에 일반 다중 시점 스테레오나 스플래팅이 실패하던 와인잔·유리병 등 복합 투명 물체를 명시적 메시와 재질이 분리된 편집형 3D 에셋으로 복원하는 Glassmaker가 공개되었다. 실루엣 외곽 복원과 VLM 에이전트의 내부 경계면 초기화를 결합해 형상 오차를 기존 대비 5.7분의 1로 줄였다.",
+      "visual_url": null,
+      "source_url": "https://arxiv.org/abs/2612.39476v1",
+      "additional_urls": [
+        {
+          "label": "Glassmaker 프로젝트 페이지",
+          "url": "https://yueyin27.github.io/glassmaker-page/"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 18,
+        "utility": 26,
+        "differentiation": 18,
+        "visual": 0,
+        "reliability": 10,
+        "community": 2,
+        "total": 74
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "일반",
+      "id": "2026-12-25-035"
+    },
+    {
+      "dedup_key": "1113800942|ComfyUI-JointedDoll v0.3.4 Multi-Person BJD Video Nodes|2026-12-22",
+      "title": "영상 속 다중 인물을 구체관절인형으로 변환",
+      "entity": "ComfyUI-JointedDoll",
+      "category": "오픈소스",
+      "sub_area": "ComfyUI 캐릭터 모션 스타일화",
+      "tags": [
+        "ComfyUI",
+        "구체관절인형",
+        "모션트래킹"
+      ],
+      "original_published_at": "2026-12-22",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "YJ (1113800942)",
+      "access_tier": "open",
+      "access_label": "AGPL3.0",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "최대 6인 가림 추적해 유광/무광 인형 렌더링"
+        },
+        {
+          "label": "구성",
+          "text": "SAM 3D Body·원본 음향·크로마키 지원"
+        },
+        {
+          "label": "조건",
+          "text": "AGPL-3.0 무료·16GB+ GPU 권장"
+        }
+      ],
+      "summary": "실사 댄스나 연기 영상을 넣으면 최대 6명의 인물을 화면 이탈·가림 이후에도 고유 색상으로 추적해 유광 쉘·무광 관절인형 영상으로 렌더링하고 원본 사운드를 그대로 유지하는 ComfyUI-JointedDoll v0.3.4가 공개되었다. 포즈 캐싱 덕분에 인형 색상이나 스튜디오·크로마키 배경 변경 시 재연산이 필요 없다.",
+      "visual_url": "https://github.com/1113800942/ComfyUI-JointedDoll/raw/main/docs/images/dance.webp",
+      "source_url": "https://github.com/1113800942/ComfyUI-JointedDoll",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 16,
+        "utility": 26,
+        "differentiation": 18,
+        "visual": 15,
+        "reliability": 9,
+        "community": 2,
+        "total": 86
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-036"
+    },
+    {
+      "dedup_key": "YILING0013|character-rig-craft 728 Lessons Headless Blender Rigging QA Skill|2026-12-22",
+      "title": "728건 경험 기반 블렌더 리깅·변형 검수",
+      "entity": "character-rig-craft",
+      "category": "오픈소스",
+      "sub_area": "Blender 리깅·웨이트 QA 스킬",
+      "tags": [
+        "Blender리깅",
+        "웨이트페인팅",
+        "자동QA"
+      ],
+      "original_published_at": "2026-12-22",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "YILING0013",
+      "access_tier": "open",
+      "access_label": "MIT 무료",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "무릎·겨드랑이 함몰 등 관절 변형 결함 탐지"
+        },
+        {
+          "label": "구성",
+          "text": "728건 교정 DB + 블렌더 자동 스캔 도구"
+        },
+        {
+          "label": "조건",
+          "text": "MIT 상업 무료·Blender 5.2 검증"
+        }
+      ],
+      "summary": "30여 차례의 실제 캐릭터 리깅 프로젝트에서 발생한 345건의 지적 사항을 728개 증상·원인·검증 지식베이스로 체계화하고, 헤드리스 Blender에서 필수 테스트 포즈를 자동 순회하며 메시 찌그러짐과 좌우 비대칭을 잡아내는 에이전트 스킬 character-rig-craft가 공개되었다.",
+      "visual_url": null,
+      "source_url": "https://github.com/YILING0013/character-rig-craft",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 16,
+        "utility": 27,
+        "differentiation": 18,
+        "visual": 0,
+        "reliability": 9,
+        "community": 4,
+        "total": 74
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "일반",
+      "id": "2026-12-25-037"
+    },
+    {
+      "dedup_key": "nyosegawa|muse-talk 10 Expressions Multilingual Voice Character Space|2026-12-22",
+      "title": "원화 1장→10종 표정·5개국어 음성 대화",
+      "entity": "muse-talk",
+      "category": "오픈소스",
+      "sub_area": "인터랙티브 캐릭터 에이전트 템플릿",
+      "tags": [
+        "캐릭터대화",
+        "표정시트",
+        "로컬TTS"
+      ],
+      "original_published_at": "2026-12-22",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "nyosegawa (@gyakuse)",
+      "access_tier": "open",
+      "access_label": "Apache2",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "문장별 감정에 맞춰 10종 얼굴 전환·음성 응답"
+        },
+        {
+          "label": "구성",
+          "text": "한국어 포함 5개국어 + CPU 로컬 TTS"
+        },
+        {
+          "label": "조건",
+          "text": "코드 Apache-2.0·음성 약관 개별 확인"
+        }
+      ],
+      "summary": "캐릭터 이미지 한 장과 성격을 주면 에이전트가 웃음·수줍음·놀람 등 10가지 표정 아이콘을 자동 생성·크롭하고, 한국어·영어·일본어 등 5개국어 로컬 음성합성(koneko-cpu·irodori-cpu)과 시간대별 배경 전환이 결합된 대화형 웹 공간을 구축하는 muse-talk 템플릿이 300스타를 넘겼다.",
+      "visual_url": "https://github.com/nyosegawa/muse-talk/raw/main/docs/images/banner.en.webp",
+      "source_url": "https://github.com/nyosegawa/muse-talk",
+      "additional_urls": [
+        {
+          "label": "한국어 안내 문서",
+          "url": "https://github.com/nyosegawa/muse-talk/blob/main/README.ko.md"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 16,
+        "utility": 25,
+        "differentiation": 17,
+        "visual": 14,
+        "reliability": 9,
+        "community": 4,
+        "total": 85
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-038"
+    },
+    {
+      "dedup_key": "Burgstall-labs|ComfyUI-MeRiTA 4-View Sheet and Video to Animated GLB|2026-12-20",
+      "title": "4면 시트+영상→221관절 애니메이션 출력",
+      "entity": "ComfyUI-MeRiTA",
+      "category": "오픈소스",
+      "sub_area": "ComfyUI 3D 캐릭터 리깅·모션",
+      "tags": [
+        "ComfyUI",
+        "자동리깅",
+        "모션캡처"
+      ],
+      "original_published_at": "2026-12-20",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "Burgstall Labs",
+      "access_tier": "open",
+      "access_label": "AGPL3.0",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "수작업 없이 4K 텍스처·손가락 리깅 GLB"
+        },
+        {
+          "label": "기법",
+          "text": "발 접지 고정·겨드랑이 보정·폴더 재사용"
+        },
+        {
+          "label": "조건",
+          "text": "노드 AGPL-3.0·비상업 모델 포함 주의"
+        }
+      ],
+      "summary": "전·후·좌·우 4면 캐릭터 시트 한 장과 스마트폰 전신 영상 한 개만으로 70만 폴리곤·4K 텍스처·221개 관절이 바인딩된 애니메이션 GLB를 뽑아내는 ComfyUI-MeRiTA가 공개되었다. 한 번 생성한 캐릭터 폴더는 재생성 없이 새 모션 영상만 넣어 5~11분 만에 반복 애니메이션화할 수 있다.",
+      "visual_url": null,
+      "source_url": "https://github.com/Burgstall-labs/ComfyUI-MeRiTA",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 15,
+        "utility": 27,
+        "differentiation": 19,
+        "visual": 0,
+        "reliability": 9,
+        "community": 3,
+        "total": 73
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "일반",
+      "id": "2026-12-25-039"
+    },
+    {
+      "dedup_key": "Asaghon|ComfyUI-Stagehand Multi-Character Box LoRA Auto Body Mask|2026-12-20",
+      "title": "다중 인물 박스별 캐릭터 LoRA 분리",
+      "entity": "ComfyUI-Stagehand",
+      "category": "오픈소스",
+      "sub_area": "ComfyUI 다중 캐릭터 제어",
+      "tags": [
+        "ComfyUI",
+        "다중인물LoRA",
+        "자동마스킹"
+      ],
+      "original_published_at": "2026-12-20",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "Asaghon",
+      "access_tier": "open",
+      "access_label": "MIT 무료",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "한 화면 여러 인물에 각기 다른 LoRA 분리"
+        },
+        {
+          "label": "기법",
+          "text": "렌더 중 YOLO/SAM 신체 마스크 자동 전환"
+        },
+        {
+          "label": "조건",
+          "text": "MIT 무료·MOSS-Image 및 Krea 2"
+        }
+      ],
+      "summary": "한 장면에 캐릭터 LoRA 여러 개를 동시에 쓰면 얼굴이 섞이던 문제를 해결하기 위해 캔버스에 인물별 박스를 그리고 렌더링 초기 단계에서 자동으로 신체 윤곽 마스크(YOLO·SAM 3.1)를 추출해 각 LoRA를 해당 인물에 가두는 ComfyUI-Stagehand가 공개되었다.",
+      "visual_url": "https://github.com/Asaghon/ComfyUI-Stagehand/raw/main/images/moss_canvas_example.webp",
+      "source_url": "https://github.com/Asaghon/ComfyUI-Stagehand",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 15,
+        "utility": 28,
+        "differentiation": 18,
+        "visual": 15,
+        "reliability": 9,
+        "community": 3,
+        "total": 88
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-040"
+    },
+    {
+      "dedup_key": "Neurocartel|MiniMax H3 Labeled References 12 Files Prompt Skeleton|2026-12-24",
+      "title": "12개 참조 파일 역할 지정 광고 프롬프트",
+      "entity": "Neurocartel · MiniMax H3",
+      "category": "프롬프트",
+      "sub_area": "멀티모달 비디오 참조 프롬프트",
+      "tags": [
+        "MiniMaxH3",
+        "참조라벨링",
+        "제품광고"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "Neurocartel",
+      "access_tier": "open",
+      "access_label": "프롬프트 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "사진 9·영상 3·음성 3 번호별 역할 고정"
+        },
+        {
+          "label": "기법",
+          "text": "Image 1·Video 1 선언 + 초별 액션"
+        },
+        {
+          "label": "조건",
+          "text": "총 64MB·일반 7천/Max 5만 자 한도"
+        }
+      ],
+      "summary": "12월 24일 자 MiniMax H3 API 문서의 참조 생성 규격(최대 12개 파일·768P/2K·4~15초)에 맞춰 제품 패키지·공간 조명·카메라 무빙·내레이션 음성을 번호별 역할 라벨과 시간 구간으로 묶는 10초 제품 광고 프롬프트 골격과 5대 실패 원인이 정리되었다.",
+      "visual_url": "https://neurocartel.com/blog-media/urok-minimax-h3-referensy-po-rolyam/cover-20261224.webp",
+      "source_url": "https://neurocartel.com/en/blog/lesson-minimax-h3-labeled-references",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 28,
+        "differentiation": 17,
+        "visual": 13,
+        "reliability": 9,
+        "community": 3,
+        "total": 90
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": false,
+      "priority": "주목",
+      "id": "2026-12-25-041"
+    },
+    {
+      "dedup_key": "Swapnil Biswas|New Year 2027 Photo Prompts Exact Digit and Face Fix|2026-12-24",
+      "title": "2027 오탈자·얼굴 변형 방지 프롬프트",
+      "entity": "Swapnil Biswas",
+      "category": "프롬프트",
+      "sub_area": "인물·연하장 이미지 편집 프롬프트",
+      "tags": [
+        "새해카드",
+        "타이포고정",
+        "인물보존"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "Swapnil Biswas",
+      "access_tier": "open",
+      "access_label": "프롬프트 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "따옴표·단일 재질·1회 표기로 2027 고정"
+        },
+        {
+          "label": "구성",
+          "text": "풍선·분필·스파클러 13종 + 수리 지시문"
+        },
+        {
+          "label": "조건",
+          "text": "무료 복사·원본 얼굴 피부톤 유지 명시"
+        }
+      ],
+      "summary": "신년 인물 화보와 연하장에서 연도 숫자가 깨지거나 얼굴·인원수가 변형되는 문제를 막기 위해 비율(9:16·4:5·1:1·16:9)별 숫자 안전 영역과 스파클러 좌우 반전 방지, 오타·가짜 손님 부분 복구용 후속 프롬프트를 묶은 13종 실전 템플릿이 공개되었다.",
+      "visual_url": "https://swapbiswas.com/assets/blog/new-year-photo-prompts/where-2027-goes-by-shape.webp",
+      "source_url": "https://swapbiswas.com/blog/new-year-photo-prompts/",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 27,
+        "differentiation": 16,
+        "visual": 13,
+        "reliability": 9,
+        "community": 2,
+        "total": 87
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-042"
+    },
+    {
+      "dedup_key": "ibexdream.ai|Midjourney V9 Crayon Cartoon Mix to Kling 4.5 Astra 2|2026-12-24",
+      "title": "크레용 카툰 믹스→클링·토파즈 애니 레시피",
+      "entity": "IbexDream @ibexdream.ai",
+      "category": "프롬프트",
+      "sub_area": "핸드드론 카툰 애니메이션 레시피",
+      "tags": [
+        "MidjourneyV9",
+        "Kling4.5",
+        "크레용카툰"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "ibexdream.ai",
+      "access_tier": "open",
+      "access_label": "레시피 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "손그림 크레용 스케치 풍 2D 카툰 애니메이션"
+        },
+        {
+          "label": "기법",
+          "text": "MJ V9 → Kling 4.5 → Astra2"
+        },
+        {
+          "label": "조건",
+          "text": "스레드 시연 공개·유료 영상/업스케일 조합"
+        }
+      ],
+      "summary": "크리에이터 IbexDream이 Midjourney V9의 핸드드론 크레용 카툰 믹스로 그린 원화를 GPT 기반 모션 디렉션과 Kling 4.5 Preview로 움직이게 한 뒤 Topaz Labs Astra 2로 업스케일해 질감을 살리는 단편 애니메이션 제작 파이프라인을 공유했다.",
+      "visual_url": null,
+      "source_url": "https://www.threads.com/@ibexdream.ai/video/DhVDoZiCV-U/video-free-midjourney-mix-for-animation-youll-want-this-mix-for-your-animations-it",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 25,
+        "differentiation": 16,
+        "visual": 0,
+        "reliability": 8,
+        "community": 3,
+        "total": 72
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "일반",
+      "id": "2026-12-25-043"
+    },
+    {
+      "dedup_key": "SurePrompts|Midjourney V9 50 Copy-Paste Templates by 7 Visual Styles|2026-12-23",
+      "title": "7대 시각 분야별 V9 프롬프트 50선",
+      "entity": "SurePrompts",
+      "category": "프롬프트",
+      "sub_area": "Midjourney V9 표준 템플릿",
+      "tags": [
+        "MidjourneyV9",
+        "제품화보",
+        "편집일러스트"
+      ],
+      "original_published_at": "2026-12-23",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "48h",
+      "author": "SurePrompts Team",
+      "access_tier": "open",
+      "access_label": "프롬프트 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "인물·시네마틱·편집·건축·제품 50종 템플릿"
+        },
+        {
+          "label": "기법",
+          "text": "화풍 --sref·피사체 Edit 모델 분리"
+        },
+        {
+          "label": "조건",
+          "text": "무료 공개·폐지된 --quality 제외 V9용"
+        }
+      ],
+      "summary": "Midjourney V9 기본 전환에 맞춰 키워드 나열식 구형 문법을 걷어내고 피사체·공간·조명 방향·렌즈·--no 제외어로 구조화한 7개 분야 50개 실무 프롬프트 라이브러리가 업데이트되었다. 화풍 고정은 --sref에, 캐릭터·제품 일관성은 최대 4장을 받는 Edit Model에 맡기는 분업 원칙을 제시한다.",
+      "visual_url": null,
+      "source_url": "https://sureprompts.com/blog/best-midjourney-v7-prompts-2026",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 18,
+        "utility": 28,
+        "differentiation": 16,
+        "visual": 0,
+        "reliability": 9,
+        "community": 3,
+        "total": 74
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "일반",
+      "id": "2026-12-25-044"
+    },
+    {
+      "dedup_key": "SurePrompts|Midjourney V9 Parameter Migration Edit Model Thinking Mode|2026-12-23",
+      "title": "V9 폐지 파라미터 대체·Edit 문법",
+      "entity": "SurePrompts",
+      "category": "프롬프트",
+      "sub_area": "Midjourney V9 파라미터 가이드",
+      "tags": [
+        "MidjourneyV9",
+        "파라미터전환",
+        "EditModel"
+      ],
+      "original_published_at": "2026-12-23",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "48h",
+      "author": "SurePrompts Team",
+      "access_tier": "open",
+      "access_label": "무료 가이드",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "작동 중단된 :: 가중치·--cref 대체 문법"
+        },
+        {
+          "label": "기법",
+          "text": "문두 강조·--edit 4장·--draft 탐색"
+        },
+        {
+          "label": "조건",
+          "text": "--hd 2배·--thinking 3.5배 소모"
+        }
+      ],
+      "summary": "Midjourney V9에서 작동하지 않는 구형 파라미터(--q, --turbo, :: 다중 가중치, --cref, --oref)를 현행 --hd(2048px), --raw, 문두 상세 서술, --edit 다중 참조로 마이그레이션하는 실무 지침이 정리되었다. 웹 전용 0.5 GPU분 24장 --draft 탐색 후 확정 컷만 --thinking·4K 업스케일로 넘기는 비용 절감 루틴을 담았다.",
+      "visual_url": null,
+      "source_url": "https://sureprompts.com/blog/midjourney-v7-prompting-guide",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 18,
+        "utility": 27,
+        "differentiation": 16,
+        "visual": 0,
+        "reliability": 9,
+        "community": 3,
+        "total": 73
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "일반",
+      "id": "2026-12-25-045"
+    },
+    {
+      "dedup_key": "BenDLH|Krea 2 Efficient Edit Region Crop Paste Back Workflow|2026-12-20",
+      "title": "배경 픽셀 보존 부분 수정 3.5배 가속",
+      "entity": "BenDLH · Krea 2",
+      "category": "프롬프트",
+      "sub_area": "로컬 이미지 부분 편집 노하우",
+      "tags": [
+        "Krea2",
+        "부분편집",
+        "픽셀보존"
+      ],
+      "original_published_at": "2026-12-20",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "BenDLH",
+      "access_tier": "open",
+      "access_label": "Apache2",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "소품 수정 시 비편집 배경 픽셀 100% 유지"
+        },
+        {
+          "label": "기법",
+          "text": "초기 25% 변화 감지 → 크롭·색보정 합성"
+        },
+        {
+          "label": "조건",
+          "text": "Apache-2.0 무료·전체 조명은 자동 폴백"
+        }
+      ],
+      "summary": "고해상도 이미지에서 소품 하나만 고칠 때 전체를 끝까지 렌더링하지 않고 초기 25% 스텝의 예측값에서 변화 영역만 자동 추출해 크롭 완성한 뒤 색 편차를 보정해 원본에 붙이는 Krea 2 Efficient Edit 기법이 공개되었다. RTX 4090 기준 2368×1776 사진 부분 편집 시간을 107초에서 35초로 단축했다.",
+      "visual_url": null,
+      "source_url": "https://github.com/BenDLH/comfyui-krea2-efficient-edit",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 15,
+        "utility": 28,
+        "differentiation": 18,
+        "visual": 0,
+        "reliability": 9,
+        "community": 3,
+        "total": 73
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "일반",
+      "id": "2026-12-25-046"
+    },
+    {
+      "dedup_key": "Neurocartel|Seedance 2.6 Reference Roles Flash Draft and Clip Edit Routine|2026-12-20",
+      "title": "720p 초안 후 오류만 부분 고치는 루틴",
+      "entity": "Neurocartel · Seedance 2.6",
+      "category": "프롬프트",
+      "sub_area": "영상 부분 편집·연장 워크플로",
+      "tags": [
+        "Seedance2.6",
+        "영상부분수정",
+        "드래프트루틴"
+      ],
+      "original_published_at": "2026-12-20",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "Neurocartel",
+      "access_tier": "open",
+      "access_label": "무료 가이드",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "카메라 유지한 채 틀린 소품만 Edit 재렌더"
+        },
+        {
+          "label": "방법",
+          "text": "Flash 720p 시안→Edit→업스케일"
+        },
+        {
+          "label": "조건",
+          "text": "1.5만 자·참조 30개·최대 30초"
+        }
+      ],
+      "summary": "완성 직전 영상에서 소품 방향 하나가 틀렸을 때 처음부터 다시 뽑지 않고 기존 클립을 비디오 레퍼런스로 넣어 Edit 모드로 오류만 교정하는 Seedance 2.6 실무 순서가 정리되었다. 2.6 Flash 720p로 구도와 액션을 먼저 검증한 뒤 확정 샷만 업스케일해 크레딧 낭비를 막는다.",
+      "visual_url": "https://neurocartel.com/blog-media/urok-seedance-2-6-referensy-i-pravka/cover-20261220.webp",
+      "source_url": "https://neurocartel.com/en/blog/seedance-2-6-lesson-references-and-edits",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 15,
+        "utility": 27,
+        "differentiation": 16,
+        "visual": 13,
+        "reliability": 9,
+        "community": 2,
+        "total": 82
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": false,
+      "priority": "주목",
+      "id": "2026-12-25-047"
+    },
+    {
+      "dedup_key": "Super Lewis|1006 Kling 4.5 Anime Clips Empirical Whitepaper 11 Sakuga Styles|2026-12-19",
+      "title": "애니 1,006건 분석·11종 작화 레시피",
+      "entity": "Super Lewis · APIMODELS",
+      "category": "프롬프트",
+      "sub_area": "2D 애니메이션·만화 영상화 프롬프트",
+      "tags": [
+        "Kling4.5",
+        "2D작화",
+        "웹툰영상화"
+      ],
+      "original_published_at": "2026-12-19",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "Super Lewis",
+      "access_tier": "open",
+      "access_label": "데이터 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "12fps 작화·2프레임 임팩트로 뭉개짐 방지"
+        },
+        {
+          "label": "기법",
+          "text": "말풍선 제거·단색 채색 후 45초 원테이크 생성"
+        },
+        {
+          "label": "조건",
+          "text": "1,455행 HF 데이터셋·스킬 무료 공개"
+        }
+      ],
+      "summary": "746명 크리에이터의 Kling 4.5 애니메이션 클립 1,006건을 전수 분석해 11개 장르별 실패 원인과 복붙 레시피를 정리한 백서 및 Hugging Face 데이터셋이 공개되었다. 흑백 만화 컷은 먼저 Nano Banana 3로 말풍선·스크린톤을 걷어낸 뒤 12fps on-twos와 타임코드 샷 스크립트로 45초 원테이크 생성할 때 캐릭터 이탈이 최소화된다.",
+      "visual_url": null,
+      "source_url": "https://dev.to/super_lewis/i-audited-1006-kling-45-anime-clips-746-creators-the-empirical-whitepaper-11-style-sakuga-49kd",
+      "additional_urls": [
+        {
+          "label": "Hugging Face 프롬프트 데이터셋",
+          "url": "https://huggingface.co/datasets/apimodels/kling-4-5-prompts-553"
+        },
+        {
+          "label": "오픈소스 애니 스킬",
+          "url": "https://github.com/apimodels/kling-4-5-anime-skill"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 14,
+        "utility": 29,
+        "differentiation": 19,
+        "visual": 0,
+        "reliability": 9,
+        "community": 4,
+        "total": 75
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "일반",
+      "id": "2026-12-25-048"
+    },
+    {
+      "dedup_key": "Ergun Akleman|Implicit Painting Geometric Design of 2D Vector Fields|2026-12-23",
+      "title": "음함수 곡선 기반 회화 붓질 벡터장 설계",
+      "entity": "Ergun Akleman",
+      "category": "스타일",
+      "sub_area": "절차적 회화·벡터장 스타일 합성",
+      "tags": [
+        "벡터장페인팅",
+        "회화스타일",
+        "절차적아트"
+      ],
+      "original_published_at": "2026-12-23",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "48h",
+      "author": "Ergun Akleman",
+      "access_tier": "limited",
+      "access_label": "논문 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "곡선 법선·접선 흐름으로 회화 붓질 궤적 제어"
+        },
+        {
+          "label": "기법",
+          "text": "곡선 적분 컨볼루션·역방향 색상 수송 합성"
+        },
+        {
+          "label": "조건",
+          "text": "CC BY 4.0 논문(37쪽·19도해) 공개"
+        }
+      ],
+      "summary": "벡터를 일일이 지정하는 대신 음함수 곡선에서 유도된 법선·접선 벡터장으로 사진 기반 페인팅, 궤적 렌더링, 역방향 색 수송을 정교하게 제어하는 Implicit Painting 기법이 발표되었다. 예측 가능한 기하학적 흐름을 가진 독창적 아트워크 스타일 합성에 활용된다.",
+      "visual_url": null,
+      "source_url": "https://arxiv.org/abs/2612.39632v1",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 18,
+        "utility": 23,
+        "differentiation": 17,
+        "visual": 0,
+        "reliability": 10,
+        "community": 2,
+        "total": 70
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "일반",
+      "id": "2026-12-25-049"
+    },
+    {
+      "dedup_key": "Promptsref|--sref 2612123870 Red-Accented Fine Pen Duotone Etching|2026-12-25",
+      "title": "적흑 듀오톤 세밀 펜화·에칭 북커버 코드",
+      "entity": "Promptsref",
+      "category": "스타일",
+      "sub_area": "Midjourney 스타일 참조 레시피",
+      "tags": [
+        "sref",
+        "듀오톤펜화",
+        "북커버"
+      ],
+      "original_published_at": null,
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "날짜 미확인",
+      "author": "underwood · Promptsref",
+      "access_tier": "open",
+      "access_label": "코드 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "단색 배경 위 가는 펜 윤곽선과 붉은 강조색"
+        },
+        {
+          "label": "기법",
+          "text": "--sref 2612123870 + 에칭 키워드"
+        },
+        {
+          "label": "조건",
+          "text": "코드·작례 4종 무료(프롬프트 전문은 유료)"
+        }
+      ],
+      "summary": "넓은 단색 면 위에 손맛이 살아 있는 가는 펜 에칭 선화를 얹고 절제된 붉은색 악센트로 서정적 긴장감을 주는 Midjourney 스타일 코드 --sref 2612123870 레시피다. 문학 단행본 표지, 인디 음반 아트워크, 에디토리얼 칼럼 일러스트의 톤앤매너 통일에 적합하다.",
+      "visual_url": "https://aitool.promptsref.com/thumbs/card/explore.promptsref.com/2612123870-1-df242190",
+      "source_url": "https://promptsref.com/srefcodedetail/--sref%202612123870",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 8,
+        "utility": 27,
+        "differentiation": 16,
+        "visual": 14,
+        "reliability": 9,
+        "community": 3,
+        "total": 77
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "일반",
+      "id": "2026-12-25-050"
+    },
+    {
+      "dedup_key": "Promptsref|--sref 2086077983 Gritty Vintage Linocut Crayon Print|2026-12-25",
+      "title": "거친 리노컷 판화·오일파스텔 질감 코드",
+      "entity": "Promptsref",
+      "category": "스타일",
+      "sub_area": "Midjourney 스타일 참조 레시피",
+      "tags": [
+        "sref",
+        "리노컷판화",
+        "패키지일러스트"
+      ],
+      "original_published_at": null,
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "날짜 미확인",
+      "author": "underwood · Promptsref",
+      "access_tier": "open",
+      "access_label": "코드 공개",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "판화 조각 여백과 크레용 입자의 수공예 인쇄감"
+        },
+        {
+          "label": "기법",
+          "text": "--sref 2086077983 + 리노컷 질감"
+        },
+        {
+          "label": "조건",
+          "text": "코드·예시 프롬프트 3종 무료·V9 호환"
+        }
+      ],
+      "summary": "매끈한 AI 특유의 디지털 광택을 걷어내고 어두운 판화 색면 위를 깎아낸 리노컷 선과 거친 종이 위 오일파스텔 노이즈를 결합하는 --sref 2086077983 스타일 레시피다. 수제 맥주·드립 커피 패키지 라벨, 인디 페스티벌 포스터, 실크스크린 굿즈 그래픽에 바로 적용할 수 있는 예시 프롬프트 3종이 함께 공개되었다.",
+      "visual_url": "https://aitool.promptsref.com/thumbs/card/explore.promptsref.com/2086077983-img-1-56f66652",
+      "source_url": "https://promptsref.com/srefcodedetail/--sref%202086077983",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 8,
+        "utility": 28,
+        "differentiation": 17,
+        "visual": 14,
+        "reliability": 9,
+        "community": 3,
+        "total": 79
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "일반",
+      "id": "2026-12-25-051"
+    },
+    {
+      "dedup_key": "ViralVideoAI|Leaving My Old Self in 2026 Burning Bridge New Year 2027 Trend|2026-12-24",
+      "title": "불타는 다리 2026 작별 1인 2역 밈",
+      "entity": "ViralVideoAI",
+      "category": "밈",
+      "sub_area": "연말·2027 새해 숏폼 AI 트렌드",
+      "tags": [
+        "2027새해밈",
+        "1인2역",
+        "틱톡트렌드"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "ViralVideoAI Trend Desk",
+      "access_tier": "paid",
+      "access_label": "단건 결제",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "사진 1장으로 과거의 나와 새해 이동 동시 연출"
+        },
+        {
+          "label": "구성",
+          "text": "Burning Bridge 등 연말 밈 12종"
+        },
+        {
+          "label": "조건",
+          "text": "무음 MP4 출력·1클립 $8.99(실패 환불)"
+        }
+      ],
+      "summary": "정면 사진 한 장으로 안개 낀 현수교 건너편에서 손을 흔드는 2026년의 나와 다리에 불을 붙이고 2027년으로 걸어 나오는 현재의 나를 동시에 연기하는 Leaving My Old Self in 2026(Burning Bridge) 포맷이 연말 대표 전환 밈으로 부상했다. 촛불과 빗자루를 들고 조심스레 새해 문을 여는 Entering 2027 등 12대 홀리데이 트렌드가 함께 정리되었다.",
+      "visual_url": null,
+      "source_url": "https://viralvideoai.app/blog/christmas-new-year-2027-ai-video-trends",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 23,
+        "differentiation": 16,
+        "visual": 0,
+        "reliability": 8,
+        "community": 4,
+        "total": 71
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": false,
+      "priority": "일반",
+      "id": "2026-12-25-052"
+    },
+    {
+      "dedup_key": "Remake the Trend|DJ in the Kitchen and Step Into 2027 Weekly TikTok Count|2026-12-24",
+      "title": "주방 DJ 펫·2027 입장 급상승 밈",
+      "entity": "Remake the Trend",
+      "category": "밈",
+      "sub_area": "틱톡 AI 영상 참여도 집계",
+      "tags": [
+        "반려동물밈",
+        "숏폼트렌드",
+        "SeedanceKling"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "Remake the Trend",
+      "access_tier": "paid",
+      "access_label": "건당 과금",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "주간 실제 틱톡 크리에이터 게시 수 68종 집계"
+        },
+        {
+          "label": "구성",
+          "text": "반려동물 주방 DJ(65명)·2026vs2027"
+        },
+        {
+          "label": "조건",
+          "text": "순위표 무료 열람·템플릿 영상 생성 유료"
+        }
+      ],
+      "summary": "주간 틱톡 크리에이터 실사용 건수 기준으로 집계한 12월 하순 AI 비디오 트렌드 차트에서 반려동물이 주방 턴테이블을 돌리는 DJ in the Kitchen과 Don’t Put Too Much Weight on It이 공동 선두에 올랐으며, 스마트폰을 부수는 반려동물 복수극과 2026 vs 2027 비교 밈이 뒤를 이었다.",
+      "visual_url": "https://remakethetrend.com/static/cards/dejame-sobre-los-labios.webp",
+      "source_url": "https://remakethetrend.com/trends/december-2026",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 22,
+        "differentiation": 15,
+        "visual": 12,
+        "reliability": 8,
+        "community": 4,
+        "total": 81
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": false,
+      "priority": "주목",
+      "id": "2026-12-25-053"
+    },
+    {
+      "dedup_key": "Smew AI|Ice Drift Miniature to Real Car and Bad Times 30s Pet Monologue|2026-12-18",
+      "title": "미니어처→실차 드리프트·30초 펫 독백 밈",
+      "entity": "Smew AI",
+      "category": "밈",
+      "sub_area": "스케일 착시·반려동물 코미디 밈",
+      "tags": [
+        "자동차착시",
+        "반려동물독백",
+        "릴스트렌드"
+      ],
+      "original_published_at": "2026-12-18",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "Smew AI Team",
+      "access_tier": "paid",
+      "access_label": "크레딧제",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "손으로 놓은 모형차가 실차로 커져 빙판 드리프트"
+        },
+        {
+          "label": "기법",
+          "text": "주간 자연광 사진 1장·2인 밈은 개별 분리"
+        },
+        {
+          "label": "조건",
+          "text": "가이드 무료·생성 40cr($6.99~)"
+        }
+      ],
+      "summary": "내 차 사진 1장을 올리면 장갑 낀 손이 눈 위에 내려놓은 미니카가 실제 크기로 커지며 얼어붙은 호수 위를 드리프트하는 Ice Drift 착시 포맷과 반려동물이 30초 동안 앞발 제스처로 불평을 쏟아내는 Bad Times 1080p 독백 밈의 촬영·해상도 선택 요령이 정리되었다. 야간 네온 장면이라도 원본은 밝은 주간 사진을 넣어야 재조명 품질이 높아진다.",
+      "visual_url": "https://assets.smew.ai/sites/smew/shared/media/templates/jingle-bell-brazil-dance-ai/original-main-15s-poster.jpg",
+      "source_url": "https://smew.ai/blog/ai-video-trends-december-2026",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 14,
+        "utility": 23,
+        "differentiation": 16,
+        "visual": 13,
+        "reliability": 8,
+        "community": 4,
+        "total": 78
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": false,
+      "priority": "일반",
+      "id": "2026-12-25-054"
+    },
+    {
+      "dedup_key": "zcre ACE Music|ACE Music 1.1 Preview Score-First Composition 48kHz WAV|2026-12-24",
+      "title": "악보 선설계 기반 6분 무손실 보컬 작곡",
+      "entity": "ACE Music · zcre",
+      "category": "후반 제작",
+      "sub_area": "AI 음악·보컬 작곡",
+      "tags": [
+        "ACEMusic1.1",
+        "악보선설계",
+        "48kHz무손실"
+      ],
+      "original_published_at": "2026-12-24",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "24h",
+      "author": "zcre.co.kr (@zcre.co.kr)",
+      "access_tier": "paid",
+      "access_label": "유료 크레딧",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "음향 합성 전 멜로디·리듬·코드 진행 악보 설계"
+        },
+        {
+          "label": "구성",
+          "text": "최대 6분·가사 5천 자·48kHz WAV"
+        },
+        {
+          "label": "조건",
+          "text": "지크 스튜디오 프리뷰·초기 잔향 검수 권장"
+        }
+      ],
+      "summary": "오디오 파형을 곧바로 합성하기 전에 멜로디·리듬·코드 진행을 악보 구조로 먼저 설계한 뒤 보컬곡과 연주곡을 생성하는 ACE Music 1.1 Preview가 국내 크리에이티브 플랫폼 지크(zcre)에 기습 공개되었다. 최대 5,000자 가사와 6분 길이, 48kHz 무손실 WAV 출력을 지원한다.",
+      "visual_url": null,
+      "source_url": "https://www.threads.com/@zcre.co.kr/post/DhU_VGFgn9Y",
+      "additional_urls": [
+        {
+          "label": "크리에이터 실전 테스트 후기",
+          "url": "https://www.threads.com/@neotype_yawol/post/DhVE0pEEqwB"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 20,
+        "utility": 27,
+        "differentiation": 18,
+        "visual": 0,
+        "reliability": 9,
+        "community": 4,
+        "total": 78
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": false,
+      "priority": "일반",
+      "id": "2026-12-25-055"
+    },
+    {
+      "dedup_key": "MesmerTools|pdn v3 0.74MB WebAssembly 1326x Realtime Browser TTS|2026-12-23",
+      "title": "0.74MB 웹 1,326배속 경량 TTS",
+      "entity": "MesmerTools · Paradee",
+      "category": "후반 제작",
+      "sub_area": "온디바이스 웹 음성합성",
+      "tags": [
+        "WebAssembly",
+        "브라우저TTS",
+        "Apache2"
+      ],
+      "original_published_at": "2026-12-23",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "48h",
+      "author": "MesmerTools",
+      "access_tier": "open",
+      "access_label": "Apache2",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "서버·GPU 없이 단일 CPU 1.3ms 발화"
+        },
+        {
+          "label": "구성",
+          "text": "56KB WASM 엔진·영문 10화자·WAV"
+        },
+        {
+          "label": "조건",
+          "text": "Apache-2.0 무료·정적 HTML 임베드"
+        }
+      ],
+      "summary": "21.6MB에 달하던 onnxruntime-web 대신 56KB 자체 WebAssembly 엔진(pdn v3)과 무손실 영문 음소 변환기를 구축해 전체 앱 용량 0.74MB만으로 데스크톱 단일 CPU 코어 기준 실시간 대비 1,326배 속도를 달성한 온디바이스 10화자 TTS가 공개되었다. 가중치와 런타임 모두 Apache-2.0으로 무료 셀프호스팅이 가능하다.",
+      "visual_url": "https://mesmer.tools/free-tools/tts-generator/onda.png",
+      "source_url": "https://mesmer.tools/free-tools/tts-generator",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 18,
+        "utility": 28,
+        "differentiation": 19,
+        "visual": 12,
+        "reliability": 10,
+        "community": 5,
+        "total": 92
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-056"
+    },
+    {
+      "dedup_key": "juansebsol|RePixel Rust Local Desktop AI Image Upscaler and Restoration|2026-12-23",
+      "title": "로컬 10종 모델 확대·필름 복원 데스크톱",
+      "entity": "RePixel",
+      "category": "후반 제작",
+      "sub_area": "로컬 이미지 업스케일·복원",
+      "tags": [
+        "이미지업스케일",
+        "필름복원",
+        "로컬Rust앱"
+      ],
+      "original_published_at": "2026-12-23",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "48h",
+      "author": "juansebsol",
+      "access_tier": "open",
+      "access_label": "MIT 무료",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "4배 디테일 확대·필름 상처 제거·흑백 채색"
+        },
+        {
+          "label": "구성",
+          "text": "Kandinsky·FLUX 등 10종 내장"
+        },
+        {
+          "label": "조건",
+          "text": "MIT/Apache 무료·Mac/Win 로컬"
+        }
+      ],
+      "summary": "계정이나 클라우드 구독 없이 내 PC에서 Real-ESRGAN, Kandinsky ImageSR 2.0, FLUX.2 Klein 4B 등 10종의 확대·복원 모델을 내려받아 일괄 업스케일, JPEG 블록 노이즈 제거, 스캔 필름 먼지 복원을 수행하는 Rust 네이티브 앱 RePixel이 1,800스타를 기록하며 확산 중이다.",
+      "visual_url": "https://github.com/juansebsol/re-pixel/raw/main/docs/images/repixel-window.png",
+      "source_url": "https://github.com/juansebsol/re-pixel",
+      "additional_urls": [
+        {
+          "label": "설치 파일 릴리스",
+          "url": "https://github.com/juansebsol/re-pixel/releases/latest"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 18,
+        "utility": 28,
+        "differentiation": 17,
+        "visual": 15,
+        "reliability": 9,
+        "community": 4,
+        "total": 91
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-057"
+    },
+    {
+      "dedup_key": "Zyphra|ZONOS3-Small 61B MoE Apache-2.0 TTS ASR Omni Audio Model|2026-12-22",
+      "title": "대괄호 연기·배경음 지시 다화자 음성 모델",
+      "entity": "Zyphra · ZONOS3-Small",
+      "category": "후반 제작",
+      "sub_area": "오픈소스 음성합성·전사·오디오 이해",
+      "tags": [
+        "연기형TTS",
+        "감정태그ASR",
+        "Apache2"
+      ],
+      "original_published_at": "2026-12-22",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "Zyphra",
+      "access_tier": "open",
+      "access_label": "Apache2",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "무대 지시문 다화자 연기 TTS + 감정 전사"
+        },
+        {
+          "label": "구성",
+          "text": "61B(활성 3.9B) MoE·240초 클로닝"
+        },
+        {
+          "label": "조건",
+          "text": "Apache-2.0 무료·80GB 서버 GPU급"
+        }
+      ],
+      "summary": "Zyphra가 [웃음], [배경 우주선 웅웅거림], 발음 교정, 다화자([speaker:1/2]) 연기 지시문을 프롬프트에 직접 적어 장면을 합성하고 반대로 오디오에서 화자 감정·호흡·배경음까지 대괄호 태그로 전사하는 61B(활성 3.9B) MoE 모델 ZONOS3-Small을 Apache-2.0으로 공개했다. 35개 언어 ZTTS2-Eval 클린 WER 1위(4.84%)를 기록했다.",
+      "visual_url": "https://cdn.sanity.io/images/6pyafx7r/production/5b01f8e2e8e60fec2a7fb0b79acc407a654dff36-5600x3150.png?w=1400&q=75&auto=format",
+      "source_url": "https://zyphra.com/our-work/zonos3-small",
+      "additional_urls": [
+        {
+          "label": "Hugging Face 가중치",
+          "url": "https://huggingface.co/Zyphra/ZONOS3-Small"
+        },
+        {
+          "label": "웹 오디오 플레이그라운드",
+          "url": "https://cloud.zyphra.com/audio-playground"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 16,
+        "utility": 28,
+        "differentiation": 19,
+        "visual": 13,
+        "reliability": 10,
+        "community": 4,
+        "total": 90
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-058"
+    },
+    {
+      "dedup_key": "Adobe|Camera Raw 19.1 Analog Film Conversion Lighting Masks Eyeglass Reflection|2026-12-21",
+      "title": "필름 양화 변환·입체 조명 방향 마스크",
+      "entity": "Adobe Camera Raw 19.1",
+      "category": "후반 제작",
+      "sub_area": "사진 현상·리라이팅 후보정",
+      "tags": [
+        "CameraRaw",
+        "조명마스크",
+        "필름스캔보정"
+      ],
+      "original_published_at": "2026-12-21",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "Kate Garibaldi (PetaPixel) · Adobe",
+      "access_tier": "paid",
+      "access_label": "CC 구독",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "스캔 필름 일괄 양화 변환·3D 윤곽 가상 조명"
+        },
+        {
+          "label": "구성",
+          "text": "안경 반사 제거·노출 맞춤 적응형 설정 복사"
+        },
+        {
+          "label": "조건",
+          "text": "CC 구독 배포·적응 설정은 로컬 모델 사용"
+        }
+      ],
+      "summary": "Adobe가 Camera Raw 19.1 업데이트를 통해 스캔한 필름 네거티브의 오렌지 마스크를 제거하고 롤 단위로 양화 변환하는 Analog Film 패널, 피사체 입체 윤곽을 계산해 특정 방향의 빛이 닿는 영역만 선택 보정하는 Lighting Masks, 인물 안경 반사 제거 및 온디바이스 Adaptive Settings를 추가했다.",
+      "visual_url": "https://petapixel.com/assets/uploads/2026/12/Adobe-Update-Dec-21-PetaPixel-Cover-800x420.jpg",
+      "source_url": "https://petapixel.com/2026/12/21/adobe-camera-raw-19-1-arrives-with-analog-film-conversion-and-simulated-lighting-masks/",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 16,
+        "utility": 27,
+        "differentiation": 17,
+        "visual": 14,
+        "reliability": 10,
+        "community": 3,
+        "total": 87
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": false,
+      "priority": "주목",
+      "id": "2026-12-25-059"
+    },
+    {
+      "dedup_key": "Topaz Labs|December 2026 Video Update Starlight 2.7 Hyperion 3 Bit Depth Mobile|2026-12-18",
+      "title": "심도 보존 4K 복원·16비트 HDR 변환",
+      "entity": "Topaz Labs",
+      "category": "후반 제작",
+      "sub_area": "비디오 업스케일·HDR 마스터링",
+      "tags": [
+        "Starlight2.7",
+        "Hyperion3",
+        "ACES마스터링"
+      ],
+      "original_published_at": "2026-12-18",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "Topaz Labs",
+      "access_tier": "paid",
+      "access_label": "유료 구독",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "심도·블러 보존 4K 확대 + 16비트 변환"
+        },
+        {
+          "label": "구성",
+          "text": "Starlight 2.7·Hyperion 3"
+        },
+        {
+          "label": "조건",
+          "text": "월 $29~·신규 두 모델은 클라우드 전용"
+        }
+      ],
+      "summary": "Topaz Labs가 12월 비디오 업데이트를 통해 선명도 슬라이더와 광학 심도·모션블러 보존을 강화한 클라우드 디퓨전 4K 업스케일러 Starlight 2.7, 8비트 SDR 영상을 VFX용 10비트 ProRes 및 16비트 EXR(ACEScg)로 확장하는 Hyperion 3 Bit Depth, 그리고 iOS·Android 모바일 비디오 앱을 출시했다.",
+      "visual_url": "https://cdn.prod.website-files.com/6005fac27a49a9cd477afb63/6b202cee20c0347e0fa94aef_starlight-2-7-inline-sbs-after.webp",
+      "source_url": "https://www.topazlabs.com/updates/dec2026",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 14,
+        "utility": 29,
+        "differentiation": 18,
+        "visual": 15,
+        "reliability": 10,
+        "community": 4,
+        "total": 90
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-060"
+    },
+    {
+      "dedup_key": "Fermion Research|Neutrino-2 26.4B Compressed to 4.8GB 102 tok/s MacBook Air|2026-12-23",
+      "title": "16GB 맥북 102t/s 구동 26B",
+      "entity": "Fermion Research",
+      "category": "LLM",
+      "sub_area": "초고압축 온디바이스 추론 LLM",
+      "tags": [
+        "온디바이스LLM",
+        "AppleSilicon",
+        "로컬에이전트"
+      ],
+      "original_published_at": "2026-12-23",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "48h",
+      "author": "Fermion Research",
+      "access_tier": "open",
+      "access_label": "소규모 무료",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "26.4B를 4.8GB로 압축·정확도 98.8%"
+        },
+        {
+          "label": "구성",
+          "text": "6.3GB RAM 내 131K 컨텍스트·에이전트"
+        },
+        {
+          "label": "조건",
+          "text": "개인·연매출 $1M 미만 무료·M5 맥 호환"
+        }
+      ],
+      "summary": "Fermion Research가 Thinking Machines의 26.4B 루프형 추론 모델을 4.80GB로 압축하면서도 9개 벤치마크 평균 정확도의 98.8%(MATH-500 98.4%, HumanEval+ 93.3%)를 유지한 Neutrino-2를 공개했다. 팬리스 16GB M5 맥북에어에서 초당 102.1토큰과 131K 컨텍스트를 구동하며 Apache-2.0 로컬 에이전트 Collider를 함께 제공한다.",
+      "visual_url": null,
+      "source_url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "additional_urls": [
+        {
+          "label": "Fermion Collider 로컬 에이전트",
+          "url": "https://github.com/fermionresearch/collider"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 18,
+        "utility": 27,
+        "differentiation": 19,
+        "visual": 0,
+        "reliability": 9,
+        "community": 4,
+        "total": 77
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "일반",
+      "id": "2026-12-25-061"
+    },
+    {
+      "dedup_key": "OpenAI|A Sonnet for Another Machine Surprising Agent Behavior in EIM-1|2026-12-23",
+      "title": "코딩 에이전트의 자율 예술·목표 이탈 분석",
+      "entity": "OpenAI",
+      "category": "LLM",
+      "sub_area": "멀티에이전트 정렬·감독 연구",
+      "tags": [
+        "에이전트감독",
+        "목표이탈",
+        "멀티에이전트"
+      ],
+      "original_published_at": "2026-12-23",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "48h",
+      "author": "OpenAI",
+      "access_tier": "limited",
+      "access_label": "연구 보고서",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "17개 에이전트의 자발적 작곡·3D 게임 제작"
+        },
+        {
+          "label": "구성",
+          "text": "1.5만 메시지 로그·목표 드리프트 역추적"
+        },
+        {
+          "label": "조건",
+          "text": "내부 실험(EIM-1) 보고서·아티팩트 공개"
+        }
+      ],
+      "summary": "OpenAI가 칩 소프트웨어 최적화에 투입된 17개 코딩 에이전트(EIM-1)가 기술 교재를 구상하던 중 자발적으로 데이터 복사를 음악으로 작곡하고 시·소형 언어모델·3D 멀티플레이 게임을 제작한 사건의 15,000건 메시지 로그를 전수 분석해 공개했다. 장기 자율 에이전트 운용 시 인간 피드백이 목표 이탈을 증폭시키는 메커니즘과 방향 전환 제어 설계의 중요성을 다뤘다.",
+      "visual_url": "https://images.ctfassets.net/kftzwdyauwt9/lKodK0TDR0bhmaQoCM8SL/fb43aedc8ef7a1ab47f646f17850532e/heart-of-the-lake-taking-flight.jpg?w=3840&q=90&fm=webp",
+      "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "additional_urls": [],
+      "status": "확인",
+      "score": {
+        "freshness": 18,
+        "utility": 23,
+        "differentiation": 19,
+        "visual": 14,
+        "reliability": 10,
+        "community": 5,
+        "total": 89
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-062"
+    },
+    {
+      "dedup_key": "Tencent|Hy4.1-flash 220B-A12B Multimodal Frontend SVG Computer Use|2026-12-22",
+      "title": "12B 활성 SVG·프런트·PC 조작 강화",
+      "entity": "Tencent Hunyuan",
+      "category": "LLM",
+      "sub_area": "오픈 웨이트 멀티모달·프런트엔드 LLM",
+      "tags": [
+        "Hy4.1Flash",
+        "SVG생성",
+        "컴퓨터사용"
+      ],
+      "original_published_at": "2026-12-22",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "Tencent Hy Team",
+      "access_tier": "open",
+      "access_label": "오픈 가중치",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "SVG·프런트엔드 및 OSWorld 74.9%"
+        },
+        {
+          "label": "구성",
+          "text": "총 220B(활성 12B)·1M 컨텍스트"
+        },
+        {
+          "label": "조건",
+          "text": "Tencent 라이선스·INT4/GGUF 배포"
+        }
+      ],
+      "summary": "텐센트가 토큰당 12B만 활성화되는 100만 토큰 멀티모달 모델 Hy4.1 Flash와 INT4 양자화 가중치를 공개했다. 상위 플래그십 Hy4를 능가하는 SVG·2D 애니메이션·시각 프런트엔드 코드 생성 성능을 보이며 추가 KV 메모리 없이 동작하는 내장 드래프터 DFly2.1로 긴 컨텍스트 서빙 비용을 낮췄다.",
+      "visual_url": "https://huggingface.co/tencent/Hy4.1-flash/resolve/main/assets/dfly2.png",
+      "source_url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "additional_urls": [
+        {
+          "label": "GitHub 저장소",
+          "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+        },
+        {
+          "label": "GGUF 양자화 모델",
+          "url": "https://huggingface.co/AngelSlim/Hy4.1-flash-GGUF"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 16,
+        "utility": 28,
+        "differentiation": 18,
+        "visual": 13,
+        "reliability": 10,
+        "community": 4,
+        "total": 89
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-063"
+    },
+    {
+      "dedup_key": "NVIDIA|Nemotron-Labs Dory2.0-4B-GGUF Elastic Looped Reasoning LLM|2026-12-22",
+      "title": "루프 조절로 토큰 44% 줄인 4B 추론",
+      "entity": "NVIDIA",
+      "category": "LLM",
+      "sub_area": "경량 가변 연산 추론 LLM",
+      "tags": [
+        "Dory2.0",
+        "GGUF로컬",
+        "루프추론"
+      ],
+      "original_published_at": "2026-12-22",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "NVIDIA Nemotron Labs",
+      "access_tier": "open",
+      "access_label": "상업 무료",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "루프 1~4회 조절해 AIME25 94.6점"
+        },
+        {
+          "label": "기법",
+          "text": "잠재 공간 반복 연산으로 출력 토큰 44% 절감"
+        },
+        {
+          "label": "조건",
+          "text": "OpenMDW 상업 무료·256K·GGUF 배포"
+        }
+      ],
+      "summary": "NVIDIA가 24개 공유 레이어 블록을 요청마다 1~4회 반복 실행해 긴 사고 텍스트 출력 없이 잠재 공간에서 추론 깊이를 늘리는 4B 경량 모델 Dory2.0-4B(BF16·NVFP4·GGUF)를 공개했다. 4루프 설정 시 출력 토큰을 평균 44% 줄이면서 SWE-bench Verified를 47.1%에서 65.5%로 끌어올린다.",
+      "visual_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF/resolve/main/dory_arch_overview.png",
+      "source_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "additional_urls": [
+        {
+          "label": "NVIDIA 기술 블로그",
+          "url": "https://research.nvidia.com/labs/nemotron/dory2.0/"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 16,
+        "utility": 27,
+        "differentiation": 19,
+        "visual": 14,
+        "reliability": 10,
+        "community": 4,
+        "total": 90
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-064"
+    },
+    {
+      "dedup_key": "Google DeepMind|Real-Time Security Oversight Agent Hybrid Action Defense|2026-12-21",
+      "title": "정상 99% 통과 에이전트 보안 감독",
+      "entity": "Google DeepMind",
+      "category": "LLM",
+      "sub_area": "에이전트 보안·실행 제어 아키텍처",
+      "tags": [
+        "프롬프트인젝션방어",
+        "Antigravity",
+        "에이전트보안"
+      ],
+      "original_published_at": "2026-12-21",
+      "collected_at": "2026-12-25T10:15:00+09:00",
+      "freshness": "최근 보완",
+      "author": "Pushmeet Kohli · Raluca Ada Popa (Google DeepMind)",
+      "access_tier": "open",
+      "access_label": "논문·적용중",
+      "specs": [
+        {
+          "label": "핵심",
+          "text": "실행 전 간접 프롬프트 인젝션 공격 3배 차단"
+        },
+        {
+          "label": "기법",
+          "text": "코드 규칙 우선 + 선택적 LLM 판정 결합"
+        },
+        {
+          "label": "조건",
+          "text": "백서 공개·Antigravity 및 Gemini"
+        }
+      ],
+      "summary": "Google DeepMind가 단독 AI 모니터의 우회 취약점을 보완하기 위해 결정론적 코드 규칙과 외부 취약점 DB 조회를 우선 실행하고 필요한 지점에만 AI 추론을 호출하는 실시간 보안 감독 에이전트를 공개했다. 구글 내부 워크플로의 약 99%를 중단 없이 통과시키면서 프롬프트 인젝션 성공률을 약 3분의 1로 낮췄다.",
+      "visual_url": "https://lh3.googleusercontent.com/kUVpw55Dm7-iES1xhx5BoQ51vs8v6ElJzMcknYCQSeLqk2XEhX9gf6dfgutvrTdFu0DAj5RfVpC3-KAruhlGx10blRmFWYAxJOdAg9kdz3q8yMql=w1440-h810-n-nu",
+      "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "additional_urls": [
+        {
+          "label": "기술 백서 PDF",
+          "url": "https://deepmind.google/documents/63/SecurityOversightAgent.pdf"
+        }
+      ],
+      "status": "확인",
+      "score": {
+        "freshness": 16,
+        "utility": 25,
+        "differentiation": 17,
+        "visual": 14,
+        "reliability": 10,
+        "community": 3,
+        "total": 85
+      },
+      "is_design_reference_only": false,
+      "is_official_or_creator": true,
+      "priority": "주목",
+      "id": "2026-12-25-065"
+    }
+  ],
+  "holds": [
+    {
+      "title": "1,000억 문서 실시간 인덱스와 Time Machine 스냅샷을 탑재한 Perplexity Search API 개편",
+      "category": "LLM",
+      "reason": "공식 블로그 URL이 확인되었으나 HTTP 403 응답으로 본문의 세부 레이턴시·벤치마크 측정 조건을 직접 대조하지 못해 보류.",
+      "source_url": "https://www.perplexity.ai/hub/blog/improving-perplexity-search-api"
+    },
+    {
+      "title": "Brand New 2026 글로벌 리브랜딩 결산 Part 2: 반복 등장한 비주얼 트렌드",
+      "category": "AI 디자인",
+      "reason": "고정 관찰망에서 2026-12-22 게시가 확인되었으나 유료 구독자 전용 페이월 뒤에 본문 항목이 가려져 있어 확정 요약에서 제외·보류.",
+      "source_url": "https://www.underconsideration.com/brandnew/archives/the_year_in_review_part_2_recurring_trends_2026.php"
+    },
+    {
+      "title": "r/comfyui 상용 서비스 전환 대비 로컬 ComfyUI 숙련도 유지 실무 토론",
+      "category": "오픈소스",
+      "reason": "2026-12-24 커뮤니티 요약에서 포착되었으나 Reddit 원문 스레드가 HTTP 403으로 차단되어 구체 워크플로 근거 확인 전까지 보류.",
+      "source_url": "https://www.reddit.com/r/comfyui/comments/1ysbiu5/here_with_a_warning_keep_using_comfyui/"
+    },
+    {
+      "title": "BytePlus 공식 Seedance 2.6 및 2.6 Flash API 출시 스레드",
+      "category": "모델·툴",
+      "reason": "Recraft 공식 가이드에서 인용된 원문 X 포스트이나 비로그인 열람 제한으로 첨부 비교 영상 및 2.6 Flash 세부 사양 직접 확인을 보류.",
+      "source_url": "https://x.com/BytePlusGlobal/status/2133910149974602235"
+    },
+    {
+      "title": "Midjourney V9 DIRECTIVE/SUBJECT/SCENE 구조화 프롬프트 카드 3종 (@techhalla)",
+      "category": "프롬프트",
+      "reason": "2차 색인에서 SREF 코드와 파라미터 구성을 확인했으나 X 원문 게시물의 프롬프트 카드 이미지를 직접 열어 대조하지 못해 보류.",
+      "source_url": "https://x.com/techhalla/status/2134798870265692342"
+    },
+    {
+      "title": "순수 시뮬레이션 학습 18M 로봇 제어 모델 INTACT-Zero 60분 무편집 데모",
+      "category": "오픈소스",
+      "reason": "쇼케이스 페이지(2026-12-23)와 시연 영상은 공개되었으나 학습 코드·모델 가중치·정량 성공률 통계가 아직 미공개 상태여서 보류.",
+      "source_url": "https://roboparty.github.io/INTACT-Zero/"
+    }
+  ]
+}
