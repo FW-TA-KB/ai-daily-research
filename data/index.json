@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-23T15:45:20.334+09:00",
-  "latest_date": "2026-12-23",
+  "updated_at": "2026-12-24T11:00:08.822+09:00",
+  "latest_date": "2026-12-24",
   "days": [
+    {
+      "date": "2026-12-24",
+      "generated_at": "2026-12-24T10:42:00+09:00",
+      "verified_count": 63,
+      "reference_count": 1,
+      "hold_count": 6,
+      "design_count": 15,
+      "featured_count": 49,
+      "freshness_24h_ratio": 0.381,
+      "top_titles": [
+        "1.7MB 3D 엔진·PDF 도면 출력",
+        "코드 기반 편집형 3D 애니메이션 제작",
+        "v0.50.0 예측 캐시 가속·PBR 통합"
+      ]
+    },
     {
       "date": "2026-12-23",
       "generated_at": "2026-12-23T11:15:00+09:00",
